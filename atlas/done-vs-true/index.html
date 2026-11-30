@@ -19,16 +19,30 @@
   <link rel="stylesheet" href="../../assets/site.css">
   <link rel="stylesheet" href="../../assets/brand.css">
   <link rel="stylesheet" href="../../assets/atlas-articles-v2.css">
+  <link rel="stylesheet" href="../../assets/site-shell.css">
 </head>
 <body class="atlas-articles-v2">
-<a class="article-skip" href="#main">Saltar al artículo</a>
-<header class="topbar"><div class="shell topbar-inner">
-  <a class="brand" href="../../" aria-label="BARANES, inicio"><img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-  <nav class="nav" aria-label="Principal"><a data-nav href="../../">Inicio</a><a data-nav href="../../repoops/">RepoOps</a><a data-nav href="../../open-source/">Open source</a><a data-nav href="../">Atlas</a></nav>
-</div></header>
+<!-- site:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="site-frame site-header__inner">
+    <a class="site-brand" href="../../" aria-label="BARANES, inicio">
+      <img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
+      <span>BARANES</span>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../../">Inicio</a>
+      <a href="../../repoops/">RepoOps</a>
+      <a href="../../atlas/">Atlas BARANES</a>
+      <a href="../../articulos/" aria-current="location">Artículos</a>
+      <a href="../../open-source/">Open source</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
 <main id="main" tabindex="-1"><article class="fascicle-page">
   <section class="shell fascicle-hero" aria-labelledby="article-title">
-    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../">BARANES Atlas</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>01</span></nav>
+    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../../articulos/">Artículos</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>01</span></nav>
     <p class="eyebrow">Autoridad y evidencia · 01</p>
     <h1 id="article-title">«Hecho» no demuestra el efecto</h1>
     <p class="fascicle-deck">Un worker puede informar correctamente de lo que ejecutó. Saber qué cambió en el sistema exige comprobar el efecto que importa.</p>
@@ -54,14 +68,19 @@
     <div class="misconception"><p class="kicker">Comprobación proporcional</p><h3>La evidencia necesaria depende del efecto.</h3><p>No se exige un verificador independiente universal para cada ejecución. El dominio aplica las comprobaciones que requiere la operación; en algunos casos las observaciones del propio ejecutor pueden ser suficientes.</p></div>
     <h3>Un ejemplo sobre Git.</h3>
     <p>Encontrar un commit tras un timeout aporta un dato relevante. Para atribuirlo al cambio solicitado hay que contrastar su repositorio, su base y su contenido. Esa determinación permite decidir si hubo efecto y evita un reintento automático basado solo en el timeout.</p>
-    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación del nuevo motor RepoOps ni de otros dominios.</p>
+    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación de RepoOps ni de otros dominios.</p>
   </div></section>
   <section class="section"><div class="shell fascicle-copy">
     <details class="technical-expander"><summary>Cómo encaja en el core mínimo</summary><div class="technical-body"><p>El resultado distingue lo admitido, el inicio, la declaración del ejecutor y el efecto comprobado. La recuperación se aplica cuando el efecto puede quedar incierto.</p><p>Estas responsabilidades pueden vivir en el mismo proceso o registro. Separarlas en el razonamiento no obliga a crear servicios, objetos o gates adicionales.</p><p>La admisión comprueba permisos y condiciones antes del efecto. La aprobación humana se incorpora solo cuando la política de esa operación la requiere.</p></div></details>
-    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../">Índice del Atlas</a><a href="../effect-truth/">Quién determina qué cambió →</a></nav>
+    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../../articulos/">Todos los artículos</a><a href="../effect-truth/">Quién determina qué cambió →</a></nav>
   </div></section>
 </article></main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · Autoridad y evidencia</span><nav aria-label="Pie"><a href="../">Atlas</a><a href="../repoops/">Mapa de RepoOps</a><a href="../../open-source/">Open source</a></nav></div></footer>
-<script src="../../assets/site.js"></script>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="site-frame">
+    <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+  </div>
+</footer>
+<!-- /site:footer -->
 </body>
 </html>

@@ -3,35 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Atlas — El modelo y sus límites · BARANES</title>
-  <meta name="description" content="El core mínimo de BARANES, el mapa de RepoOps y tres lecturas sobre ejecución, efectos y evidencia. Dirección adoptada y límites de lo demostrado.">
+  <title>Atlas BARANES — El modelo y sus límites</title>
+  <meta name="description" content="El core mínimo de BARANES y tres lecturas sobre ejecución, efectos y evidencia.">
   <meta name="theme-color" content="#0b1827">
   <link rel="canonical" href="https://baranes.ai/atlas/">
-  <meta property="og:title" content="Atlas — El modelo y sus límites · BARANES">
-  <meta property="og:description" content="Peticiones, admisión, resultados y recuperación aplicable. Explora el mapa de RepoOps y los principios sobre efectos y evidencia.">
+  <meta property="og:title" content="Atlas BARANES — El modelo y sus límites">
+  <meta property="og:description" content="Peticiones, admisión, resultados y recuperación. Los principios de BARANES sobre efectos y evidencia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/atlas/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Atlas — BARANES">
+  <meta name="twitter:title" content="Atlas BARANES">
   <meta name="twitter:description" content="El modelo técnico, sus efectos y sus límites.">
   <link rel="icon" type="image/svg+xml" href="../assets/baranes-symbol-teal.svg">
   <link rel="preload" href="../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/brand.css">
   <link rel="stylesheet" href="../assets/resources-v2.css">
+  <link rel="stylesheet" href="../assets/site-shell.css">
 </head>
 <body class="resources-v2">
-<a class="res-skip" href="#main">Saltar al contenido</a>
-<header class="topbar"><div class="shell topbar-inner">
-  <a class="brand" href="../" aria-label="BARANES, inicio"><img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-  <nav class="nav" aria-label="Principal"><a data-nav href="../">Inicio</a><a data-nav href="../repoops/">RepoOps</a><a data-nav href="../open-source/">Open source</a><a data-nav href="./" class="active" aria-current="page">Atlas</a></nav>
-</div></header>
+<!-- site:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="site-frame site-header__inner">
+    <a class="site-brand" href="../" aria-label="BARANES, inicio">
+      <img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
+      <span>BARANES</span>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../">Inicio</a>
+      <a href="../repoops/">RepoOps</a>
+      <a href="../atlas/" aria-current="page">Atlas BARANES</a>
+      <a href="../articulos/">Artículos</a>
+      <a href="../open-source/">Open source</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="atlas-title">
-    <p class="eyebrow">Profundidad técnica</p>
-    <h1 id="atlas-title">El modelo,<br><span>sus efectos y sus límites.</span></h1>
-    <p class="res-lead">BARANES permite distinguir qué se pide, qué se admite y qué ha ocurrido. Este Atlas explica sus responsabilidades y cómo se aplican al primer dominio: RepoOps.</p>
-    <div class="res-labels"><span>Core mínimo vigente</span><span>Nuevo motor en desarrollo</span></div>
+    <h1 id="atlas-title">Atlas BARANES</h1>
+    <p class="res-lead">BARANES permite distinguir qué se pide, qué se admite y qué ha ocurrido. El Atlas recoge las responsabilidades que comparten sus dominios y los límites de lo que pueden afirmar.</p>
   </section>
 
   <section class="section res-deep" id="core" aria-labelledby="core-title"><div class="shell">
@@ -45,32 +57,23 @@
     <p class="res-caption">No prescriben cuatro servicios, cuatro objetos ni un almacén universal de trabajos. Cada operación incorpora las condiciones que exige su efecto.</p>
   </div></section>
 
-  <section class="section" aria-labelledby="map-title"><div class="shell">
-    <div class="res-map-grid">
-      <div class="res-map-main"><p class="kicker">Mapa de RepoOps</p><h2 id="map-title">Del cliente externo<br>al resultado consultable.</h2><p>Architect, implementadores y revisores preparan el trabajo fuera del motor. RepoOps comprueba las condiciones de la operación, gobierna sus efectos sobre Git y conserva el resultado.</p>
-        <ul class="res-map-points"><li>SDD como referencia para la ruta funcional inicial.</li><li>Material y candidato identificados para las comprobaciones.</li><li>Consulta y reconciliación cuando el efecto queda incierto.</li></ul>
-        <div class="cta-row"><a class="btn primary" href="./repoops/">Vista técnica <span aria-hidden="true">→</span></a><a class="btn secondary" href="./repoops/overview/">Vista general</a></div>
-        <p class="res-caption">Selecciona un nodo para leer su alcance. El mapa permite desplazar y ampliar la vista; también ofrece lectura textual.</p>
-      </div>
-      <aside class="res-map-scope" aria-labelledby="scope-title"><p class="res-small-label">Alcance de esta vista</p><h3 id="scope-title">Una dirección adoptada.<br>Una integración por demostrar.</h3><p>El primer MVP es local, con un commit recuperable y push manual del operador.</p><p>Los mecanismos del legado tienen pruebas de alcance propio. El nuevo recorrido integrado todavía debe demostrarse; el diagrama no acredita su implementación.</p><p class="res-scope-open">La variante SDD, la autoridad concreta del estado y el momento de incorporación al canónico siguen en definición.</p></aside>
-    </div>
-  </div></section>
-
-  <section class="section res-deep" id="authority-boundaries" aria-labelledby="articles-title"><div class="shell">
+  <section class="section" id="authority-boundaries" aria-labelledby="articles-title"><div class="shell">
     <div class="section-head"><p class="kicker">Tres lecturas</p><h2 id="articles-title">Ejecución, efecto y evidencia.</h2><p>Terminar una tarea, determinar qué cambió y aportar evidencia son actos relacionados. Conviene saber qué establece cada uno.</p></div>
     <div class="series-index">
-      <article class="series-card"><p class="num">01 · EJECUCIÓN Y EFECTO</p><h3>«Hecho» no demuestra el efecto</h3><p>Un proceso puede terminar, fallar o agotar el tiempo sin resolver por sí solo qué ocurrió en el sistema afectado.</p><a href="./done-vs-true/">Leer el artículo <span aria-hidden="true">→</span></a></article>
-      <article class="series-card"><p class="num">02 · RESPONSABILIDAD DEL DOMINIO</p><h3>Quién determina qué cambió</h3><p>El dominio afectado aplica las reglas de su efecto. Guardar o mostrar una afirmación no le transfiere esa responsabilidad.</p><a href="./effect-truth/">Leer el artículo <span aria-hidden="true">→</span></a></article>
-      <article class="series-card"><p class="num">03 · LÍMITES DE LA EVIDENCIA</p><h3>Qué puede demostrar la evidencia</h3><p>Hashes, firmas y procedencia respaldan propiedades concretas. El alcance de la comprobación sigue siendo necesario.</p><a href="./evidence-and-truth/">Leer el artículo <span aria-hidden="true">→</span></a></article>
+      <article class="series-card"><h3><a href="./done-vs-true/">«Hecho» no demuestra el efecto</a></h3><p>Un proceso puede terminar, fallar o agotar el tiempo sin resolver por sí solo qué ocurrió en el sistema afectado.</p></article>
+      <article class="series-card"><h3><a href="./effect-truth/">Quién determina qué cambió</a></h3><p>El dominio afectado aplica las reglas de su efecto. Guardar o mostrar una afirmación no le transfiere esa responsabilidad.</p></article>
+      <article class="series-card"><h3><a href="./evidence-and-truth/">Qué puede demostrar la evidencia</a></h3><p>Hashes, firmas y procedencia respaldan propiedades concretas. El alcance de la comprobación sigue siendo necesario.</p></article>
     </div>
     <div class="res-takeaway"><p>El ejecutor informa de su ejecución.</p><p>El dominio determina el efecto con la evidencia pertinente.</p><p>Una aprobación adicional se exige cuando lo requiere la política de la operación.</p></div>
   </div></section>
 
-  <section class="section" aria-labelledby="views-title"><div class="shell">
-    <div class="res-history"><div><p class="res-small-label">Dos vistas de RepoOps</p><h2 id="views-title">Componentes y responsabilidades.</h2><p>La vista técnica muestra los componentes y sus relaciones. La vista general resume las responsabilidades del sistema. Son dos niveles de lectura de la arquitectura potencial de RepoOps.</p></div><div class="cta-row"><a class="btn primary" href="./repoops/">Vista técnica <span aria-hidden="true">→</span></a><a class="btn secondary" href="./repoops/overview/">Vista general</a></div></div>
-  </div></section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · Atlas</span><nav aria-label="Pie"><a href="../repoops/">RepoOps</a><a href="../open-source/">Open source</a></nav></div></footer>
-<script src="../assets/site.js"></script>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="site-frame">
+    <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+  </div>
+</footer>
+<!-- /site:footer -->
 </body>
 </html>

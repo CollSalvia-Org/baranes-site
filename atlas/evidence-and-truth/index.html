@@ -19,16 +19,30 @@
   <link rel="stylesheet" href="../../assets/site.css">
   <link rel="stylesheet" href="../../assets/brand.css">
   <link rel="stylesheet" href="../../assets/atlas-articles-v2.css">
+  <link rel="stylesheet" href="../../assets/site-shell.css">
 </head>
 <body class="atlas-articles-v2">
-<a class="article-skip" href="#main">Saltar al artículo</a>
-<header class="topbar"><div class="shell topbar-inner">
-  <a class="brand" href="../../" aria-label="BARANES, inicio"><img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-  <nav class="nav" aria-label="Principal"><a data-nav href="../../">Inicio</a><a data-nav href="../../repoops/">RepoOps</a><a data-nav href="../../open-source/">Open source</a><a data-nav href="../">Atlas</a></nav>
-</div></header>
+<!-- site:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="site-frame site-header__inner">
+    <a class="site-brand" href="../../" aria-label="BARANES, inicio">
+      <img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
+      <span>BARANES</span>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../../">Inicio</a>
+      <a href="../../repoops/">RepoOps</a>
+      <a href="../../atlas/">Atlas BARANES</a>
+      <a href="../../articulos/" aria-current="location">Artículos</a>
+      <a href="../../open-source/">Open source</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
 <main id="main" tabindex="-1"><article class="fascicle-page">
   <section class="shell fascicle-hero" aria-labelledby="article-title">
-    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../">BARANES Atlas</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>03</span></nav>
+    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../../articulos/">Artículos</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>03</span></nav>
     <p class="eyebrow">Autoridad y evidencia · 03</p>
     <h1 id="article-title">Qué puede demostrar la evidencia</h1>
     <p class="fascicle-deck">Una evidencia puede ser sólida y demostrar una propiedad concreta. Para interpretar qué prueba hay que conocer su fuente, su objeto y sus límites.</p>
@@ -56,14 +70,19 @@
     <p>El consumidor necesita poder interpretar la evidencia: qué afirmación respalda, sobre qué material, con qué fuente o método y con qué límites conocidos. Las referencias o digests ayudan a enlazar ese contexto cuando corresponda.</p>
     <p>El producto decide cómo conservarlo junto al resultado. El core mínimo no exige un contrato de evidencia autónomo, un formato universal, un almacén general ni un servicio de atestaciones.</p>
     <div class="misconception"><p class="kicker">Límite de la garantía</p><h3>Una comprobación sólida mantiene su alcance.</h3><p>Un hash válido, una firma o un PASS pueden respaldar una decisión concreta. No transfieren por sí solos permisos técnicos, aprobación humana ni autoridad sobre todos los hechos descritos.</p></div>
-    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación del nuevo motor RepoOps ni de otros dominios.</p>
+    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación de RepoOps ni de otros dominios.</p>
   </div></section>
   <section class="section"><div class="shell fascicle-copy">
     <details class="technical-expander"><summary>Contexto y límites de la evidencia</summary><div class="technical-body"><p>Se conserva lo necesario para que el consumidor pueda consultar el resultado y comprender su alcance. Material, versión, fuente, método, referencias, incertidumbres y correcciones pueden ser pertinentes; no forman una lista universal de campos obligatorios.</p><p>La custodia conserva lo recibido y su procedencia. El dominio comprueba sus propios efectos. Cuando la política requiere una aprobación adicional, la evidencia la informa sin sustituirla.</p><p>Estos límites también se aplican a las revisiones de RepoOps: un informe debe corresponder al candidato concreto y a los requisitos aplicables.</p></div></details>
-    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../effect-truth/">← Quién determina qué cambió</a><a href="../">Índice del Atlas</a></nav>
+    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../effect-truth/">← Quién determina qué cambió</a><a href="../../articulos/">Todos los artículos</a></nav>
   </div></section>
 </article></main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · Autoridad y evidencia</span><nav aria-label="Pie"><a href="../">Atlas</a><a href="../repoops/">Mapa de RepoOps</a><a href="../../open-source/">Open source</a></nav></div></footer>
-<script src="../../assets/site.js"></script>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="site-frame">
+    <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+  </div>
+</footer>
+<!-- /site:footer -->
 </body>
 </html>
