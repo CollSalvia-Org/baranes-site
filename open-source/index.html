@@ -19,27 +19,13 @@
   <link rel="stylesheet" href="../assets/site.css">
   <link rel="stylesheet" href="../assets/brand.css">
   <link rel="stylesheet" href="../assets/resources-v2.css">
-  <link rel="stylesheet" href="../assets/site-shell.css">
 </head>
 <body class="resources-v2">
-<!-- site:header -->
-<a class="site-skip" href="#main">Saltar al contenido</a>
-<header class="site-header">
-  <div class="site-frame site-header__inner">
-    <a class="site-brand" href="../" aria-label="BARANES, inicio">
-      <img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
-      <span>BARANES</span>
-    </a>
-    <nav class="site-nav" aria-label="Principal">
-      <a href="../repoops/">RepoOps</a>
-      <a href="../atlas/">Atlas</a>
-      <a href="../blog/">Blog</a>
-      <a href="../open-source/" aria-current="page">Open source</a>
-      <a href="https://github.com/CollSalvia-Org">GitHub</a>
-    </nav>
-  </div>
-</header>
-<!-- /site:header -->
+<a class="res-skip" href="#main">Saltar al contenido</a>
+<header class="topbar"><div class="shell topbar-inner">
+  <a class="brand" href="../" aria-label="BARANES, inicio"><img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
+  <nav class="nav" aria-label="Principal"><a data-nav href="../">Inicio</a><a data-nav href="../repoops/">RepoOps</a><a data-nav href="./" class="active" aria-current="page">Open source</a><a data-nav href="../atlas/">Atlas</a></nav>
+</div></header>
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="sdd-title">
     <p class="eyebrow">Open source</p><h1 id="sdd-title">SDD Framework</h1>
@@ -68,21 +54,12 @@
   </div></section>
 
   <section class="section res-deep" aria-labelledby="relationship-title"><div class="shell">
-    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD y RepoOps</p><h2 id="relationship-title">El trabajo tiene criterios.<br>La operación tiene condiciones.</h2><p>SDD es la ruta funcional que usamos con RepoOps. El cliente prepara material y revisiones; el motor comprueba las condiciones de la operación y gobierna el efecto Git admitido.</p><p>El registro de funcionalidad pertenece al contrato del framework. RepoOps conserva sus propios recibos sobre lo que se admite, se comprueba y se incorpora a Git.</p><p><a href="../repoops/">Cómo utiliza RepoOps el ciclo SDD</a></p></div>
+    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD y RepoOps</p><h2 id="relationship-title">El trabajo tiene criterios.<br>La operación tiene condiciones.</h2><p>SDD es la ruta funcional inicial del nuevo RepoOps. El cliente prepara material y revisiones; el motor comprueba las condiciones de la operación y gobierna el efecto Git admitido.</p><p>El registro de funcionalidad pertenece al contrato del framework. Su existencia no fija la autoridad de estado ni la representación del motor sucesor: esos detalles siguen en definición.</p><div class="cta-row"><a class="btn primary" href="../atlas/repoops/">Ver la relación en el Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="../repoops/">Explorar RepoOps</a></div></div>
       <aside class="res-map-scope"><p class="res-small-label">Fuentes públicas</p><h3>Inspeccionable y reutilizable.</h3><p>SDD Framework se distribuye bajo Apache License 2.0. El repositorio contiene los contratos, las herramientas, sus pruebas y la documentación.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Licencia Apache-2.0 <span aria-hidden="true">→</span></a></div></aside>
     </div>
   </div></section>
 </main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <div class="site-frame site-footer__inner">
-    <p>BARANES</p>
-    <nav aria-label="Pie de página">
-      <a href="../#contacto">Contacto</a>
-      <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Oriol en LinkedIn</a>
-    </nav>
-  </div>
-</footer>
-<!-- /site:footer -->
+<footer class="footer"><div class="shell footer-inner"><span>BARANES · Open source</span><nav aria-label="Pie"><a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a><a href="../atlas/">Atlas</a></nav></div></footer>
+<script src="../assets/site.js"></script>
 </body>
 </html>

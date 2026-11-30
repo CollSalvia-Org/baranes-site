@@ -12,7 +12,7 @@
   const DATA = {
     view: {x: 0, y: 40, w: 1810, h: 1010},
     zones: [
-      ['zone-feature', 18, 65, 1772, 170, 'SDD · RUTA FUNCIONAL', 'El ciclo del framework orienta el trabajo. RepoOps comprueba las condiciones de la operación.'],
+      ['zone-feature', 18, 65, 1772, 170, 'SDD · RUTA FUNCIONAL INICIAL', 'Referencia del framework. La variante, los gates y sus retornos concretos siguen en definición para RepoOps.'],
       ['zone-artifacts', 18, 280, 1772, 270, 'CLIENTES EXTERNOS · PREPARAN Y REVISAN EL TRABAJO', 'Cognición fuera del motor. Pre-SDD es opcional; no se exige una seed adoptada.'],
       ['zone-engine', 18, 590, 1772, 420, 'REPOOPS · GOBIERNA LA OPERACIÓN Y SU EFECTO', 'Responsabilidades integrables. Este mapa no prescribe servicios, objetos, transportes ni una cadena de contratos.']
     ],
@@ -36,10 +36,10 @@
     ['validation', 'audit'].includes(id) ? 'gate' : id === 'implementation' ? 'implementation' : id === 'closed' ? 'close' : 'phase',
     'SDD FRAMEWORK', title, note, {
       kind: 'REFERENCIA DEL FRAMEWORK', status: 'SDD Framework · open source', summary,
-      caps: [['Ámbito', 'Ciclo de trabajo'], ['RepoOps', 'Ruta probada internamente']],
+      caps: [['Ámbito', 'Ciclo de trabajo'], ['RepoOps nuevo', 'Integración por demostrar']],
       receives: ['Material y requisitos pertinentes de la funcionalidad.'],
       produces: ['Documentos o resultados de la etapa, según el framework y la ruta aplicable.'],
-      does: ['En la ruta probada, VERIFY y AUDIT preceden a la incorporación al canónico.', 'Las condiciones aplicables se consultan en cada operación.', 'Una etapa SDD no concede permisos técnicos sobre Git.'], sdd: true
+      does: ['Este recorrido de referencia no fija el momento del commit ni la autoridad de estado del nuevo motor.', 'La variante, los gates y los retornos concretos del primer producto siguen en definición.', 'Una etapa SDD no concede permisos técnicos sobre Git.'], sdd: true
     }));
   node('architect', 70, 350, 360, 86, 'wrapper-ai', 'CLIENTE EXTERNO', 'Architect', 'diseño · especificación · preparación', {
     kind: 'COGNICIÓN FUERA DEL MOTOR', status: 'Dirección adoptada · cliente externo',
@@ -90,12 +90,12 @@
     does: ['La prosa, el rol del cliente o un informe no sustituyen el límite técnico.', 'ApprovalRecord v2 solo se aplica cuando se requiere asentimiento; no autentica a la persona física.', 'No exige una cadena de capacidades, reservas o contratos históricos.']
   });
   node('operation', 790, 680, 340, 86, 'runner', 'OPERACIÓN ACOTADA', 'Candidato y efecto Git', 'material fijado · comprobaciones aplicables', {
-    kind: 'OPERACIÓN DEL DOMINIO REPOPS', status: 'RepoOps en uso interno · en desarrollo',
+    kind: 'OPERACIÓN DEL DOMINIO REPOPS', status: 'Dirección adoptada · integración por demostrar',
     summary: 'El motor comprueba material fijado y gobierna el efecto Git admitido. Tests, builds y hooks son ejecución de código y requieren límites de acceso apropiados.',
     caps: [['Primer resultado', 'Commit recuperable'], ['Push inicial', 'Manual con Git']],
     receives: ['Petición admitida, base explícita, candidato fijado e inputs pertinentes.'],
     produces: ['Las comprobaciones y el efecto que admita la operación, con referencias consultables.'],
-    does: ['No contiene Architect, implementadores ni revisores cognitivos internos.', 'VERIFY y AUDIT preceden a la incorporación en la ruta probada.', 'No promete push, PR, merge o sincronización automáticos en el primer MVP.', 'La implementación anterior y sus pruebas no acreditan el nuevo recorrido integrado.']
+    does: ['No contiene Architect, implementadores ni revisores cognitivos internos.', 'No fija aquí el orden del commit respecto de VERIFY/AUDIT ni la autoridad concreta del estado SDD.', 'No promete push, PR, merge o sincronización automáticos en el primer MVP.', 'La implementación anterior y sus pruebas no acreditan el nuevo recorrido integrado.']
   });
   node('result', 1330, 680, 300, 86, 'evidence', 'RESULTADO', 'Qué ocurrió', 'consultable · evidencia · límites', {
     kind: 'RESPONSABILIDAD DEL CORE', status: 'Core mínimo vigente · diseño adoptado',
@@ -106,7 +106,7 @@
     does: ['Un PASS, un hash o un informe no acreditan por sí solos todo el efecto.', 'Fallo de contenido, falta de entorno y no ejecutado deben distinguirse.', 'No impone EvidenceEnvelope, un almacén universal de jobs ni un schema aún no adoptado.']
   });
   node('recovery', 1330, 855, 300, 86, 'queue', 'RECUPERACIÓN · SI APLICA', 'Consultar y reconciliar', 'antes de repetir un efecto incierto', {
-    kind: 'RESPONSABILIDAD CONDICIONAL DEL CORE', status: 'Core mínimo vigente · recuperación según la operación',
+    kind: 'RESPONSABILIDAD CONDICIONAL DEL CORE', status: 'Core mínimo vigente · integración por demostrar',
     summary: 'Cuando una interrupción puede dejar un efecto parcial, desconocido o duplicado, se consulta y reconcilia el estado del dominio antes de decidir otro intento.',
     caps: [['Aplicación', 'Cuando el efecto lo requiere'], ['Reintento', 'Sin permiso automático']],
     receives: ['Resultado incierto y referencias suficientes del material y del efecto.'],
@@ -166,8 +166,8 @@
     }
     const annotations = [
       [70, 855, 'PRIMER MVP · LOCAL', 'Motor y canónico en el mismo host. Commit recuperable; push manual.'],
-      [70, 915, 'RECORRIDO PROBADO', 'VERIFY y AUDIT preceden a la incorporación al canónico.'],
-      [70, 975, 'ESTADO ACTUAL', 'Operativo en BARANES. En desarrollo y pendiente de validación externa.']
+      [70, 915, 'SIGUE EN DEFINICIÓN', 'Contrato de entrada, autoridad de estado, gates y momento del efecto.'],
+      [70, 975, 'ESTADO REAL', 'Hay piezas y pruebas previas. El motor nuevo aún no tiene un recorrido integrado demostrado.']
     ];
     for (const [x, y, title, text] of annotations) {
       let t = X('text', {class: 'zone-title', x, y}); t.textContent = title; Z.appendChild(t);
@@ -290,10 +290,6 @@
   document.getElementById('fit').addEventListener('click', fit);
   textToggle?.addEventListener('click', () => setTextView(!textual));
   window.addEventListener('resize', () => { if (!customView && !textual) fit(); });
-  const previousMap = svg.closest('details');
-  previousMap?.addEventListener('toggle', () => {
-    if (previousMap.open && !customView && !textual) fit();
-  });
   renderZones(); renderEdges(); renderNodes(); renderTextView(); applyView();
   document.body.dataset.atlasMode = 'view';
   status.textContent = 'Selecciona un nodo para ver su detalle · arrastra el fondo para desplazar · +/− para ampliar';
