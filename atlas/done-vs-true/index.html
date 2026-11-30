@@ -3,84 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>«Hecho» no demuestra el efecto — BARANES Atlas</title>
-  <meta name="description" content="El resultado de una ejecución y el estado que dejó son hechos distintos. Un timeout o una respuesta perdida no autorizan a repetir a ciegas.">
-  <meta name="theme-color" content="#0b1827">
-  <link rel="canonical" href="https://baranes.ai/atlas/done-vs-true/">
-  <meta property="og:title" content="«Hecho» no demuestra el efecto — BARANES Atlas">
-  <meta property="og:description" content="El resultado de una ejecución y el estado que dejó son hechos distintos. Un timeout o una respuesta perdida no autorizan a repetir a ciegas.">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://baranes.ai/atlas/done-vs-true/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="«Hecho» no demuestra el efecto — BARANES Atlas">
-  <meta name="twitter:description" content="El resultado de una ejecución y el estado que dejó son hechos distintos. Un timeout o una respuesta perdida no autorizan a repetir a ciegas.">
-  <link rel="icon" type="image/svg+xml" href="../../assets/baranes-symbol-teal.svg">
-  <link rel="preload" href="../../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../../assets/site.css">
-  <link rel="stylesheet" href="../../assets/brand.css">
-  <link rel="stylesheet" href="../../assets/atlas-articles-v2.css">
-  <link rel="stylesheet" href="../../assets/site-shell.css">
+  <title>«Hecho» no demuestra el efecto — BARANES</title>
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://baranes.ai/blog/done-vs-true/">
+  <meta http-equiv="refresh" content="0;url=../../blog/done-vs-true/">
 </head>
-<body class="atlas-articles-v2">
-<!-- site:header -->
-<a class="site-skip" href="#main">Saltar al contenido</a>
-<header class="site-header">
-  <div class="site-frame site-header__inner">
-    <a class="site-brand" href="../../" aria-label="BARANES, inicio">
-      <img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
-      <span>BARANES</span>
-    </a>
-    <nav class="site-nav" aria-label="Principal">
-      <a href="../../">Inicio</a>
-      <a href="../../repoops/">RepoOps</a>
-      <a href="../../atlas/">Atlas BARANES</a>
-      <a href="../../articulos/" aria-current="location">Artículos</a>
-      <a href="../../open-source/">Open source</a>
-    </nav>
-  </div>
-</header>
-<!-- /site:header -->
-<main id="main" tabindex="-1"><article class="fascicle-page">
-  <section class="shell fascicle-hero" aria-labelledby="article-title">
-    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../../articulos/">Artículos</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>01</span></nav>
-    <p class="eyebrow">Autoridad y evidencia · 01</p>
-    <h1 id="article-title">«Hecho» no demuestra el efecto</h1>
-    <p class="fascicle-deck">Un worker puede informar correctamente de lo que ejecutó. Saber qué cambió en el sistema exige comprobar el efecto que importa.</p>
-    <p class="article-status">Principios del core mínimo · diseño vigente</p>
-    <div class="concept-equation"><span>RESULTADO DE EJECUCIÓN</span><strong>≠</strong><span>EFECTO COMPROBADO</span></div>
-    <div class="authority-diagram diagram-linear" aria-label="El ejecutor aporta su declaración y observaciones al dominio que comprueba el efecto">
-      <div class="authority-node claim"><span>Ejecutor</span><b>Qué ejecuté y observé</b><small>inicio · proceso · salida · observaciones directas</small></div>
-      <div class="authority-edge"><span>declaración y evidencia</span><b aria-hidden="true">→</b></div>
-      <div class="authority-node authority"><span>Dominio afectado</span><b>Qué cambió realmente</b><small>aplica las comprobaciones pertinentes para ese efecto</small></div>
-    </div>
-    <p class="fascicle-takeaway">Terminar describe una ejecución. El efecto describe el estado que esa ejecución pudo cambiar.</p>
-  </section>
-  <section class="section fascicle-read"><div class="shell fascicle-copy">
-    <div class="section-head"><p class="kicker">Dos preguntas relacionadas</p><h2>Qué se ejecutó y qué cambió.</h2></div>
-    <p>Un proceso termina y devuelve un resultado. Ese dato permite saber cómo acabó la ejecución observada. Para concluir que el cambio previsto existe, también importan el material utilizado, el estado del sistema y las condiciones de la operación.</p>
-    <p>El ejecutor puede aportar hechos precisos sobre su propio trabajo: qué inició, qué proceso ejecutó, qué salida recibió y qué observó directamente. Esos hechos conservan su valor y su alcance.</p>
-    <h3>La ejecución y el efecto pueden divergir.</h3>
-    <p>Un proceso puede terminar bien y dejar un estado distinto del esperado por un cambio concurrente. También puede fallar después de producir una parte del efecto, o todo. Un timeout puede llegar después de que un sistema externo haya aceptado la operación.</p>
-    <div class="concept-stack"><code>Proceso correcto ≠ efecto correcto</code><code>Proceso fallido ≠ ausencia de efecto</code><code>Timeout ≠ ausencia de efecto</code><code>Resultado perdido ≠ permiso para reintentar</code></div>
-    <h3>Consultar antes de repetir.</h3>
-    <p>Una respuesta perdida deja una pregunta abierta. El dominio debe consultar y reconciliar cuando la interrupción pueda haber dejado un efecto parcial, desconocido o duplicado. Repetir sin resolver esa incertidumbre puede crear un segundo efecto.</p>
-    <p>El retorno del cliente tampoco demuestra que todos los procesos hayan terminado. La recuperación debe considerar el estado que sigue vivo y conservar el material necesario para decidir cómo continuar.</p>
-    <div class="misconception"><p class="kicker">Comprobación proporcional</p><h3>La evidencia necesaria depende del efecto.</h3><p>No se exige un verificador independiente universal para cada ejecución. El dominio aplica las comprobaciones que requiere la operación; en algunos casos las observaciones del propio ejecutor pueden ser suficientes.</p></div>
-    <h3>Un ejemplo sobre Git.</h3>
-    <p>Encontrar un commit tras un timeout aporta un dato relevante. Para atribuirlo al cambio solicitado hay que contrastar su repositorio, su base y su contenido. Esa determinación permite decidir si hubo efecto y evita un reintento automático basado solo en el timeout.</p>
-    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación de RepoOps ni de otros dominios.</p>
-  </div></section>
-  <section class="section"><div class="shell fascicle-copy">
-    <details class="technical-expander"><summary>Cómo encaja en el core mínimo</summary><div class="technical-body"><p>El resultado distingue lo admitido, el inicio, la declaración del ejecutor y el efecto comprobado. La recuperación se aplica cuando el efecto puede quedar incierto.</p><p>Estas responsabilidades pueden vivir en el mismo proceso o registro. Separarlas en el razonamiento no obliga a crear servicios, objetos o gates adicionales.</p><p>La admisión comprueba permisos y condiciones antes del efecto. La aprobación humana se incorpora solo cuando la política de esa operación la requiere.</p></div></details>
-    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../../articulos/">Todos los artículos</a><a href="../effect-truth/">Quién determina qué cambió →</a></nav>
-  </div></section>
-</article></main>
-<!-- site:footer -->
-<footer class="site-footer">
-  <div class="site-frame">
-    <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
-  </div>
-</footer>
-<!-- /site:footer -->
+<body>
+  <main>
+    <h1>«Hecho» no demuestra el efecto</h1>
+    <p><a href="../../blog/done-vs-true/">Continuar al blog de BARANES</a></p>
+  </main>
 </body>
 </html>

@@ -108,6 +108,25 @@
 
 .site-footer p {
   margin: 0;
+  letter-spacing: .12em;
+  font-weight: 650;
+}
+
+.site-footer__inner,
+.site-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.site-footer__inner {
+  justify-content: space-between;
+}
+
+.site-footer a {
+  text-decoration: underline;
+  text-underline-offset: .22em;
 }
 
 @media (max-width: 580px) {

@@ -1,0 +1,14 @@
+name: Contacto con BARANES
+description: Proponer una prueba de RepoOps o una colaboración con BARANES.
+title: "[Contacto] "
+body:
+  - type: markdown
+    attributes:
+      value: Este mensaje se publicará en GitHub. Evita incluir datos privados o credenciales.
+  - type: textarea
+    id: message
+    attributes:
+      label: ¿Qué te gustaría probar o proponer?
+      description: Cuéntanos qué cambio, flujo de trabajo o colaboración te interesa.
+    validations:
+      required: true

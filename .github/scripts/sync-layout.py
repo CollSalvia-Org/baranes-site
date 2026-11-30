@@ -8,11 +8,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 NAVIGATION = {
-    "": "Inicio",
     "repoops/": "RepoOps",
-    "atlas/": "Atlas BARANES",
-    "articulos/": "Artículos",
+    "atlas/": "Atlas",
+    "blog/": "Blog",
     "open-source/": "Open source",
+    "https://github.com/CollSalvia-Org": "GitHub",
 }
 PAGES = {
     "index.html": "",
@@ -20,17 +20,22 @@ PAGES = {
     "repoops/mapa/index.html": "repoops/",
     "repoops/mapa/general/index.html": "repoops/",
     "atlas/index.html": "atlas/",
-    "articulos/index.html": "articulos/",
-    "atlas/done-vs-true/index.html": "articulos/",
-    "atlas/effect-truth/index.html": "articulos/",
-    "atlas/evidence-and-truth/index.html": "articulos/",
+    "blog/index.html": "blog/",
+    "blog/done-vs-true/index.html": "blog/",
+    "blog/effect-truth/index.html": "blog/",
+    "blog/evidence-and-truth/index.html": "blog/",
     "open-source/index.html": "open-source/",
     "404.html": None,
 }
 
 
+def site_root(path):
+    return "/" if path.name == "404.html" else "../" * len(path.parent.parts) or "./"
+
+
 def header(path, section):
-    root = "/" if section is None else "../" * len(path.parent.parts) or "./"
+    root = site_root(path)
+    home = ' aria-current="page"' if section == "" else ""
     links = []
     for destination, label in NAVIGATION.items():
         current = ""
@@ -38,12 +43,13 @@ def header(path, section):
             is_section_home = path.as_posix() == f"{destination}index.html"
             state = "page" if is_section_home else "location"
             current = f' aria-current="{state}"'
-        links.append(f'      <a href="{root}{destination}"{current}>{label}</a>')
+        href = destination if destination.startswith("https://") else root + destination
+        links.append(f'      <a href="{href}"{current}>{label}</a>')
     navigation = "\n".join(links)
     return f"""<a class="site-skip" href="#main">Saltar al contenido</a>
 <header class="site-header">
   <div class="site-frame site-header__inner">
-    <a class="site-brand" href="{root}" aria-label="BARANES, inicio">
+    <a class="site-brand" href="{root}" aria-label="BARANES, inicio"{home}>
       <img src="{root}assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
       <span>BARANES</span>
     </a>
@@ -54,9 +60,14 @@ def header(path, section):
 </header>"""
 
 
-FOOTER = """<footer class="site-footer">
-  <div class="site-frame">
-    <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+def footer(path):
+    return f"""<footer class="site-footer">
+  <div class="site-frame site-footer__inner">
+    <p>BARANES</p>
+    <nav aria-label="Pie de página">
+      <a href="{site_root(path)}#contacto">Contacto</a>
+      <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Oriol en LinkedIn</a>
+    </nav>
   </div>
 </footer>"""
 
@@ -66,7 +77,7 @@ def replace_section(html, section, fragment):
     end = f"<!-- /site:{section} -->"
     updated, count = re.subn(
         re.escape(start) + r".*?" + re.escape(end),
-        f"{start}\n{fragment}\n{end}",
+        lambda _: f"{start}\n{fragment}\n{end}",
         html,
         flags=re.DOTALL,
     )
@@ -81,10 +92,11 @@ def main():
     args = parser.parse_args()
     drift = []
     for filename, section in PAGES.items():
-        page = ROOT / filename
+        relative = Path(filename)
+        page = ROOT / relative
         original = page.read_text(encoding="utf-8")
-        updated = replace_section(original, "header", header(Path(filename), section))
-        updated = replace_section(updated, "footer", FOOTER)
+        updated = replace_section(original, "header", header(relative, section))
+        updated = replace_section(updated, "footer", footer(relative))
         if updated != original:
             if args.check:
                 drift.append(filename)

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quién determina qué cambió — BARANES</title>
+  <meta name="description" content="Cada dominio comprueba sus propios efectos bajo las reglas que corresponden a su estado. Guardar o mostrar un dato no concede autoridad sobre su significado.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/blog/effect-truth/">
+  <meta property="og:title" content="Quién determina qué cambió — BARANES">
+  <meta property="og:description" content="Cada dominio comprueba sus propios efectos bajo las reglas que corresponden a su estado. Guardar o mostrar un dato no concede autoridad sobre su significado.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://baranes.ai/blog/effect-truth/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Quién determina qué cambió — BARANES">
+  <meta name="twitter:description" content="Cada dominio comprueba sus propios efectos bajo las reglas que corresponden a su estado. Guardar o mostrar un dato no concede autoridad sobre su significado.">
+  <link rel="icon" type="image/svg+xml" href="../../assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="../../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/brand.css">
+  <link rel="stylesheet" href="../../assets/atlas-articles-v2.css">
+  <link rel="stylesheet" href="../../assets/site-shell.css">
+</head>
+<body class="atlas-articles-v2">
+<!-- site:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="site-frame site-header__inner">
+    <a class="site-brand" href="../../" aria-label="BARANES, inicio">
+      <img src="../../assets/baranes-symbol-teal.svg" width="38" height="38" alt="">
+      <span>BARANES</span>
+    </a>
+    <nav class="site-nav" aria-label="Principal">
+      <a href="../../repoops/">RepoOps</a>
+      <a href="../../atlas/">Atlas</a>
+      <a href="../../blog/" aria-current="location">Blog</a>
+      <a href="../../open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org">GitHub</a>
+    </nav>
+  </div>
+</header>
+<!-- /site:header -->
+<main id="main" tabindex="-1"><article class="fascicle-page">
+  <section class="shell fascicle-hero" aria-labelledby="article-title">
+    <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="../">Blog</a><span aria-hidden="true">/</span><span>Autoridad y evidencia</span><span aria-hidden="true">/</span><span>02</span></nav>
+    <p class="eyebrow">Autoridad y evidencia · 02</p>
+    <h1 id="article-title">Quién determina qué cambió</h1>
+    <p class="fascicle-deck">La responsabilidad de comprobar un efecto corresponde al dominio cuyo estado se ha cambiado. La ubicación del dato o el nombre del componente no deciden esa responsabilidad.</p>
+    <p class="article-status">Principios del core mínimo · diseño vigente</p>
+    <div class="concept-equation concept-equation-stack"><span>DOMINIO AFECTADO</span><strong>→</strong><span>DETERMINA SUS EFECTOS Y SU RECUPERACIÓN</span></div>
+    <div class="authority-diagram diagram-domain" aria-label="La ejecución, la evidencia y las observaciones aportan información al dominio que comprueba el efecto">
+      <div class="authority-inputs"><div class="authority-node claim"><span>Ejecución</span><b>declaración</b></div><div class="authority-node evidence"><span>Evidencia</span><b>contexto y soporte</b></div><div class="authority-node evidence"><span>Observaciones</span><b>estado observado</b></div></div>
+      <div class="authority-edge vertical"><span>información pertinente</span><b aria-hidden="true">↓</b></div>
+      <div class="authority-node authority wide"><span>Dominio afectado</span><b>Comprueba qué efecto existe</b><small>según las condiciones aplicables a su estado</small></div>
+    </div>
+    <p class="fascicle-takeaway">Una misma herramienta puede ejecutar operaciones de varios dominios. Cada dominio conserva las reglas de sus efectos.</p>
+  </section>
+  <section class="section fascicle-read"><div class="shell fascicle-copy">
+    <div class="section-head"><p class="kicker">Responsabilidad del dominio</p><h2>La autoridad sigue al efecto.</h2></div>
+    <p>Una operación sobre Git depende del repositorio, la base, las refs y los objetos pertinentes. Una publicación depende de qué artefacto queda visible. Una operación de host depende de su estado efectivo y de las observaciones necesarias para comprobarlo.</p>
+    <p>Las tres pueden utilizar un shell, una API o el mismo mecanismo de ejecución. Eso no convierte sus efectos en la misma cosa ni obliga a compartir un workflow.</p>
+    <h3>Guardar y mostrar son responsabilidades útiles.</h3>
+    <p>Un registro conserva lo recibido y su procedencia. Una cola puede registrar entregas. Un Dashboard muestra una proyección del estado. Esas funciones ayudan a consultar y reconstruir lo ocurrido; no convierten automáticamente una afirmación recibida en un hecho comprobado del dominio.</p>
+    <div class="concept-stack two"><code>Guardar una afirmación ≠ comprobar su efecto</code><code>Responsabilidad ≠ servicio separado</code></div>
+    <p>Una proyección que muestra <code>PASS</code> no añade una comprobación nueva. Para interpretar ese resultado importan el objeto comprobado, el método y los límites de la evidencia que lo respalda.</p>
+    <h3>Permisos antes del efecto.</h3>
+    <p>El dominio comprueba los permisos técnicos, el alcance y las condiciones aplicables. La conversación puede preparar una petición; el nombre de un rol, la prosa o un informe no sustituyen el límite técnico donde se ejecuta la operación.</p>
+    <p>Cuando la política exige asentimiento humano, se conserva qué se presentó y qué respuesta se recibió. Ese registro no autentica por sí solo a la persona física ni amplía los permisos de ejecución.</p>
+    <h3>Recuperar también depende del dominio.</h3>
+    <p>Determinar qué cambió y decidir cómo continuar son preguntas relacionadas. Si el efecto es incierto, el dominio consulta y reconcilia antes de repetir. Las condiciones para recuperar una operación Git no tienen por qué ser las mismas que para una publicación o un cambio de host.</p>
+    <div class="misconception"><p class="kicker">Responsabilidades integrables</p><h3>El core no prescribe una topología.</h3><p>Un proceso puede reunir varias responsabilidades. Petición, admisión, resultado y recuperación aplicable no imponen cuatro servicios, cuatro objetos ni un almacén universal de trabajos.</p></div>
+    <p class="article-scope"><strong>Alcance.</strong> Estos principios forman parte del core mínimo vigente. Explican responsabilidades y límites; no acreditan por sí solos la implementación de RepoOps ni de otros dominios.</p>
+  </div></section>
+  <section class="section"><div class="shell fascicle-copy">
+    <details class="technical-expander"><summary>Comprobación del efecto y decisiones adicionales</summary><div class="technical-body"><p>Comprobar que un cambio existe no concede por sí solo permiso para otra operación. Cada efecto posterior conserva su propia admisión y las condiciones que le correspondan.</p><p>Una aprobación humana es condicional a la política. Este principio no establece una etapa universal de aceptación después de cada resultado ni exige una autoridad física separada.</p><p>RepoOps ilustra el caso de los repositorios. Sus mecanismos Git no se convierten por ello en una capa universal de verdad para todos los dominios.</p></div></details>
+    <nav class="fascicle-nav" aria-label="Serie de autoridad y evidencia"><a href="../done-vs-true/">← «Hecho» no demuestra el efecto</a><a href="../">Índice del blog</a><a href="../evidence-and-truth/">Qué puede demostrar la evidencia →</a></nav>
+  </div></section>
+</article></main>
+<!-- site:footer -->
+<footer class="site-footer">
+  <div class="site-frame site-footer__inner">
+    <p>BARANES</p>
+    <nav aria-label="Pie de página">
+      <a href="../../#contacto">Contacto</a>
+      <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Oriol en LinkedIn</a>
+    </nav>
+  </div>
+</footer>
+<!-- /site:footer -->
+</body>
+</html>
