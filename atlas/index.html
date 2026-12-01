@@ -11,27 +11,53 @@
   <meta property="og:description" content="Peticiones, admisión, resultados y recuperación aplicable. Explora el mapa de RepoOps y los principios sobre efectos y evidencia.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/atlas/">
-  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Atlas — BARANES">
   <meta name="twitter:description" content="El modelo técnico, sus efectos y sus límites.">
   <link rel="icon" type="image/svg+xml" href="../assets/baranes-symbol-teal.svg">
-  <link rel="preload" href="../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/brand.css">
-  <link rel="stylesheet" href="../assets/resources-v2.css">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+    <link rel="stylesheet" href="../assets/resources-v2.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
 </head>
 <body class="resources-v2">
-<a class="res-skip" href="#main">Saltar al contenido</a>
-<header class="topbar"><div class="shell topbar-inner">
-  <a class="brand" href="../" aria-label="BARANES, inicio"><img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-  <nav class="nav" aria-label="Principal"><a data-nav href="../">Inicio</a><a data-nav href="../repoops/">RepoOps</a><a data-nav href="../open-source/">Open source</a><a data-nav href="./" class="active" aria-current="page">Atlas</a></nav>
-</div></header>
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/" aria-current="page">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="atlas-title">
     <p class="eyebrow">Profundidad técnica</p>
     <h1 id="atlas-title">El modelo,<br><span>sus efectos y sus límites.</span></h1>
     <p class="res-lead">BARANES permite distinguir qué se pide, qué se admite y qué ha ocurrido. Este Atlas explica sus responsabilidades y cómo se aplican al primer dominio: RepoOps.</p>
-    <div class="res-labels"><span>Core mínimo vigente</span><span>Nuevo motor en desarrollo</span></div>
+    <div class="res-labels"><span>Core mínimo vigente</span><span>RepoOps operativo y probado</span></div>
   </section>
 
   <section class="section res-deep" id="core" aria-labelledby="core-title"><div class="shell">
@@ -52,25 +78,31 @@
         <div class="cta-row"><a class="btn primary" href="./repoops/">Vista técnica <span aria-hidden="true">→</span></a><a class="btn secondary" href="./repoops/overview/">Vista general</a></div>
         <p class="res-caption">Selecciona un nodo para leer su alcance. El mapa permite desplazar y ampliar la vista; también ofrece lectura textual.</p>
       </div>
-      <aside class="res-map-scope" aria-labelledby="scope-title"><p class="res-small-label">Alcance de esta vista</p><h3 id="scope-title">Una dirección adoptada.<br>Una integración por demostrar.</h3><p>El primer MVP es local, con un commit recuperable y push manual del operador.</p><p>Los mecanismos del legado tienen pruebas de alcance propio. El nuevo recorrido integrado todavía debe demostrarse; el diagrama no acredita su implementación.</p><p class="res-scope-open">La variante SDD, la autoridad concreta del estado y el momento de incorporación al canónico siguen en definición.</p></aside>
+      <aside class="res-map-scope" aria-labelledby="scope-title"><p class="res-small-label">Alcance de esta vista</p><h3 id="scope-title">RepoOps operativo.<br>Primer recorrido probado.</h3><p>El primer MVP es local, con un commit recuperable y push manual del operador.</p><p>RepoOps ya funciona y su primer recorrido integrado se ha probado. El mapa explica las responsabilidades y los límites del modelo.</p><p class="res-scope-open">La validación y las ampliaciones siguen en curso.</p></aside>
     </div>
   </div></section>
 
-  <section class="section res-deep" id="authority-boundaries" aria-labelledby="articles-title"><div class="shell">
-    <div class="section-head"><p class="kicker">Tres lecturas</p><h2 id="articles-title">Ejecución, efecto y evidencia.</h2><p>Terminar una tarea, determinar qué cambió y aportar evidencia son actos relacionados. Conviene saber qué establece cada uno.</p></div>
-    <div class="series-index">
-      <article class="series-card"><p class="num">01 · EJECUCIÓN Y EFECTO</p><h3>«Hecho» no demuestra el efecto</h3><p>Un proceso puede terminar, fallar o agotar el tiempo sin resolver por sí solo qué ocurrió en el sistema afectado.</p><a href="./done-vs-true/">Leer el artículo <span aria-hidden="true">→</span></a></article>
-      <article class="series-card"><p class="num">02 · RESPONSABILIDAD DEL DOMINIO</p><h3>Quién determina qué cambió</h3><p>El dominio afectado aplica las reglas de su efecto. Guardar o mostrar una afirmación no le transfiere esa responsabilidad.</p><a href="./effect-truth/">Leer el artículo <span aria-hidden="true">→</span></a></article>
-      <article class="series-card"><p class="num">03 · LÍMITES DE LA EVIDENCIA</p><h3>Qué puede demostrar la evidencia</h3><p>Hashes, firmas y procedencia respaldan propiedades concretas. El alcance de la comprobación sigue siendo necesario.</p><a href="./evidence-and-truth/">Leer el artículo <span aria-hidden="true">→</span></a></article>
-    </div>
-    <div class="res-takeaway"><p>El ejecutor informa de su ejecución.</p><p>El dominio determina el efecto con la evidencia pertinente.</p><p>Una aprobación adicional se exige cuando lo requiere la política de la operación.</p></div>
-  </div></section>
-
-  <section class="section" aria-labelledby="views-title"><div class="shell">
-    <div class="res-history"><div><p class="res-small-label">Dos vistas de RepoOps</p><h2 id="views-title">Componentes y responsabilidades.</h2><p>La vista técnica muestra los componentes y sus relaciones. La vista general resume las responsabilidades del sistema. Son dos niveles de lectura de la arquitectura potencial de RepoOps.</p></div><div class="cta-row"><a class="btn primary" href="./repoops/">Vista técnica <span aria-hidden="true">→</span></a><a class="btn secondary" href="./repoops/overview/">Vista general</a></div></div>
+  <section class="section res-deep" id="authority-boundaries"><div class="shell">
+    <p>Ejecución, efecto y evidencia. <a class="res-text-link" href="../articulos/">Ver el Blog</a>.</p>
   </div></section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · Atlas</span><nav aria-label="Pie"><a href="../repoops/">RepoOps</a><a href="../open-source/">Open source</a></nav></div></footer>
-<script src="../assets/site.js"></script>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
 </body>
 </html>

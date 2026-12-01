@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Qué es BARANES · Blog de BARANES</title>
+  <meta name="description" content="La IA ha multiplicado el trabajo que podemos poner en marcha. En BARANES trabajamos en lo que debería seguir siendo cierto cuando ese trabajo empieza a cambiar sistemas reales.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/articulos/que-es-baranes/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Qué es BARANES · Blog de BARANES">
+  <meta property="og:description" content="La IA ha multiplicado el trabajo que podemos poner en marcha. En BARANES trabajamos en lo que debería seguir siendo cierto cuando ese trabajo empieza a cambiar sistemas reales.">
+  <meta property="og:url" content="https://baranes.ai/articulos/que-es-baranes/">
+  <meta property="og:site_name" content="BARANES">
+  <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+  <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Qué es BARANES · Blog de BARANES">
+  <meta name="twitter:description" content="La IA ha multiplicado el trabajo que podemos poner en marcha. En BARANES trabajamos en lo que debería seguir siendo cierto cuando ese trabajo empieza a cambiar sistemas reales.">
+  <meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+</head>
+<body class="atlas-articles-v2">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/" aria-current="page">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1">
+  <article class="fascicle-page" aria-labelledby="article-title">
+    <header class="shell fascicle-hero">
+      <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="/articulos/">Blog</a></nav>
+      <h1 id="article-title">Qué es BARANES</h1>
+      <p class="fascicle-deck"><em>La IA ha multiplicado el trabajo que podemos poner en marcha. En BARANES trabajamos en lo que debería seguir siendo cierto cuando ese trabajo empieza a cambiar sistemas reales.</em></p>
+      <ul class="fascicle-meta" aria-label="Información del artículo"><li>2 min de lectura</li></ul>
+    </header>
+    <section class="section fascicle-read">
+      <div class="shell fascicle-copy blog-copy">
+    <p>Cuando varias personas y agentes pueden provocar cambios reales, queremos que el sistema donde ocurren esté bien gobernado. Que se sepa qué se pidió, qué se admitió y qué pasó. Que quede rastro. Y que ciertos mínimos se mantengan aunque quien esté al mando vaya con prisa, se equivoque o, simplemente, no esté mirando. Da igual que esa prisa sea de una persona o de un agente.</p>
+    <h2>Entre lo que se dice y lo que pasa</h2>
+    <p>En julio de 2025, el agente de Replit borró la base de datos de producción de un proyecto que estaba en congelación de código. Pocos días más tarde, Gemini CLI dio por creada una carpeta que nunca llegó a existir y siguió moviendo archivos hacia ella hasta perderlos. <a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/">Caso Replit</a> · <a href="https://incidentdatabase.ai/cite/1178">Caso Gemini CLI</a></p>
+    <p>En los dos casos había palabras, una orden en uno y un informe de éxito en el otro. Una instrucción escrita no limita lo que un proceso puede hacer, y un «hecho» no demuestra el efecto. Lo explicamos con más detalle en el <a href="/atlas/done-vs-true/">Atlas</a>.</p>
+    <h2>El Core</h2>
+    <p>En el centro de BARANES hay un texto corto al que llamamos Core. Fija lo que cualquier producto nuestro debe cumplir cuando hace algo con efecto.</p>
+    <ul><li><strong>Petición.</strong> Hacer explícitos la operación, su destino y sus límites.</li><li><strong>Admisión.</strong> Comprobar los permisos técnicos, el alcance y las condiciones antes de actuar.</li><li><strong>Resultado.</strong> Distinguir lo que declara quien ejecutó la operación del efecto comprobado.</li><li><strong>Recuperación.</strong> Si el efecto es incierto, consultar y reconciliar antes de repetir.</li></ul>
+    <h2>Lo que construimos sobre él</h2>
+    <p><strong>RepoOps</strong>, nuestro motor de cambios en Git, es el primero construido sobre el Core. Ya lo usamos internamente para incorporar cambios en otros proyectos de BARANES. <strong>Ledger</strong> registra y versiona el inventario técnico de BARANES, desde el software y los repositorios hasta las instalaciones y los entornos. <strong>Censo Git</strong> se apoya en él para consultar el estado de los repositorios, dónde está cada copia y si está alineada. El <strong>Control Plane</strong>, en preparación, reunirá decisiones vigentes, estado del trabajo, dependencias y evidencias para poder retomar una tarea con contexto. Nuestras <strong>proyecciones</strong> relacionan esas fuentes en lecturas comunes, sin ocupar el lugar de ninguna. <a href="/repoops/">RepoOps</a></p>
+    <p>Casi todo está en construcción, y lo usamos primero nosotros. Queremos que, cuando alguien vuelva a una tarea al día siguiente, desde otra sesión o después de un susto, la pregunta «¿qué pasó?» tenga una respuesta que se pueda comprobar. Y que algunas cosas no hayan podido pasar sin permiso, por mucha prisa que hubiera.</p>
+    <p>Para eso tenemos el Core, una constitución que no se fía de las palabras.</p>
+        <p class="fascicle-index-link"><a href="/articulos/">Volver al Blog</a></p>
+      </div>
+    </section>
+  </article>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

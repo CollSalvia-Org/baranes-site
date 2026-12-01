@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RepoOps por dentro: de la propuesta al commit incorporado · Blog de BARANES</title>
+  <meta name="description" content="Seguimos un cambio desde que un agente lo propone hasta que queda incorporado al repositorio, y vemos qué comprueba RepoOps en cada paso.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/articulos/repoops-por-dentro/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RepoOps por dentro: de la propuesta al commit incorporado · Blog de BARANES">
+  <meta property="og:description" content="Seguimos un cambio desde que un agente lo propone hasta que queda incorporado al repositorio, y vemos qué comprueba RepoOps en cada paso.">
+  <meta property="og:url" content="https://baranes.ai/articulos/repoops-por-dentro/">
+  <meta property="og:site_name" content="BARANES">
+  <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+  <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RepoOps por dentro: de la propuesta al commit incorporado · Blog de BARANES">
+  <meta name="twitter:description" content="Seguimos un cambio desde que un agente lo propone hasta que queda incorporado al repositorio, y vemos qué comprueba RepoOps en cada paso.">
+  <meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/atlas/repoops/overview/overview.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+</head>
+<body class="atlas-articles-v2">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/" aria-current="page">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1">
+  <article class="fascicle-page" aria-labelledby="article-title">
+    <header class="shell fascicle-hero">
+      <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="/articulos/">Blog</a></nav>
+      <h1 id="article-title">RepoOps por dentro: de la propuesta al commit incorporado</h1>
+      <p class="fascicle-deck"><em>Seguimos un cambio desde que un agente lo propone hasta que queda incorporado al repositorio, y vemos qué comprueba RepoOps en cada paso.</em></p>
+      <ul class="fascicle-meta" aria-label="Información del artículo"><li><time datetime="2026-12-01">1 dic 2026</time></li><li>@Oriol</li><li>4 min de lectura</li></ul>
+    </header>
+    <section class="section fascicle-read">
+      <div class="shell fascicle-copy blog-copy">
+        <p>RepoOps es el motor de cambios en Git de BARANES. Se apoya en una idea sencilla: quien propone un cambio no es quien lo incorpora. Las personas y los agentes diseñan, programan y revisan con sus propias herramientas. RepoOps fija lo que se ha presentado, comprueba las condiciones y hace el commit. Y deja constancia de cada paso para poder consultarlo después.</p>
+        <p>Para verlo por dentro, seguimos un cambio pequeño de finales de noviembre: una función nueva, <code>frequent_labels</code>, en un repositorio que usamos para ensayar el recorrido completo.</p>
+        <figure class="overview-diagram blog-diagram blog-diagram--overview" aria-label="Recorrido de RepoOps, desde la copia de trabajo hasta el resultado consultable">
+          <img class="overview-diagram__image" src="/assets/repoops-map-overview.svg?v=2" width="960" height="425" alt="La persona o el agente prepara el cambio en una copia. RepoOps comprueba la versión exacta. La persona o el agente revisa ese candidato y RepoOps incorpora el commit al repositorio canónico. El resultado permite consultar qué se pidió, qué se admitió y qué cambió. Si algo se interrumpe, se consulta el estado antes de repetir.">
+          <div class="overview-diagram__flow">
+            <ol class="overview-steps" role="list">
+              <li class="overview-step overview-step--client">
+                <span class="overview-step-actor">Persona o agente</span>
+                <strong><span aria-hidden="true">1 · </span>Prepara</strong>
+                <span>En una copia</span>
+              </li>
+              <li class="overview-step overview-step--repoops">
+                <span class="overview-step-actor">RepoOps</span>
+                <strong><span aria-hidden="true">2 · </span>Comprueba</strong>
+                <span>Versión exacta</span>
+              </li>
+              <li class="overview-step overview-step--client">
+                <span class="overview-step-actor">Persona o agente</span>
+                <strong><span aria-hidden="true">3 · </span>Revisa</strong>
+                <span>Ese candidato</span>
+              </li>
+              <li class="overview-step overview-step--repoops">
+                <span class="overview-step-actor">RepoOps</span>
+                <strong><span aria-hidden="true">4 · </span>Incorpora</strong>
+                <span>Commit canónico</span>
+              </li>
+            </ol>
+            <div class="overview-result">
+              <div><strong>Resultado consultable</strong><span>Qué se pidió, qué se admitió y qué cambió</span></div>
+              <p>Si algo se interrumpe, se consulta el estado antes de repetir.</p>
+            </div>
+          </div>
+          <figcaption><a href="/assets/repoops-map-overview.svg?v=2">Ver el diagrama a tamaño completo</a></figcaption>
+        </figure>
+        <dialog class="blog-diagram-zoom blog-diagram-zoom--overview" aria-label="Diagrama a tamaño completo">
+          <form method="dialog"><button type="submit" class="btn secondary" autofocus>Cerrar</button></form>
+          <p class="blog-diagram-hint" id="diagram-hint">Desplaza el diagrama para recorrerlo.</p>
+          <div class="blog-diagram-scroll" role="region" aria-label="Diagrama desplazable" aria-describedby="diagram-hint" tabindex="0"></div>
+        </dialog>
+        <h2>1. El cliente prepara el cambio</h2>
+        <p>Nuestro agente de diseño trabaja con <a href="/open-source/">SDD Framework</a>: diseño, especificación, una validación hecha por separado, tareas e implementación. Todo ocurre en su copia de trabajo, sobre una base identificada del repositorio. RepoOps no interviene en esta parte ni llama a ningún modelo: la cognición, las herramientas y las credenciales son del cliente.</p>
+        <h2>2. RepoOps fija el candidato y lo comprueba</h2>
+        <p>Cuando el cambio está listo, RepoOps comprueba que la base sigue siendo la esperada y captura el candidato: los cambios en ficheros existentes y los ficheros nuevos, contrastados byte a byte con la copia de trabajo. A partir de ahí, lo que se comprueba es esa versión exacta, aunque la copia siga cambiando.</p>
+        <p>Después ejecuta las pruebas que pide la especificación, dentro de un contenedor aislado. En este caso pasaron los 14 casos, en el orden en que la especificación los define. El resultado queda ligado a ese candidato: si el código cambia, la verificación ya no le sirve.</p>
+        <h2>3. Un revisor aparte</h2>
+        <p>La revisión la hace otro agente, en una sesión separada, sin herramientas y con las entradas identificadas por su huella. Su informe llega a RepoOps tal como lo escribió. RepoOps lo admite solo si corresponde al mismo candidato y a la misma verificación; un informe sobre otra versión no cuenta.</p>
+        <h2>4. Incorporación</h2>
+        <p>Con la verificación y la revisión satisfechas, RepoOps crea el commit en el repositorio canónico. Tiene un único padre, la base de la que se partió, y exactamente el árbol que se comprobó. Si alguna condición no se cumple, no hay commit.</p>
+        <h2>5. El cambio vuelve a quien trabaja</h2>
+        <p>RepoOps exporta el cambio con sus modos, huellas y árbol verificados, y la copia de trabajo avanza al commit nuevo. Una última comprobación confirma que la copia y el canónico coinciden, sin provocar ningún efecto más. Publicarlo en GitHub sigue siendo un paso manual.</p>
+        <h2>Consultar y retomar</h2>
+        <p>Cada operación tiene un identificador y se puede consultar aunque el agente se haya cerrado. Si algo se interrumpe, por un timeout o una respuesta perdida, RepoOps consulta el estado antes de repetir nada. En la actualización del motor del 26 de noviembre había 48 operaciones registradas, ninguna bloqueada ni pendiente de incorporar.</p>
+        <p>La misma ruta ya incorpora cambios reales en otros proyectos de BARANES, como las reglas del espacio de trabajo de nuestros agentes o el primer tramo del Ledger.</p>
+        <h2>Lo que RepoOps no hace</h2>
+        <p>No decide si un cambio es bueno: eso sigue siendo de quien lo propone y de quien lo revisa. No ejecuta modelos ni depende de un agente concreto. Y por ahora termina en un commit local: no hace push, ni pull requests, ni merges, ni despliegues.</p>
+        <h2>Lo que queremos contrastar</h2>
+        <p>El siguiente paso es que alguien de fuera haga el mismo recorrido con su propio repositorio y su agente habitual. Queremos saber si puede preparar un cambio, entender qué se ha admitido y qué falta, recuperar los cambios y retomar el trabajo tras una interrupción, sin tener que administrar nuestra plataforma. Antes tenemos que decidir si el servicio vive en su máquina o en la nuestra, y cómo le devolvemos los cambios.</p>
+        <p>La frontera que queda por explorar es la producción. Hacer un commit en un repositorio no es lo mismo que publicarlo, fusionarlo o ponerlo en servicio. Cada uno de esos pasos es un efecto distinto, con sus propias comprobaciones y su propia forma de recuperarse, y queremos entenderlos con casos reales antes de construirlos.</p>
+        <p>Si mantienes una herramienta interna y te interesa probar este recorrido, nos gustaría <a href="https://www.linkedin.com/in/oriol-coll-salvia/">hablar contigo</a>.</p>
+        <p class="fascicle-index-link"><a href="/articulos/">Volver al Blog</a></p>
+      </div>
+    </section>
+  </article>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+<script src="/assets/blog-diagram.js?v=dcf19f8fe995" defer></script>
+</body>
+</html>

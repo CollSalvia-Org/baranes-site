@@ -4,49 +4,114 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>RepoOps — Del cambio propuesto al efecto comprobado · BARANES</title>
-  <meta name="description" content="RepoOps recibe material de clientes externos, comprueba las condiciones de la operación y gobierna sus efectos sobre Git. Dirección adoptada del primer MVP local.">
+  <meta name="description" content="RepoOps recibe material de clientes externos, comprueba las condiciones de la operación y gobierna sus efectos sobre Git. Primer recorrido integrado en funcionamiento y probado.">
   <meta name="theme-color" content="#0b1827">
   <link rel="canonical" href="https://baranes.ai/repoops/">
   <meta property="og:title" content="RepoOps — Del cambio propuesto al efecto comprobado">
-  <meta property="og:description" content="Clientes externos, operaciones admitidas y resultado consultable. Primer MVP local en desarrollo; recorrido integrado por demostrar.">
+  <meta property="og:description" content="Clientes externos, operaciones admitidas y resultado consultable. Primer recorrido integrado en funcionamiento y probado.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/repoops/">
-  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="RepoOps — BARANES">
   <meta name="twitter:description" content="La frontera entre preparar un cambio y gobernar su efecto sobre Git.">
   <link rel="icon" type="image/svg+xml" href="../assets/baranes-symbol-teal.svg">
-  <link rel="preload" href="../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/brand.css">
-  <link rel="stylesheet" href="../assets/repoops-v2.css">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+    <link rel="stylesheet" href="../assets/repoops-v2.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="../assets/change-record.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
 </head>
 <body class="repoops-v2">
-<a class="ro-skip" href="#main">Saltar al contenido</a>
-<header class="topbar">
-  <div class="shell topbar-inner">
-    <a class="brand" href="../" aria-label="BARANES, inicio"><img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="../">Inicio</a>
-      <a class="active" aria-current="page" href="./">RepoOps</a>
-      <a href="../open-source/">Open source</a>
-      <a href="../atlas/repoops/">Atlas RepoOps</a>
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/" aria-current="page">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
     </nav>
   </div>
 </header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell ro-hero" aria-labelledby="ro-title">
     <div>
       <p class="eyebrow">RepoOps · operaciones gobernadas sobre Git</p>
-      <h1 id="ro-title">Tu agente prepara el cambio.<br><span>RepoOps gobierna su efecto.</span></h1>
+      <h1 id="ro-title">Tu agente prepara<br class="ro-title-break"> el cambio.<br><span>RepoOps gobierna<br class="ro-title-break"> su efecto.</span></h1>
       <p class="ro-lead">Una persona o un agente define el trabajo, prepara material y aporta informes. RepoOps comprueba qué operación puede realizarse, sobre qué candidato y con qué límites.</p>
       <div class="cta-row"><a class="btn primary" href="../atlas/repoops/">Ver el mapa de RepoOps <span aria-hidden="true">→</span></a><a class="btn secondary" href="#recorrido">Cómo funciona</a></div>
-      <p class="ro-maturity"><span class="ro-dot" aria-hidden="true"></span>Dirección adoptada · nuevo motor en desarrollo</p>
+      <p class="ro-maturity"><span class="ro-dot" aria-hidden="true"></span>Operativo · primer recorrido integrado probado</p>
+      <p class="ro-test-link"><a class="ro-text-link" href="https://www.linkedin.com/in/oriol-coll-salvia/">Participar en las pruebas por LinkedIn</a></p>
     </div>
+    <figure class="v03-rec ro-example" id="ejemplo-timeout" data-rec aria-labelledby="rec-title">
+      <div class="v03-rec__head">
+        <div class="v03-rec__title"><span class="v03-tag v03-tag--illus">Ejemplo conceptual</span><h2 id="rec-title">Registro de un cambio</h2></div>
+        <code class="v03-rec__ref">demo/tienda-api</code>
+      </div>
+      <p class="v03-rec__q">El worker agotó el tiempo. ¿Se aplicó el cambio?</p>
+      <p class="v03-rec__ctx">Cambio propuesto: corregir la validación de pedidos. Datos de muestra: explica el modelo, no es una captura de producto.</p>
+
+      <div class="v03-rec__ledger">
+        <p class="v03-rec__cols" aria-hidden="true"><span>Paso</span><span>Quién responde</span><span>Qué consta</span></p>
+        <ol class="v03-rec__rows">
+          <li class="v03-row">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-1"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Propuesta</span><span class="v03-row__who">Agente</span><span class="v03-row__what">cambio solicitado</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-1"><div><p>El objetivo se concreta en una petición: operación, repositorio, base, material y alcance. Proponer un cambio no concede permiso para ejecutarlo.</p></div></div>
+          </li>
+          <li class="v03-row">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-2"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Admisión</span><span class="v03-row__who">Dominio</span><span class="v03-row__what">1 repositorio, 2 rutas</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-2"><div><p>Antes de ejecutar se comprueban el permiso del dominio y el alcance previsto. En este ejemplo: un repositorio y dos rutas autorizadas.</p></div></div>
+          </li>
+          <li class="v03-row v03-row--warn">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-3"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Ejecución</span><span class="v03-row__who">Worker</span><span class="v03-row__what">timeout</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-3"><div><p>La ejecución devuelve un timeout. Esa respuesta no demuestra que los procesos se hayan detenido ni que el cambio no exista.</p></div></div>
+          </li>
+          <li class="v03-row">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-4"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Observación</span><span class="v03-row__who">Git</span><span class="v03-row__what">commit localizado</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-4"><div><p>Git permite localizar un commit en la rama candidata. Su presencia aporta un dato: todavía hay que contrastar su referencia, su base y su contenido.</p></div></div>
+          </li>
+          <li class="v03-row v03-row--ok v03-row--cross">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-5"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Contraste</span><span class="v03-row__who">RepoOps</span><span class="v03-row__what">candidato confirmado</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-5"><div><p>Se comparan la petición, el candidato y el estado de Git. En este ejemplo coinciden: el cambio previsto está presente en la rama candidata, así que no hay reintento automático.</p></div></div>
+          </li>
+          <li class="v03-gate" aria-hidden="true"><span class="v03-gate__bar"></span><span class="v03-gate__label">Decisión de este ejemplo</span></li>
+          <li class="v03-row v03-row--hold">
+            <button class="v03-row__btn" type="button" aria-expanded="false" aria-controls="rec-6"><span class="v03-row__node" aria-hidden="true"></span><span class="v03-row__step">Aceptación</span><span class="v03-row__who">Autoridad aplicable</span><span class="v03-row__what">pendiente</span><svg class="v03-row__chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"></path></svg></button>
+            <div class="v03-row__more" id="rec-6"><div><p>En este ejemplo, la política exige una decisión adicional antes de incorporar el cambio al canónico. Sigue pendiente. La aprobación humana solo se exige cuando la política de la operación la requiere.</p></div></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="v03-rec__foot">
+        <p class="v03-rec__state"><span class="v03-pill v03-pill--ok">Efecto presente</span><span class="v03-pill v03-pill--hold">Aceptación pendiente</span><span class="v03-pill">Sin reintento automático</span></p>
+        <p class="v03-rec__sum">El timeout no demuestra ausencia de efecto ni autoriza otro intento. Abre cada paso para ver qué consta.</p>
+      </div>
+    </figure>
     <aside class="ro-first-cut" aria-labelledby="first-cut-title">
       <p class="kicker">Primer MVP</p>
       <h2 id="first-cut-title">Local. Con un resultado que puedas recuperar.</h2>
       <dl><div><dt>Despliegue inicial</dt><dd>Motor y canónico en el mismo host.</dd></div><div><dt>Resultado mínimo</dt><dd>Un commit recuperable.</dd></div><div><dt>Publicación inicial</dt><dd>Push manual del operador con Git.</dd></div></dl>
-      <p>El nuevo recorrido integrado todavía está por demostrar.</p>
+      <p>El primer recorrido integrado funciona y ya se ha probado.</p>
     </aside>
   </section>
 
@@ -72,11 +137,11 @@
         </article>
       </div>
       <div class="ro-recovery"><span class="ro-recovery__label">Recuperación · cuando corresponda</span><p><strong>Si el efecto queda incierto, consultar y reconciliar antes de repetir.</strong> Un timeout o una respuesta perdida pueden dejar un cambio ya aplicado.</p></div>
-      <p class="ro-caption">Este esquema muestra responsabilidades. El orden concreto de los gates SDD, la autoridad del estado y el momento de incorporación al canónico siguen en definición.</p>
+      <p class="ro-caption">Este esquema muestra las responsabilidades de cada parte. La ruta aplicable determina las condiciones de la operación.</p>
     </div>
   </section>
 
-  <section class="section" aria-labelledby="sdd-title">
+  <section class="section ro-deep" aria-labelledby="sdd-title">
     <div class="shell ro-sdd">
       <div class="section-head"><p class="kicker">SDD Framework · open source</p><h2 id="sdd-title">Definir el trabajo.<br>Conservar sus criterios.</h2><p>SDD organiza la funcionalidad, sus documentos y las comprobaciones de cada etapa. Es la ruta funcional inicial de RepoOps. Pre-SDD puede ayudar a preparar una idea; no exige adoptar una seed antes de entrar.</p></div>
       <div class="ro-sdd-reference">
@@ -88,7 +153,7 @@
     </div>
   </section>
 
-  <section class="section ro-deep" aria-labelledby="material-title">
+  <section class="section" aria-labelledby="material-title">
     <div class="shell">
       <div class="section-head"><p class="kicker">Material, revisiones y permisos</p><h2 id="material-title">Cada comprobación tiene un objeto y un alcance.</h2></div>
       <div class="ro-boundaries">
@@ -99,19 +164,53 @@
     </div>
   </section>
 
-  <section class="section" aria-labelledby="status-title">
+  <section class="section ro-deep" aria-labelledby="status-title">
     <div class="shell">
-      <div class="section-head"><p class="kicker">Estado real</p><h2 id="status-title">Qué existe.<br>Qué falta demostrar.</h2><p>Las pruebas previas tienen valor dentro de su alcance. El refactor tendrá que demostrar su propio recorrido con el consumidor que lo utilice.</p></div>
+      <div class="section-head"><p class="kicker">Estado real</p><h2 id="status-title">Qué funciona.<br>Qué sigue en curso.</h2><p>RepoOps está operativo y su primer recorrido integrado ya se ha probado. La validación y las ampliaciones siguen en curso.</p></div>
       <div class="ro-status-grid">
         <article class="ro-status-card"><p class="ro-small-label ro-label--legacy">Legado · evidencia acotada</p><h3>Mecanismos del motor anterior.</h3><p>Existen mecanismos de candidato separado, comprobaciones, commit y custodia, con pruebas concretas. Esas pruebas describen la implementación anterior.</p></article>
-        <article class="ro-status-card"><p class="ro-small-label ro-label--direction">Dirección adoptada</p><h3>Un motor más pequeño.</h3><p>Cliente externo, operación explícita, admisión, resultado y recuperación aplicable. El contrato y las condiciones concretas del primer recorrido siguen en definición.</p></article>
-        <article class="ro-status-card"><p class="ro-small-label ro-label--pending">Por demostrar</p><h3>El recorrido integrado nuevo.</h3><p>Entrada real, comprobaciones pertinentes, efecto Git admitido y consulta del resultado, también ante interrupciones. El motor nuevo todavía no acredita ese recorrido completo.</p></article>
+        <article class="ro-status-card"><p class="ro-small-label ro-label--direction">Motor operativo</p><h3>Operaciones gobernadas sobre Git.</h3><p>Cliente externo, operación explícita, admisión, resultado y recuperación cuando corresponde.</p></article>
+        <article class="ro-status-card"><p class="ro-small-label ro-label--pending">Validación en curso</p><h3>Primer recorrido probado.</h3><p>El primer recorrido integrado ya se ha probado. La validación continúa a medida que se amplía el alcance.</p></article>
       </div>
       <p class="ro-scope-note">El primer MVP no promete automatizar push, PR o merge. Esas operaciones pueden seguir en las herramientas Git habituales del usuario.</p>
-      <div class="ro-atlas-link"><div><p class="kicker">Dos vistas de RepoOps</p><h3>La arquitectura potencial y sus responsabilidades.</h3><p>Consulta los componentes y sus relaciones en la vista técnica, o las responsabilidades del sistema en la vista general. Los puntos abiertos conservan su alcance.</p></div><div class="ro-atlas-link__actions"><a class="btn primary" href="../atlas/repoops/">Vista técnica <span aria-hidden="true">→</span></a><a class="ro-text-link ro-history-link" href="../atlas/repoops/overview/">Vista general</a></div></div>
+      <div class="ro-atlas-link">
+        <div>
+          <p class="kicker">Dos vistas de RepoOps</p>
+          <h3>La arquitectura y sus responsabilidades.</h3>
+          <p>Consulta los componentes y sus relaciones en la vista técnica, o las responsabilidades del sistema en la vista general. Los puntos abiertos conservan su alcance.</p>
+        </div>
+        <div class="ro-atlas-link__views">
+          <a class="ro-map-preview" href="../atlas/repoops/">
+            <img src="../assets/repoops-map-technical.svg" width="640" height="320" loading="lazy" alt="">
+            <span>Vista técnica <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="ro-map-preview" href="../atlas/repoops/overview/">
+            <img src="../assets/repoops-map-overview.svg?v=2" width="960" height="425" loading="lazy" alt="">
+            <span>Vista general <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · RepoOps</span><nav aria-label="Pie"><a href="../">Inicio</a><a href="../atlas/repoops/">Atlas RepoOps</a></nav></div></footer>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+<script src="../assets/landing-v03.js?v=dcf19f8fe995" defer></script>
 </body>
 </html>

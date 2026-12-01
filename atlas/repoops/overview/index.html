@@ -4,91 +4,377 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>RepoOps · vista general — BARANES Atlas</title>
-  <meta name="description" content="Dirección adoptada de RepoOps: clientes externos, operaciones admitidas, candidato fijado y resultado consultable. Primer MVP local en desarrollo.">
+  <meta name="description" content="RepoOps en funcionamiento y probado: clientes externos, operaciones admitidas, candidato fijado y resultado consultable.">
   <meta name="theme-color" content="#071018">
   <link rel="canonical" href="https://baranes.ai/atlas/repoops/overview/">
   <meta property="og:title" content="RepoOps · vista general — BARANES Atlas">
-  <meta property="og:description" content="Clientes externos, operaciones admitidas y resultado consultable. Dirección de producto adoptada; integración del nuevo motor por demostrar.">
+  <meta property="og:description" content="Clientes externos, operaciones admitidas y resultado consultable. Primer recorrido integrado en funcionamiento y probado.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/atlas/repoops/overview/">
-  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="RepoOps · vista general — BARANES Atlas">
-  <meta name="twitter:description" content="Dirección adoptada de RepoOps y límites del primer MVP local.">
+  <meta name="twitter:description" content="Recorrido probado de RepoOps y alcance del primer MVP local.">
   <link rel="icon" type="image/svg+xml" href="../../../assets/baranes-symbol-teal.svg">
-  <link rel="stylesheet" href="../../../assets/site.css">
-  <link rel="stylesheet" href="../../../assets/brand.css">
-  <link rel="stylesheet" href="./repoops-public.css">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+    <link rel="stylesheet" href="./overview.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
 </head>
-<body data-atlas-mode="view">
-<a class="atlas-skip" href="#atlas-heading">Saltar al Atlas</a>
-<header class="topbar public-topbar">
-  <div class="shell topbar-inner">
-    <a class="brand" href="../../../"><span class="brand-mark">B</span><span>BARANES</span></a>
-    <nav class="nav" aria-label="Navegación principal">
-      <a href="../../../">Inicio</a>
-      <a href="../../../repoops/">RepoOps</a>
-      <a href="../../../open-source/">Open source</a>
-      <a class="active" aria-current="page" href="../../">Atlas</a>
+<body>
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/" aria-current="location">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
     </nav>
   </div>
 </header>
-<main class="atlas-page">
-  <section class="atlas-workspace" aria-labelledby="atlas-heading">
-    <header class="atlas-toolbar">
-      <div class="atlas-toolbar-heading">
-        <div class="atlas-kicker"><a href="../../">BARANES / ATLAS</a></div>
-        <div class="atlas-toolbar-title-row">
-          <h1 id="atlas-heading">RepoOps · vista general</h1>
-          <span class="public-status target">DIRECCIÓN ADOPTADA</span>
-        </div>
-        <p class="atlas-toolbar-summary">El cliente prepara el trabajo. RepoOps comprueba las condiciones, gobierna los efectos sobre Git y conserva un resultado consultable.</p>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1" class="shell overview-page">
+  <section aria-labelledby="atlas-heading">
+    <header class="overview-heading">
+      <div>
+        <div class="section-label"><a href="../../">BARANES / ATLAS</a></div>
+        <h1 id="atlas-heading">RepoOps · vista general</h1>
+        <span class="overview-status">Primer recorrido probado</span>
+        <p>El cliente prepara el trabajo. RepoOps comprueba las condiciones, gobierna los efectos sobre Git y conserva un resultado consultable.</p>
       </div>
-      <div class="atlas-toolbar-right">
-        <nav class="atlas-public-actions" aria-label="Vistas de RepoOps">
-          <a class="btn secondary compact" href="../">Vista técnica</a>
-          <a class="btn primary compact" href="./" aria-current="page">Vista general</a>
-        </nav>
-        <div class="atlas-public-actions">
-          <a class="btn secondary compact" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework →</a>
-        </div>
-        <div class="atlas-controls" aria-label="Controles de lectura">
-          <button id="zoom-out" type="button" title="Alejar" aria-label="Alejar">−</button>
-          <button id="zoom-in" type="button" title="Acercar" aria-label="Acercar">+</button>
-          <button id="fit" type="button">Encajar</button>
-          <button id="toggle-text-view" type="button" aria-expanded="false" aria-controls="atlas-text-view">Leer en texto</button>
-        </div>
-      </div>
-      <div class="atlas-toolbar-legend" aria-label="Alcance de esta vista">
-        <div><span class="status-dot target"></span><b>Nuevo motor</b><span>en desarrollo; recorrido integrado por demostrar</span></div>
-        <div><span class="status-dot now"></span><b>Legado</b><span>mecanismos previos con evidencias de alcance propio</span></div>
-        <div><span class="status-dot oss"></span><b>SDD Framework</b><span>open source; referencia para la ruta inicial</span></div>
-      </div>
+      <nav class="overview-actions" aria-label="Vistas de RepoOps">
+        <a class="btn secondary" href="../">Vista técnica</a>
+        <a class="btn primary" href="./" aria-current="page">Vista general</a>
+        <a class="btn secondary" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      </nav>
     </header>
-    <div class="atlas-canvas-wrap">
-      <svg id="repoops-atlas" viewBox="0 40 1810 1020" role="group" aria-label="Mapa de responsabilidades de RepoOps. Selecciona un nodo para consultar sus límites.">
-        <defs>
-          <marker id="a-default" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
-          <marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker>
-          <marker id="a-artifact" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker>
-          <marker id="a-engine" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker>
-          <marker id="a-git" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f59e0b"/></marker>
-          <marker id="a-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker>
-          <filter id="atlas-shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000" flood-opacity=".28"/></filter>
-        </defs>
-        <g id="zones"></g>
-        <g id="edges"></g>
-        <g id="nodes"></g>
-        <g id="primitives"></g>
-        <g id="labels"></g>
-        <g id="handles"></g>
-        <g id="identity"></g>
-      </svg>
-      <div id="atlas-status" class="atlas-status">Selecciona un nodo · arrastra el fondo para desplazar · +/− para ampliar</div>
-      <aside id="atlas-card" class="atlas-card" aria-live="polite" aria-label="Detalle del nodo"></aside>
-    </div>
+
+    <figure class="overview-diagram" aria-label="Recorrido de RepoOps, desde la copia de trabajo hasta el resultado consultable">
+      <img class="overview-diagram__image" src="../../../assets/repoops-map-overview.svg?v=2" width="960" height="425" alt="La persona o el agente prepara el cambio en una copia. RepoOps comprueba la versión exacta. La persona o el agente revisa ese candidato y RepoOps incorpora el commit al repositorio canónico. El resultado permite consultar qué se pidió, qué se admitió y qué cambió. Si algo se interrumpe, se consulta el estado antes de repetir.">
+      <div class="overview-diagram__flow">
+        <ol class="overview-steps" role="list">
+          <li class="overview-step overview-step--client">
+            <span class="overview-step-actor">Persona o agente</span>
+            <strong><span aria-hidden="true">1 · </span>Prepara</strong>
+            <span>En una copia</span>
+          </li>
+          <li class="overview-step overview-step--repoops">
+            <span class="overview-step-actor">RepoOps</span>
+            <strong><span aria-hidden="true">2 · </span>Comprueba</strong>
+            <span>Versión exacta</span>
+          </li>
+          <li class="overview-step overview-step--client">
+            <span class="overview-step-actor">Persona o agente</span>
+            <strong><span aria-hidden="true">3 · </span>Revisa</strong>
+            <span>Ese candidato</span>
+          </li>
+          <li class="overview-step overview-step--repoops">
+            <span class="overview-step-actor">RepoOps</span>
+            <strong><span aria-hidden="true">4 · </span>Incorpora</strong>
+            <span>Commit canónico</span>
+          </li>
+        </ol>
+        <div class="overview-result">
+          <div><strong>Resultado consultable</strong><span>Qué se pidió, qué se admitió y qué cambió</span></div>
+          <p>Si algo se interrumpe, se consulta el estado antes de repetir.</p>
+        </div>
+      </div>
+    </figure>
+
+    <details id="atlas-text-view" class="overview-text">
+      <summary>Vista textual</summary>
+      <div class="overview-text-grid">
+      <section>
+        <h3>SDD · referencia del framework</h3>
+        <ul class="overview-phases" role="list">
+          <li><strong>DESIGN</strong><span>Describe el cambio y las decisiones de diseño.</span></li>
+          <li><strong>SPEC</strong><span>Concreta el comportamiento y los requisitos que se deben comprobar.</span></li>
+          <li><strong>VALIDATION</strong><span>Revisa la especificación según las condiciones de la ruta SDD.</span></li>
+          <li><strong>TASKS</strong><span>Descompone el trabajo previsto y sus límites.</span></li>
+          <li><strong>IMPLEMENT</strong><span>Produce el material candidato con las herramientas del cliente.</span></li>
+          <li><strong>VERIFY</strong><span>Contrasta el candidato con los requisitos aplicables.</span></li>
+          <li><strong>AUDIT</strong><span>Aporta la revisión requerida por la ruta concreta.</span></li>
+          <li><strong>ARCHIVE</strong><span>Conserva el cierre y las referencias del recorrido SDD.</span></li>
+        </ul>
+        <details class="overview-topic">
+          <summary>Referencia del framework</summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> SDD Framework · open source</p>
+            <dl>
+              <div><dt>Ámbito</dt><dd>Ciclo de trabajo</dd></div>
+              <div><dt>RepoOps</dt><dd>Primer recorrido integrado probado</dd></div>
+            </dl>
+            <h3>Recibe</h3>
+            <ul>
+              <li>Material y requisitos pertinentes de la funcionalidad.</li>
+            </ul>
+            <h3>Aporta</h3>
+            <ul>
+              <li>Documentos o resultados de la etapa, según el framework y la ruta aplicable.</li>
+            </ul>
+            <h3>Límites</h3>
+            <ul>
+              <li>Este recorrido de referencia no fija el momento del commit ni la autoridad de estado del nuevo motor.</li>
+              <li>La ruta aplicable determina las comprobaciones y los resultados de cada operación.</li>
+              <li>Una etapa SDD no concede permisos técnicos sobre Git.</li>
+            </ul>
+            <p><a href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework ↗</a></p>
+          </div>
+        </details>
+      </section>
+      <section>
+        <h3>Clientes externos y material</h3>
+        <details class="overview-topic">
+          <summary><strong>Architect</strong><span>Architect prepara el trabajo y puede utilizar herramientas para ejecutar órdenes o pruebas. Su harness y su cognición quedan fuera de RepoOps.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Dirección adoptada · cliente externo</p>
+            <dl>
+              <div><dt>Modelo y herramientas</dt><dd>Los elige el usuario</dd></div>
+              <div><dt>Permisos</dt><dd>Los limita el entorno</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Objetivo del usuario, proyecto y contexto pertinentes.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Peticiones, documentación, material e informes para el recorrido.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>No se convierte en un wrapper cognitivo interno del motor.</li>
+              <li>Su configuración editable o su nombre de rol no conceden admisión.</li>
+              <li>Pre-SDD es opcional; no exige ACULL/ADOPTA ni una seed adoptada.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Implementador</strong><span>Una persona o un agente prepara cambios sobre una base identificada. La copia editable puede seguir evolucionando; el material de cada operación debe quedar fijado para su comprobación.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Dirección adoptada · cliente externo</p>
+            <dl>
+              <div><dt>Trabajo</dt><dd>Copia editable</dd></div>
+              <div><dt>Material comprobado</dt><dd>Candidato fijado</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Base identificada, requisitos y límites del trabajo.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Material candidato y los informes que correspondan.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>Una edición posterior no puede alterar el candidato que se está comprobando.</li>
+              <li>El permiso para preparar un cambio no equivale a permiso para incorporarlo.</li>
+              <li>No se exige un harness, catálogo de modelos ni pin cognitivo interno.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Revisores externos</strong><span>Los revisores aportan informes sobre el candidato y los requisitos del gate aplicable. El cliente puede transportar esos informes manualmente o con sus herramientas disponibles.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Alcance del mapa:</strong> Condiciones de revisión según la operación.</p>
+            <dl>
+              <div><dt>Encargo</dt><dd>Candidato y requisitos</dd></div>
+              <div><dt>Independencia</dt><dd>No acreditada por el canal</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Material identificado y un encargo de revisión acotado.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Informe, hallazgos y límites de la revisión.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>Recibir un informe externo no autentica el modelo ni acredita independencia o calidad.</li>
+              <li>Un informe no se transforma por sí solo en prueba ejecutada o admisión.</li>
+              <li>El motor no necesita lanzar un harness cognitivo ni gestionar una flota de revisores.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Petición, documentos, cambios e informes</strong><span>RepoOps recibe una operación explícita y material al que poder atribuir las comprobaciones. La conversación puede prepararlos, pero no sustituye su alcance ni sus condiciones.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Alcance del mapa:</strong> Material de entrada y sus referencias.</p>
+            <dl>
+              <div><dt>Referencias</dt><dd>Las necesarias para la operación</dd></div>
+              <div><dt>Formato de entrada</dt><dd>Fuera del alcance de este diagrama</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Documentación SDD, cambios e informes preparados fuera del motor.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Material presentado para su admisión y comprobación.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>No impone capability_id, reservation_id, transaction_id ni un servicio de identidad humana.</li>
+              <li>La aplicabilidad de un patch no demuestra por sí sola que la base sea la correcta.</li>
+              <li>No fija un Feature Record nuevo como autoridad central de estado.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+      <section>
+        <h3>RepoOps · operación y resultado</h3>
+        <details class="overview-topic">
+          <summary><strong>Qué se solicita</strong><span>La petición concreta qué operación se solicita, sobre qué repositorio o ref y con qué material, precondiciones y límites relevantes.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Core mínimo vigente · diseño adoptado</p>
+            <dl>
+              <div><dt>Autor de la petición</dt><dd>Persona o agente</dd></div>
+              <div><dt>Representación</dt><dd>Propia del producto</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Operación, target, base y material pertinentes.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Una petición explícita que el dominio puede admitir o rechazar.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>Solicitar no equivale a ser admitido.</li>
+              <li>No obliga a crear un objeto o servicio separado.</li>
+              <li>Un cambio material del alcance exige revisar la admisión.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Qué se permite</strong><span>El dominio comprueba los permisos técnicos, el alcance y las condiciones aplicables antes del efecto. La aprobación humana se solicita solo cuando la política concreta la requiere.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Core mínimo vigente · diseño adoptado</p>
+            <dl>
+              <div><dt>Permisos</dt><dd>Aplicados técnicamente</dd></div>
+              <div><dt>Asentimiento humano</dt><dd>Condicional</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Petición y condiciones que exige la operación.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Admisión o rechazo con su alcance y límites.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>La prosa, el rol del cliente o un informe no sustituyen el límite técnico.</li>
+              <li>ApprovalRecord v2 solo se aplica cuando se requiere asentimiento; no autentica a la persona física.</li>
+              <li>No exige una cadena de capacidades, reservas o contratos históricos.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Candidato y efecto Git</strong><span>El motor comprueba material fijado y gobierna el efecto Git admitido. Tests, builds y hooks son ejecución de código y requieren límites de acceso apropiados.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> RepoOps operativo · primer recorrido probado</p>
+            <dl>
+              <div><dt>Primer resultado</dt><dd>Commit recuperable</dd></div>
+              <div><dt>Push inicial</dt><dd>Manual con Git</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Petición admitida, base explícita, candidato fijado e inputs pertinentes.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Las comprobaciones y el efecto que admita la operación, con referencias consultables.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>No contiene Architect, implementadores ni revisores cognitivos internos.</li>
+              <li>No fija aquí el orden del commit respecto de VERIFY/AUDIT ni la autoridad concreta del estado SDD.</li>
+              <li>No promete push, PR, merge o sincronización automáticos en el primer MVP.</li>
+              <li>El primer recorrido integrado ya se ha probado. La validación continúa a medida que se amplía el alcance.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Qué ocurrió</strong><span>El resultado distingue admisión, inicio, declaración del ejecutor y efecto comprobado. Conserva la evidencia necesaria para que el consumidor pueda consultarlo e interpretar sus límites.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Core mínimo vigente · diseño adoptado</p>
+            <dl>
+              <div><dt>Consulta</dt><dd>Resultado conservado</dd></div>
+              <div><dt>Efecto</dt><dd>Lo determina el dominio</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Hechos de la operación, observaciones pertinentes y resultados de comprobación.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Resultado consultable con alcance, referencias y límites conocidos.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>Un PASS, un hash o un informe no acreditan por sí solos todo el efecto.</li>
+              <li>Fallo de contenido, falta de entorno y no ejecutado deben distinguirse.</li>
+              <li>No impone EvidenceEnvelope, un almacén universal de jobs ni un schema aún no adoptado.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Consultar y reconciliar</strong><span>Cuando una interrupción puede dejar un efecto parcial, desconocido o duplicado, se consulta y reconcilia el estado del dominio antes de decidir otro intento.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Estado:</strong> Core mínimo vigente · recuperación cuando corresponde</p>
+            <dl>
+              <div><dt>Aplicación</dt><dd>Cuando el efecto lo requiere</dd></div>
+              <div><dt>Reintento</dt><dd>Sin permiso automático</dd></div>
+            </dl>
+            <h4>Recibe</h4>
+            <ul>
+              <li>Resultado incierto y referencias suficientes del material y del efecto.</li>
+            </ul>
+            <h4>Aporta</h4>
+            <ul>
+              <li>Una determinación actualizada o una incertidumbre explícita para decidir cómo continuar.</li>
+            </ul>
+            <h4>Límites</h4>
+            <ul>
+              <li>Timeout, cancelación o respuesta perdida no demuestran ausencia de efecto.</li>
+              <li>El retorno del cliente no acredita que todos los procesos hayan terminado.</li>
+              <li>No se elimina candidato o evidencia con efecto incierto ni se reaplica a ciegas.</li>
+              <li>No exige una plataforma distribuida ni promete exactamente-una-vez universal.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+      </div>
+    </details>
+
+    <dl class="overview-legend" aria-label="Alcance de esta vista">
+      <div><dt>RepoOps</dt><dd>operativo; primer recorrido integrado probado</dd></div>
+      <div><dt>Legado</dt><dd>mecanismos previos con evidencias de alcance propio</dd></div>
+      <div><dt>SDD Framework</dt><dd>open source; referencia para la ruta inicial</dd></div>
+    </dl>
   </section>
-  <section id="atlas-text-view" class="atlas-text-view" hidden aria-label="Lectura del mapa en texto"></section>
-  <section class="atlas-disclosure-note" aria-label="Alcance y decisiones abiertas">
+  <section class="overview-notes" aria-label="Alcance y decisiones abiertas">
     <div>
       <h2>Primer MVP local</h2>
       <p>Motor y repositorio canónico en el mismo host. Un commit recuperable es suficiente para el primer resultado; el push puede hacerlo el operador con Git. SDD es la ruta funcional inicial del producto.</p>
@@ -99,11 +385,27 @@
     </div>
     <div>
       <h2>Decisiones abiertas</h2>
-      <p>La variante SDD, sus gates, la autoridad concreta del estado y el momento de incorporación al canónico siguen por concretar. Las conexiones muestran responsabilidades y circulación de material; no fijan ese orden ni una topología de servicios.</p>
+      <p>Las conexiones muestran responsabilidades y circulación de material. La ruta aplicable concreta las comprobaciones y el momento de incorporación al canónico. La validación y las ampliaciones siguen en curso.</p>
     </div>
   </section>
-  <noscript><p class="atlas-disclosure-note">Activa JavaScript para consultar el mapa y sus tarjetas. Los límites y el estado del primer MVP están descritos arriba.</p></noscript>
 </main>
-<script src="./repoops-public.js"></script>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
 </body>
 </html>

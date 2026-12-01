@@ -1,0 +1,247 @@
+.overview-page {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+
+.overview-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+}
+
+.overview-heading h1 {
+  margin: .45rem 0;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  letter-spacing: -.045em;
+  line-height: 1.12;
+}
+
+.overview-heading p {
+  max-width: 64ch;
+  margin: .75rem 0 0;
+  color: var(--muted);
+}
+
+.overview-status {
+  color: var(--green);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.overview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.overview-diagram {
+  margin: 1.75rem 0 1rem;
+  padding: clamp(.85rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #0a1621;
+}
+
+.overview-diagram__image {
+  display: block;
+  width: 100%;
+  max-width: 70rem;
+  height: auto;
+  margin-inline: auto;
+}
+
+.overview-diagram__flow {
+  display: none;
+}
+
+.overview-step--client {
+  --lane-ink: var(--violet);
+  --lane-surface: #211d37;
+}
+
+.overview-step--repoops {
+  --lane-ink: var(--green);
+  --lane-surface: #102a2a;
+}
+
+.overview-steps {
+  display: grid;
+  gap: 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.overview-step {
+  position: relative;
+  display: grid;
+  align-content: center;
+  padding: .8rem 1rem;
+  border: 1px solid var(--lane-ink);
+  border-radius: .65rem;
+  background: var(--lane-surface);
+  line-height: 1.45;
+}
+
+.overview-step::after {
+  position: absolute;
+  top: calc(100% + .35rem);
+  left: calc(50% - .4rem);
+  width: .8rem;
+  height: 1rem;
+  background: var(--muted);
+  clip-path: polygon(43% 0, 57% 0, 57% 70%, 88% 49%, 100% 59%, 50% 100%, 0 59%, 12% 49%, 43% 70%);
+  content: "";
+}
+
+.overview-step strong,
+.overview-result strong {
+  display: block;
+  color: var(--text);
+  font-size: 1.0625rem;
+}
+
+.overview-step-actor {
+  margin-bottom: .2rem;
+  color: var(--lane-ink);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.overview-step > span:last-child,
+.overview-result span,
+.overview-result p {
+  color: var(--muted);
+  font-size: .9375rem;
+}
+
+.overview-result {
+  display: grid;
+  gap: .55rem;
+  margin-top: 1.75rem;
+}
+
+.overview-result > div {
+  padding: .85rem 1rem;
+  border: 1px solid var(--green);
+  border-radius: .65rem;
+  background: #102a2a;
+}
+
+.overview-result p {
+  margin: 0;
+}
+
+@media (max-width: 48rem) {
+  .overview-diagram__image {
+    display: none;
+  }
+  .overview-diagram__flow {
+    display: block;
+  }
+}
+
+.overview-text > summary,
+.overview-topic > summary {
+  cursor: pointer;
+  padding: .7rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: #101c29;
+  font-weight: 650;
+}
+
+.overview-text > summary {
+  width: fit-content;
+  color: var(--violet);
+}
+
+.overview-text-grid,
+.overview-legend,
+.overview-notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+}
+
+.overview-text-grid h3,
+.overview-notes h2 {
+  margin: 0 0 .45rem;
+  font-size: 1rem;
+}
+
+.overview-topic {
+  margin-top: .5rem;
+}
+
+.overview-phases {
+  display: grid;
+  gap: .55rem;
+  margin: 0;
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  list-style: none;
+}
+
+.overview-phases strong,
+.overview-phases span {
+  display: block;
+}
+
+.overview-phases span,
+.overview-topic > summary span {
+  display: block;
+  margin-top: .25rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.overview-topic-detail {
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-radius: 0 0 .65rem .65rem;
+  color: var(--muted);
+}
+
+.overview-topic[open] > summary {
+  border-radius: .65rem .65rem 0 0;
+}
+
+.overview-topic-detail :is(p, dl, h4, ul) {
+  margin: 0 0 .55rem;
+}
+
+.overview-topic-detail ul {
+  padding-left: 1.25rem;
+}
+
+.overview-topic-detail dt,
+.overview-legend dt {
+  font-weight: 650;
+  color: var(--text);
+}
+
+.overview-topic-detail dd,
+.overview-legend dd,
+.overview-notes p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.overview-legend,
+.overview-notes {
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+@media (max-width: 49rem) {
+  .overview-text-grid,
+  .overview-legend,
+  .overview-notes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

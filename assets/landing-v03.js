@@ -1,9 +1,7 @@
-/* Home-only interactions. Metadata is declared by the document. */
+/* Interactive change record. */
 (() => {
   'use strict';
-  if (!document.body.classList.contains('home-v03')) return;
-
-  // Registro del hero: el detalle de cada paso se abre al pulsarlo, uno cada vez.
+  // Registro de un cambio: el detalle de cada paso se abre al pulsarlo, uno cada vez.
   // La entrada animada es solo CSS y respeta el movimiento reducido.
   const rec = document.querySelector('[data-rec]');
   if (!rec) return;

@@ -1,0 +1,47 @@
+@font-face {
+  font-family: 'Baranes Sora';
+  src: url('./fonts/sora-variable.woff2') format('woff2');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0b1827;
+  --bg-deep: #08131f;
+  --surface: #0f2134;
+  --surface-2: #13283c;
+  --s1: var(--surface);
+  --s2: var(--surface-2);
+  --s3: #183149;
+  --line: #26425a;
+  --line-soft: #1b3347;
+  --line-strong: #3a5b73;
+  --rail: #3a5d75;
+  --text: #eef4f9;
+  --muted: #a9bbcb;
+  --soft: #d3dfe9;
+  --text-2: #b6c6d4;
+  --text-3: #8aa0b3;
+  --text-4: #9aafc0;
+  --teal: #39d3c1;
+  --teal-hi: #62e2d3;
+  --teal-ink: #032420;
+  --cyan: var(--teal);
+  --violet: #ae9bfb;
+  --amber: #f2b84b;
+  --green: #7dd9a0;
+  --coral: #ff8a6b;
+  --sky: #7cb8f5;
+  --brand-teal: var(--teal);
+  --brand-teal-bright: var(--teal-hi);
+  --brand-yellow: var(--amber);
+  --font: 'Baranes Sora', ui-sans-serif, system-ui, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --max: 1240px;
+  --gut: clamp(16px, 3.2vw, 32px);
+  --r-md: 12px;
+  --r-lg: 18px;
+  --ease: cubic-bezier(.22, .7, .18, 1);
+}

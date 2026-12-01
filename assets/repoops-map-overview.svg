@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="425" viewBox="0 0 960 425" role="img" aria-labelledby="title description">
+  <title id="title">Recorrido de RepoOps</title>
+  <desc id="description">La persona o el agente prepara el cambio. RepoOps comprueba la versión exacta, el cliente revisa ese candidato y RepoOps lo incorpora. El resultado queda disponible para consulta.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="m2 2 7 4-7 4" fill="none" stroke="#a9bbcb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect width="960" height="425" rx="14" fill="#0a1621"/>
+  <g stroke-dasharray="6 5">
+    <rect x="24" y="19" width="912" height="130" rx="14" fill="#161c31" stroke="#5b507d"/>
+    <rect x="24" y="159" width="912" height="132" rx="14" fill="#10232a" stroke="#3a695f"/>
+  </g>
+  <g fill="none" stroke="#a9bbcb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M228 100H335Q353 100 353 118V201"/>
+    <path d="M445 239H562Q581 239 581 220V139"/>
+    <path d="M673 100H805Q823 100 823 118V201"/>
+    <path d="M823 278V323"/>
+  </g>
+  <g fill="#302651" stroke="#a99aea">
+    <rect x="48" y="65" width="176" height="70" rx="11"/>
+    <rect x="493" y="65" width="176" height="70" rx="11"/>
+  </g>
+  <g fill="#173c36" stroke="#72cda6">
+    <rect x="265" y="204" width="176" height="70" rx="11"/>
+    <rect x="735" y="204" width="176" height="70" rx="11"/>
+    <rect x="48" y="326" width="863" height="65" rx="11"/>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <g font-size="15" font-weight="650">
+      <text x="48" y="47" fill="#d2c5ff">Cliente · persona o agente</text>
+      <text x="48" y="188" fill="#a5e8cb">RepoOps</text>
+    </g>
+    <g text-anchor="middle" fill="#eef4f9" font-size="18" font-weight="650">
+      <text x="136" y="94">1 · Prepara</text>
+      <text x="353" y="233">2 · Comprueba</text>
+      <text x="581" y="94">3 · Revisa</text>
+      <text x="823" y="233">4 · Incorpora</text>
+      <text x="480" y="352">Resultado consultable</text>
+    </g>
+    <g text-anchor="middle" font-size="15">
+      <text x="136" y="117" fill="#d2c5ff">En una copia</text>
+      <text x="353" y="256" fill="#a5e8cb">Versión exacta</text>
+      <text x="581" y="117" fill="#d2c5ff">Ese candidato</text>
+      <text x="823" y="256" fill="#a5e8cb">Commit canónico</text>
+      <text x="480" y="375" fill="#a5e8cb">Qué se pidió, qué se admitió y qué cambió</text>
+      <text x="480" y="414" fill="#a9bbcb">Si algo se interrumpe, se consulta el estado antes de repetir.</text>
+    </g>
+  </g>
+</svg>

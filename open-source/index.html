@@ -11,21 +11,47 @@
   <meta property="og:description" content="Un ciclo de trabajo con contratos legibles por máquina, validador, consultas de estado e instalador. Su relación con RepoOps y sus límites.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/open-source/">
-  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="SDD Framework · Open source">
   <meta name="twitter:description" content="Contratos, documentación y herramientas bajo Apache-2.0.">
   <link rel="icon" type="image/svg+xml" href="../assets/baranes-symbol-teal.svg">
-  <link rel="preload" href="../assets/fonts/sora-variable.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css">
-  <link rel="stylesheet" href="../assets/brand.css">
-  <link rel="stylesheet" href="../assets/resources-v2.css">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+    <link rel="stylesheet" href="../assets/resources-v2.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
 </head>
 <body class="resources-v2">
-<a class="res-skip" href="#main">Saltar al contenido</a>
-<header class="topbar"><div class="shell topbar-inner">
-  <a class="brand" href="../" aria-label="BARANES, inicio"><img src="../assets/baranes-symbol-teal.svg" width="38" height="38" alt=""><span>BARANES</span></a>
-  <nav class="nav" aria-label="Principal"><a data-nav href="../">Inicio</a><a data-nav href="../repoops/">RepoOps</a><a data-nav href="./" class="active" aria-current="page">Open source</a><a data-nav href="../atlas/">Atlas</a></nav>
-</div></header>
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/" aria-current="page">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="sdd-title">
     <p class="eyebrow">Open source</p><h1 id="sdd-title">SDD Framework</h1>
@@ -54,12 +80,28 @@
   </div></section>
 
   <section class="section res-deep" aria-labelledby="relationship-title"><div class="shell">
-    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD y RepoOps</p><h2 id="relationship-title">El trabajo tiene criterios.<br>La operación tiene condiciones.</h2><p>SDD es la ruta funcional inicial del nuevo RepoOps. El cliente prepara material y revisiones; el motor comprueba las condiciones de la operación y gobierna el efecto Git admitido.</p><p>El registro de funcionalidad pertenece al contrato del framework. Su existencia no fija la autoridad de estado ni la representación del motor sucesor: esos detalles siguen en definición.</p><div class="cta-row"><a class="btn primary" href="../atlas/repoops/">Ver la relación en el Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="../repoops/">Explorar RepoOps</a></div></div>
+    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD y RepoOps</p><h2 id="relationship-title">El trabajo tiene criterios.<br>La operación tiene condiciones.</h2><p>SDD es la ruta funcional inicial de RepoOps. El cliente prepara material y revisiones; el motor comprueba las condiciones de la operación y gobierna el efecto Git admitido.</p><p>El registro de funcionalidad pertenece al contrato del framework. Su existencia no fija la autoridad ni la representación del estado del motor de RepoOps.</p><div class="cta-row"><a class="btn primary" href="../atlas/repoops/">Ver la relación en el Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="../repoops/">Explorar RepoOps</a></div></div>
       <aside class="res-map-scope"><p class="res-small-label">Fuentes públicas</p><h3>Inspeccionable y reutilizable.</h3><p>SDD Framework se distribuye bajo Apache License 2.0. El repositorio contiene los contratos, las herramientas, sus pruebas y la documentación.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Licencia Apache-2.0 <span aria-hidden="true">→</span></a></div></aside>
     </div>
   </div></section>
 </main>
-<footer class="footer"><div class="shell footer-inner"><span>BARANES · Open source</span><nav aria-label="Pie"><a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a><a href="../atlas/">Atlas</a></nav></div></footer>
-<script src="../assets/site.js"></script>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
 </body>
 </html>

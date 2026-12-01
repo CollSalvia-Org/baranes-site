@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Una constitución pequeña · Blog de BARANES</title>
+  <meta name="description" content="En el centro de BARANES hay un texto corto al que llamamos Core.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/articulos/una-constitucion-pequena/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Una constitución pequeña · Blog de BARANES">
+  <meta property="og:description" content="En el centro de BARANES hay un texto corto al que llamamos Core.">
+  <meta property="og:url" content="https://baranes.ai/articulos/una-constitucion-pequena/">
+  <meta property="og:site_name" content="BARANES">
+  <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+  <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Una constitución pequeña · Blog de BARANES">
+  <meta name="twitter:description" content="En el centro de BARANES hay un texto corto al que llamamos Core.">
+  <meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
+  <link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+</head>
+<body class="atlas-articles-v2">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/" aria-current="page">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1">
+  <article class="fascicle-page" aria-labelledby="article-title">
+    <header class="shell fascicle-hero">
+      <nav class="fascicle-breadcrumb" aria-label="Ruta del artículo"><a href="/articulos/">Blog</a></nav>
+      <h1 id="article-title">Una constitución pequeña</h1>
+
+      <ul class="fascicle-meta" aria-label="Información del artículo"><li>2 min de lectura</li></ul>
+    </header>
+    <section class="section fascicle-read">
+      <div class="shell fascicle-copy blog-copy">
+    <p>En el centro de BARANES hay un texto corto al que llamamos Core. Funciona como una constitución. Fija lo que cualquier producto nuestro debe cumplir cuando hace algo con efecto, y reparte responsabilidades entre quien propone, quien admite y quien comprueba.</p>
+    <ul><li><strong>Petición.</strong> La operación y su destino, explícitos, con el material, las precondiciones y los límites que importan para ese efecto.</li><li><strong>Admisión.</strong> Antes de actuar se comprueban los permisos técnicos, el alcance y las condiciones. La aprobación humana se exige cuando la política de esa operación lo pide.</li><li><strong>Resultado.</strong> Distinguir entre que algo se aceptó, que empezó, lo que declara quien lo ejecutó y el efecto comprobado. Conservar la evidencia que necesitará quien lo consulte después para interpretarlo y conocer sus límites.</li><li><strong>Recuperación.</strong> Si una interrupción puede haber dejado un efecto parcial, desconocido o duplicado, consultar y reconciliar antes de repetir. Un timeout, una cancelación o una respuesta perdida no demuestran que no haya pasado nada.</li></ul>
+    <p>Quien pide, sea persona o agente, puede proponer material y aportar informes. Lo que no puede es convertir por su cuenta una propuesta en admisión, un informe en una prueba ejecutada o una ejecución en un efecto verificado. Cada dominio define y comprueba sus propios efectos. Una vista muestra estado derivado, y un registro conserva lo recibido y su procedencia sin convertir una afirmación en verdad.</p>
+    <p>Los permisos efectivos se limitan técnicamente allí donde se ejecuta la operación, y ni la prosa, ni una etiqueta de rol, ni un registro de aprobación sustituyen ese límite.</p>
+    <p>Los agentes con los que trabajamos leen el Core y, en general, orientan su trabajo con él, y eso ayuda. La protección está en cada producto, en el punto donde la operación ocurre. Por eso el Core gobierna sobre todo los requisitos de nuestros productos.</p>
+    <h2>Pequeño a propósito</h2>
+    <p>Hasta hace poco, esta gobernanza tenía veintidós contratos. Con herramientas que redactan uno en minutos, es fácil acumularlos. La IA también abarata producir proceso. A principios de noviembre los sustituimos por las cuatro responsabilidades de arriba, que caben en una página.</p>
+    <p>El propio Core pide esa contención. Primero hay que buscar el menor resultado útil, y cada ampliación de arquitectura, proceso o verificación debe responder a una necesidad concreta. Una consulta simple no hereda el protocolo de una operación que modifica algo, y cada producto decide cómo representar lo que necesita.</p>
+        <p class="fascicle-index-link"><a href="/articulos/">Volver al Blog</a></p>
+      </div>
+    </section>
+  </article>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/repoops/">RepoOps</a>
+      <a href="/atlas/">Atlas</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

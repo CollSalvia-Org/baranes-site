@@ -1,0 +1,72 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1rem/1.6 var(--font);
+}
+a { color: inherit; }
+
+:is(p, div, span):is(.eyebrow, .kicker, .v03-label, .atlas-kicker, .section-label),
+body:is(.repoops-v2, .resources-v2, .atlas-articles-v2) :is(p, div):is(.eyebrow, .kicker) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 650 .8125rem/1.45 var(--font);
+  letter-spacing: .015em;
+  text-transform: none;
+  color: var(--teal);
+}
+
+:is(p, div, span):is(.eyebrow, .kicker, .atlas-kicker, .section-label):not(:empty)::before {
+  content: '';
+  width: 16px;
+  height: 6px;
+  flex: 0 0 16px;
+  border-block: 1.5px solid currentColor;
+}
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 11px; margin-block-start: 24px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.btn.primary { background: var(--teal); border-color: var(--teal); color: var(--teal-ink); }
+.btn.primary:hover { background: var(--teal-hi); border-color: var(--teal-hi); }
+.btn.secondary { background: var(--surface); color: var(--text); }
+.btn.secondary:hover { background: var(--surface-2); border-color: var(--line-strong); }
+.btn svg[aria-hidden="true"] { flex: none; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.section { padding-block: 64px; border-block-start: 1px solid var(--line); }
+.section-head { max-width: 780px; margin-block-end: 32px; }
+.section h2 { margin: 8px 0 13px; font-size: clamp(2rem, 4vw, 3.375rem); line-height: 1.1; letter-spacing: -.04em; }
+.section-head p { margin: 0; color: var(--muted); }
+.page-hero { padding-block: 40px 64px; }
+.page-hero h1 { margin: 12px 0 20px; font-size: clamp(2.125rem, 5vw, 3.375rem); line-height: 1.08; letter-spacing: -.05em; }
+.page-hero > p { max-width: 70ch; color: var(--soft); }
+
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+@media (max-width: 900px) {
+  .section { padding-block: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
