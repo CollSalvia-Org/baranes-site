@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -13,12 +13,12 @@
   <meta property="og:url" content="https://baranes.ai/atlas/repoops/">
   <meta name="twitter:title" content="RepoOps · vista técnica — BARANES Atlas">
   <meta name="twitter:description" content="Mapa de diseño de RepoOps: cliente externo, ciclo SDD, artefactos y motor de operaciones.">
-  <link rel="icon" type="image/svg+xml" href="../../assets/baranes-symbol-teal.svg">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="./repoops-public.css?v=dcf19f8fe995">
+    <link rel="stylesheet" href="/atlas/repoops/repoops-public.css?v=dcf19f8fe995">
 <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=0fa3d43fd11a">
+<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
@@ -27,31 +27,30 @@
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
-<link rel="alternate" hreflang="es" href="https://baranes.ai/atlas/repoops/">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/">
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/">
-<link rel="alternate" hreflang="en" href="https://baranes.ai/en/atlas/repoops/">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/">
 <link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/">
 </head>
 <body class="atlas-detailed" data-atlas-mode="view">
 <!-- partial:header -->
-<a class="site-skip" href="#main">Saltar al contenido</a>
+<a class="site-skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="shell site-header__inner">
-    <a class="site-brand" href="/" aria-label="BARANES, inicio">
+    <a class="site-brand" href="/" aria-label="BARANES, home">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
       <span>BARANES</span>
     </a>
     <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
-    <nav class="site-nav" id="site-nav" aria-label="Principal">
-      <a href="/">Inicio</a>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
       <a href="/repoops/" aria-current="location">RepoOps</a>
       <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-      <div class="site-languages" role="group" aria-label="Idioma"><a lang="es" hreflang="es" aria-label="Español" href="/atlas/repoops/" aria-current="page"><img src="/assets/flags/es.svg" width="24" height="16" alt="" aria-hidden="true">ES</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/atlas/repoops/"><img src="/assets/flags/ca.svg" width="24" height="16" alt="" aria-hidden="true">CA</a><a lang="en" hreflang="en" aria-label="English" href="/en/atlas/repoops/"><img src="/assets/flags/en.svg" width="24" height="16" alt="" aria-hidden="true">EN</a></div>
+      <div class="site-languages" role="group" aria-label="Language"><a lang="en" hreflang="en" aria-label="English" href="/atlas/repoops/" aria-current="page"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/atlas/repoops/"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/atlas/repoops/"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
     </nav>
   </div>
 </header>
@@ -61,7 +60,7 @@
   <section class="atlas-workspace" aria-labelledby="atlas-heading">
     <header class="atlas-toolbar">
       <div class="atlas-toolbar-heading">
-        <div class="atlas-kicker"><a href="../">BARANES / ATLAS</a></div>
+        <div class="atlas-kicker"><a href="/atlas/">BARANES / ATLAS</a></div>
         <div class="atlas-toolbar-title-row">
           <h1 id="atlas-heading">RepoOps · vista técnica</h1>
           <span class="public-status target">PRIMER RECORRIDO PROBADO</span>
@@ -71,8 +70,8 @@
       </div>
       <div class="atlas-toolbar-right">
         <nav class="atlas-view-switch atlas-public-actions" aria-label="Vistas de RepoOps">
-          <a class="btn primary compact" href="./" aria-current="page">Vista técnica</a>
-          <a class="btn secondary compact" href="./overview/">Vista general</a>
+          <a class="btn primary compact" href="/atlas/repoops/" aria-current="page">Vista técnica</a>
+          <a class="btn secondary compact" href="/atlas/repoops/overview/">Vista general</a>
         </nav>
         <div class="atlas-public-actions">
           <a class="btn secondary compact" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework →</a>
@@ -148,6 +147,6 @@
   </div>
 </footer>
 <!-- /partial:footer -->
-<script src="./repoops-public.js?v=dcf19f8fe995"></script>
+<script src="/atlas/repoops/repoops-public.js?v=dcf19f8fe995"></script>
 </body>
 </html>
