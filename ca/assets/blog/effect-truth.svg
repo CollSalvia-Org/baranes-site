@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ca" width="1344" height="600" viewBox="0 0 1344 600" font-family="Inter, Arial, sans-serif" fill="#171717"><title>El domini afectat decideix què ha canviat i com es recupera</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#c5c3b9"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="42" y="60" text-anchor="start" font-weight="600" font-size="27" fill="#171717">El domini afectat decideix què ha canviat i com es recupera</text>
+<rect x="42" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="70" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Execució</text>
+<text x="70" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">declaració</text>
+<path d="M70 212L405 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="70" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">Agent: «no hi ha marxa enrere»</text>
+<path d="M237 276L237 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="476" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="504" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Evidència</text>
+<text x="504" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">context i suport</text>
+<path d="M504 212L839 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="504" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">registres, informes, digests</text>
+<path d="M671 276L671 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="909" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="937" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Observacions</text>
+<text x="937" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">estat observat</text>
+<path d="M937 212L1272 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="937" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">el que mostra el sistema</text>
+<path d="M1104 276L1104 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="692" y="336" text-anchor="start" font-weight="400" font-size="21" fill="#666">informació pertinent</text>
+<rect x="42" y="375" width="1260" height="170" rx="14" fill="#e4effa" stroke="#2778e9" stroke-width="3.5"/>
+<text x="71" y="424" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Domini afectat</text>
+<text x="71" y="463" text-anchor="start" font-weight="400" font-size="23" fill="#171717">Comprova quin efecte existeix i com es recupera</text>
+<path d="M71 485L1273 485" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="71" y="523" text-anchor="start" font-weight="400" font-size="21" fill="#606369">Replit: la plataforma podia restaurar la base de dades</text>
+</svg>

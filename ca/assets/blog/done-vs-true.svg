@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="ca" width="1344" height="400" viewBox="0 0 1344 400" font-family="Inter, Arial, sans-serif" fill="#171717"><title>L’executor informa i el domini comprova l’efecte</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#c5c3b9"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="42" y="60" text-anchor="start" font-weight="600" font-size="27" fill="#171717">L’executor informa i el domini comprova l’efecte</text>
+<rect x="42" y="106" width="513" height="205" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="70" y="156" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Executor</text>
+<text x="70" y="195" text-anchor="start" font-weight="400" font-size="23" fill="#171717">Què he executat i què he observat</text>
+<text x="70" y="230" text-anchor="start" font-weight="400" font-size="21" fill="#565552">inici · procés · sortida · observacions</text>
+<path d="M70 251L527 251" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="70" y="286" text-anchor="start" font-weight="400" font-size="21" fill="#565552">Gemini CLI: «carpeta creada»</text>
+<rect x="789" y="106" width="513" height="205" rx="14" fill="#e4effa" stroke="#2778e9" stroke-width="3.5"/>
+<text x="817" y="156" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Domini afectat</text>
+<text x="817" y="195" text-anchor="start" font-weight="400" font-size="23" fill="#171717">Què ha canviat de debò</text>
+<text x="817" y="230" text-anchor="start" font-weight="400" font-size="21" fill="#565552">aplica les comprovacions d’aquest efecte</text>
+<path d="M817 251L1274 251" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="817" y="286" text-anchor="start" font-weight="400" font-size="21" fill="#565552">Al disc, la carpeta no existia</text>
+<path d="M555 209L787 209" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="672" y="163" text-anchor="middle" font-weight="400" font-size="21" fill="#565552">declaració</text>
+<text x="672" y="187" text-anchor="middle" font-weight="400" font-size="21" fill="#565552">i evidència</text>
+</svg>

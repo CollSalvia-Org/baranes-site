@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>RepoOps · vista técnica — BARANES Atlas</title>
-  <meta name="description" content="Mapa de diseño de RepoOps: ciclo SDD, artefactos, cliente externo y motor. Primer recorrido integrado en funcionamiento y probado.">
+  <title>RepoOps · vista tècnica — BARANES Atlas</title>
+  <meta name="description" content="Mapa de disseny de RepoOps amb el cicle SDD, els artefactes, el client extern i el motor. Primer recorregut integrat en funcionament i provat.">
   <meta name="theme-color" content="#071018">
   <link rel="canonical" href="https://baranes.ai/ca/atlas/repoops/">
-  <meta property="og:title" content="RepoOps · vista técnica — BARANES Atlas">
-  <meta property="og:description" content="Mapa de diseño de RepoOps. El primer recorrido integrado funciona y ya se ha probado.">
+  <meta property="og:title" content="RepoOps · vista tècnica — BARANES Atlas">
+  <meta property="og:description" content="Mapa de disseny de RepoOps. El primer recorregut integrat funciona i ja s’ha provat.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/ca/atlas/repoops/">
-  <meta name="twitter:title" content="RepoOps · vista técnica — BARANES Atlas">
-  <meta name="twitter:description" content="Mapa de diseño de RepoOps: cliente externo, ciclo SDD, artefactos y motor de operaciones.">
+  <meta name="twitter:title" content="RepoOps · vista tècnica — BARANES Atlas">
+  <meta name="twitter:description" content="Mapa de disseny de RepoOps amb el client extern, el cicle SDD, els artefactes i el motor d’operacions.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
@@ -20,13 +20,13 @@
 <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
 <link rel="stylesheet" href="/assets/shell.css?v=f019f9013271">
 <meta property="og:site_name" content="BARANES">
-<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
-<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image" content="https://baranes.ai/ca/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La intel·ligència no és autoritat.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+<meta name="twitter:image" content="https://baranes.ai/ca/assets/og/default.png">
 <link rel="alternate" hreflang="es" href="https://baranes.ai/atlas/repoops/">
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/">
 <link rel="alternate" hreflang="en" href="https://baranes.ai/en/atlas/repoops/">
@@ -63,35 +63,35 @@
       <div class="atlas-toolbar-heading">
         <div class="atlas-kicker"><a href="/ca/atlas/">BARANES / ATLAS</a></div>
         <div class="atlas-toolbar-title-row">
-          <h1 id="atlas-heading">RepoOps · vista técnica</h1>
-          <span class="public-status target">PRIMER RECORRIDO PROBADO</span>
-          <span class="atlas-map-date">Mapa de diseño · <time datetime="2026-11-05">5 de noviembre de 2026</time></span>
+          <h1 id="atlas-heading">RepoOps · vista tècnica</h1>
+          <span class="public-status target">PRIMER RECORREGUT PROVAT</span>
+          <span class="atlas-map-date">Mapa de disseny · <time datetime="2026-11-05">5 de novembre de 2026</time></span>
         </div>
-        <p class="atlas-toolbar-summary">RepoOps funciona y su primer recorrido integrado se ha probado. El mapa presenta el ciclo, los artefactos y las operaciones, con la cognición en el cliente externo.</p>
+        <p class="atlas-toolbar-summary">RepoOps funciona i se n’ha provat el primer recorregut integrat. El mapa presenta el cicle, els artefactes i les operacions, amb la cognició al client extern.</p>
       </div>
       <div class="atlas-toolbar-right">
-        <nav class="atlas-view-switch atlas-public-actions" aria-label="Vistas de RepoOps">
-          <a class="btn primary compact" href="/ca/atlas/repoops/" aria-current="page">Vista técnica</a>
+        <nav class="atlas-view-switch atlas-public-actions" aria-label="Vistes de RepoOps">
+          <a class="btn primary compact" href="/ca/atlas/repoops/" aria-current="page">Vista tècnica</a>
           <a class="btn secondary compact" href="/ca/atlas/repoops/overview/">Vista general</a>
         </nav>
         <div class="atlas-public-actions">
           <a class="btn secondary compact" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework →</a>
         </div>
-        <div class="atlas-controls" aria-label="Controles de lectura">
-          <button id="zoom-out" type="button" title="Alejar" aria-label="Alejar">−</button>
-          <button id="zoom-in" type="button" title="Acercar" aria-label="Acercar">+</button>
-          <button id="fit" type="button">Encajar</button>
+        <div class="atlas-controls" aria-label="Controls de lectura">
+          <button id="zoom-out" type="button" title="Allunya" aria-label="Allunya">−</button>
+          <button id="zoom-in" type="button" title="Apropa" aria-label="Apropa">+</button>
+          <button id="fit" type="button">Ajusta a la vista</button>
           <button id="toggle-text-view" type="button" aria-expanded="false" aria-controls="atlas-text-view">Vista textual</button>
         </div>
       </div>
-      <div class="atlas-toolbar-legend" aria-label="Cómo leer el mapa técnico">
-        <div><span class="status-dot client"></span><b>Cliente externo</b><span>prepara contexto, cambios y revisiones</span></div>
-        <div><span class="status-dot now"></span><b>Motor RepoOps</b><span>admite, comprueba y gobierna el efecto</span></div>
-        <div><span class="status-dot optional"></span><b>Opcional / por concretar</b><span>sin convertirlo en un requisito nuevo</span></div>
+      <div class="atlas-toolbar-legend" aria-label="Com llegir el mapa tècnic">
+        <div><span class="status-dot client"></span><b>Client extern</b><span>prepara el context, els canvis i les revisions</span></div>
+        <div><span class="status-dot now"></span><b>Motor RepoOps</b><span>admet, comprova i governa l’efecte</span></div>
+        <div><span class="status-dot optional"></span><b>Opcional / per concretar</b><span>sense convertir-ho en un requisit nou</span></div>
       </div>
     </header>
     <div class="atlas-canvas-wrap">
-      <svg id="repoops-atlas" viewBox="0 40 1810 1230" role="group" aria-label="Mapa técnico detallado de RepoOps: ciclo SDD, artefactos, cliente externo y motor. Selecciona un nodo para consultar su alcance.">
+      <svg id="repoops-atlas" viewBox="0 40 1810 1230" role="group" aria-label="Mapa tècnic detallat de RepoOps amb el cicle SDD, els artefactes, el client extern i el motor. Selecciona un node per consultar-ne l’abast.">
         <defs>
           <marker id="a-default" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
           <marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker>
@@ -109,26 +109,26 @@
         <g id="handles"></g>
         <g id="identity"></g>
       </svg>
-      <div id="atlas-status" class="atlas-status">Selecciona un nodo · arrastra el fondo para desplazar · +/− para ampliar</div>
-      <aside id="atlas-card" class="atlas-card" aria-live="polite" aria-label="Detalle del nodo"></aside>
+      <div id="atlas-status" class="atlas-status">Selecciona un node · arrossega el fons per desplaçar el mapa · +/− per ampliar</div>
+      <aside id="atlas-card" class="atlas-card" aria-live="polite" aria-label="Detall del node"></aside>
     </div>
   </section>
-  <section id="atlas-text-view" class="atlas-text-view" hidden aria-label="Lectura del mapa técnico en texto"></section>
-  <section class="atlas-disclosure-note" aria-label="Alcance y decisiones abiertas">
+  <section id="atlas-text-view" class="atlas-text-view" hidden aria-label="Lectura del mapa tècnic en text"></section>
+  <section class="atlas-disclosure-note" aria-label="Abast i decisions obertes">
     <div>
-      <h2>Funciones conservadas</h2>
-      <p>El ciclo SDD, los documentos, las evidencias, el candidato y las operaciones siguen formando parte del mapa. Helper, job, cola y runner son una posible descomposición del producto; el core no obliga a separarlos.</p>
+      <h2>Funcions conservades</h2>
+      <p>El cicle SDD, els documents, les evidències, el candidat i les operacions continuen formant part del mapa. Helper, job, cua i runner són una possible descomposició del producte. El Core no obliga a separar-los.</p>
     </div>
     <div>
-      <h2>Frontera cliente–motor</h2>
-      <p>Contexto, planificación, implementación y revisión cognitiva quedan fuera del motor. El cliente aporta peticiones, material e informes; RepoOps aplica las condiciones y comprobaciones técnicas. SEED e INTAKE son preparación opcional.</p>
+      <h2>Frontera client–motor</h2>
+      <p>El context, la planificació, la implementació i la revisió cognitiva queden fora del motor. El client aporta sol·licituds, material i informes. RepoOps aplica les condicions i les comprovacions tècniques. SEED i INTAKE són preparació opcional.</p>
     </div>
     <div>
-      <h2>Decisiones abiertas</h2>
-      <p>El mapa distingue las responsabilidades del cliente y del motor. Las decisiones señaladas corresponden al alcance del diseño. La validación y las ampliaciones de RepoOps siguen en curso.</p>
+      <h2>Decisions obertes</h2>
+      <p>El mapa distingeix les responsabilitats del client i del motor. Les decisions assenyalades corresponen a l’abast del disseny. La validació i les ampliacions de RepoOps continuen en curs.</p>
     </div>
   </section>
-  <noscript><p class="atlas-disclosure-note">Activa JavaScript para consultar el mapa y sus tarjetas. Los límites y el estado del primer MVP están descritos arriba.</p></noscript>
+  <noscript><p class="atlas-disclosure-note">Activa el JavaScript per consultar el mapa i les fitxes. Més amunt hi trobaràs els límits i l’estat del primer MVP.</p></noscript>
 </main>
 <!-- partial:footer -->
 <footer class="site-footer">
@@ -148,6 +148,6 @@
   </div>
 </footer>
 <!-- /partial:footer -->
-<script src="/atlas/repoops/repoops-public.js?v=dcf19f8fe995"></script>
+<script src="/ca/atlas/repoops/repoops-public.js?v=9da5115a122c"></script>
 </body>
 </html>
