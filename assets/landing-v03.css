@@ -535,3 +535,27 @@ body.home-v03 .v03-item .v03-status {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+@media (min-width:1181px) {
+  body.home-v03 .v03-hero__copy { align-self:start; padding-top:21px; }
+}
+body.home-v03 .v03-hero__actions { margin-top:24px; gap:10px 16px; }
+body.home-v03 .v03-hero__actions .btn { min-height:44px; }
+body.home-v03 .v03-hero__actions .btn.secondary {
+  color:var(--text-2);
+  background:transparent;
+  border-color:transparent;
+  padding-inline:6px;
+}
+body.home-v03 .v03-hero__actions .btn.secondary:is(:hover,:focus-visible) {
+  color:var(--teal);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+@media (max-width:440px) {
+  body.home-v03 .v03-hero__actions { gap:6px; }
+  body.home-v03 .v03-hero__actions .btn { padding-inline:9px; gap:5px; font-size:.78rem; }
+}
+@media (max-width:374px) {
+  body.home-v03 .v03-hero__actions .btn { width:100%; }
+}
