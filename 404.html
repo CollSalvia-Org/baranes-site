@@ -16,7 +16,7 @@
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
     <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=dcf19f8fe995">
+<link rel="stylesheet" href="/assets/shell.css?v=f019f9013271">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
@@ -25,6 +25,10 @@
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/404.html">
+<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/404.html">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/en/404.html">
+<link rel="alternate" hreflang="x-default" href="https://baranes.ai/404.html">
 </head>
 <body>
 <!-- partial:header -->
@@ -45,6 +49,7 @@
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <div class="site-languages" role="group" aria-label="Idioma"><a lang="es" hreflang="es" aria-label="Español" href="/404.html" aria-current="page">ES</a><span aria-hidden="true">·</span><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/404.html">CA</a><span aria-hidden="true">·</span><a lang="en" hreflang="en" aria-label="English" href="/en/404.html">EN</a></div>
     </nav>
   </div>
 </header>
@@ -69,5 +74,30 @@
   </div>
 </footer>
 <!-- /partial:footer -->
+<script>
+/* Static hosts serve the root 404 for every missing path. Keep the requested URL. */
+(async () => {
+  const match = location.pathname.match(/^\/(ca|en)(?:\/|$)/);
+  if (!match || document.documentElement.lang === match[1]) return;
+  try {
+    const response = await fetch('/' + match[1] + '/404.html');
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    if (page.documentElement.lang !== match[1] || !page.querySelector('main .eyebrow') ||
+        page.querySelector('main .eyebrow').textContent.trim() !== '404') return;
+    document.documentElement.lang = match[1];
+    document.title = page.title;
+    for (const tag of page.head.querySelectorAll('meta[name="description"],meta[property],link[rel="canonical"]')) {
+      const key = tag.hasAttribute('property') ? 'property' : tag.hasAttribute('name') ? 'name' : 'rel';
+      document.head.querySelector(tag.localName + '[' + key + '="' + tag.getAttribute(key) + '"]')?.replaceWith(tag);
+    }
+    const header = document.querySelector('.site-header');
+    for (const selector of ['.site-skip', '.site-brand', '.site-nav', 'main', 'footer']) {
+      document.querySelector(selector).replaceWith(page.querySelector(selector));
+    }
+    const button = header.querySelector('button');
+    button.replaceChildren(...page.querySelector('.site-menu-toggle').childNodes);
+  } catch { /* The original error page remains usable offline. */ }
+})();
+</script>
 </body>
 </html>
