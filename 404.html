@@ -85,7 +85,7 @@
         page.querySelector('main .eyebrow').textContent.trim() !== '404') return;
     document.documentElement.lang = match[1];
     document.title = page.title;
-    for (const tag of page.head.querySelectorAll('meta[name="description"],meta[property],link[rel="canonical"]')) {
+    for (const tag of page.head.querySelectorAll('meta[name="description"],meta[name^="twitter:"],meta[property],link[rel="canonical"]')) {
       const key = tag.hasAttribute('property') ? 'property' : tag.hasAttribute('name') ? 'name' : 'rel';
       document.head.querySelector(tag.localName + '[' + key + '="' + tag.getAttribute(key) + '"]')?.replaceWith(tag);
     }

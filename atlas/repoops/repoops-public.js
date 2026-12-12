@@ -84,6 +84,21 @@
       N.appendChild(g);
     }
   }
+  // Fit localized labels inside the unchanged node geometry.
+  function fitLabels() {
+    if (svg.getBoundingClientRect().width === 0) return;
+    for (const t of N.querySelectorAll('text')) {
+      const room = defs[t.parentNode.dataset.id].w - 10;
+      t.removeAttribute('textLength');
+      t.removeAttribute('lengthAdjust');
+      t.style.removeProperty('letter-spacing');
+      if (t.getComputedTextLength() > room && t.classList.contains('kicker')) t.style.letterSpacing = '0px';
+      if (t.getComputedTextLength() > room) {
+        t.setAttribute('lengthAdjust', 'spacingAndGlyphs');
+        t.setAttribute('textLength', room);
+      }
+    }
+  }
   function renderEdges() {
     E.replaceChildren(); L.replaceChildren();
     function draw(edge,controls={}) {
@@ -163,6 +178,7 @@
       textToggle.textContent = textual ? 'Ver diagrama' : 'Vista textual';
       textToggle.setAttribute('aria-expanded', String(textual));
     }
+    if (!textual) fitLabels();
     if (!textual && viewMode !== 'custom') layoutView();
   }
   function layoutView() {
@@ -230,4 +246,5 @@
   document.body.dataset.atlasMode = 'view';
   status.textContent = 'Selecciona un nodo para ver su detalle · arrastra el fondo para desplazar · +/− para ampliar';
   setTextView(textual);
+  document.fonts.ready.then(fitLabels);
 })();
