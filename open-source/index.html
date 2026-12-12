@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Open source — SDD Framework · BARANES</title>
-  <meta name="description" content="SDD Framework: contratos, documentación y herramientas para organizar el trabajo de personas y agentes. Repositorio público bajo Apache-2.0.">
+  <meta name="description" content="SDD Framework provides contracts, documentation and tools to organise work across people and agents. Public repository under Apache-2.0.">
   <meta name="theme-color" content="#0b1827">
   <link rel="canonical" href="https://baranes.ai/open-source/">
   <meta property="og:title" content="Open source — SDD Framework · BARANES">
-  <meta property="og:description" content="Un ciclo de trabajo con contratos legibles por máquina, validador, consultas de estado e instalador. Su relación con RepoOps y sus límites.">
+  <meta property="og:description" content="A workflow with machine-readable contracts, a validator, status queries and an installer. How it relates to RepoOps and where its limits lie.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://baranes.ai/open-source/">
   <meta name="twitter:title" content="SDD Framework · Open source">
-  <meta name="twitter:description" content="Contratos, documentación y herramientas bajo Apache-2.0.">
+  <meta name="twitter:description" content="Contracts, documentation and tools under Apache-2.0.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
@@ -20,13 +20,13 @@
 <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
 <link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
 <meta property="og:site_name" content="BARANES">
-<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
-<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
+<meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default-en.png">
 <link rel="alternate" hreflang="es" href="https://baranes.ai/es/open-source/">
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/open-source/">
 <link rel="alternate" hreflang="en" href="https://baranes.ai/open-source/">
@@ -59,33 +59,33 @@
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="sdd-title">
     <p class="eyebrow">Open source</p><h1 id="sdd-title">SDD Framework</h1>
-    <p class="res-lead">Contratos, documentación y herramientas para organizar el trabajo de personas y agentes. Define cómo avanza una funcionalidad y qué debe comprobarse en cada etapa.</p>
-    <div class="res-labels"><span>Repositorio público</span><span>Apache-2.0</span></div>
-    <div class="cta-row"><a class="btn primary" href="https://github.com/CollSalvia-Org/sdd-framework">Ver el repositorio en GitHub <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">Leer la documentación</a></div>
+    <p class="res-lead">Contracts, documentation and tools to organise work across people and agents. The framework defines how a feature progresses and what to check at each stage.</p>
+    <div class="res-labels"><span>Public repository</span><span>Apache-2.0</span></div>
+    <div class="cta-row"><a class="btn primary" href="https://github.com/CollSalvia-Org/sdd-framework">View the repository on GitHub <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">Read the documentation</a></div>
   </section>
 
   <section class="section res-deep" aria-labelledby="provides-title"><div class="shell">
-    <div class="section-head"><p class="kicker">Qué aporta</p><h2 id="provides-title">Reglas que se pueden leer.<br>Contratos que se pueden validar.</h2><p>El framework combina documentos de trabajo con reglas legibles por máquina. Se instala dentro de un repositorio existente bajo <code>docs/sdd/</code>; el código del producto permanece fuera de ese árbol.</p></div>
+    <div class="section-head"><p class="kicker">What it provides</p><h2 id="provides-title">Rules you can read.<br>Contracts you can validate.</h2><p>The framework combines working documents with machine-readable rules. It installs inside an existing repository under <code>docs/sdd/</code>. Product code stays outside that tree.</p></div>
     <div class="res-tools-grid">
-      <article class="res-tool"><p class="res-small-label">01 · Contratos</p><h3>Esquema y protocolo.</h3><p>El esquema define la forma y las invariantes del registro de funcionalidad. El protocolo define las transiciones, gates, bloqueos y regresiones del ciclo SDD.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/contract/v1/feature-record.schema.json">Ver el esquema <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/contract/v1/sdd-protocol.json">Ver el protocolo <span aria-hidden="true">→</span></a></div></article>
-      <article class="res-tool"><p class="res-small-label">02 · Comprobación</p><h3>Validador.</h3><p>Comprueba registros y reglas del protocolo. Distingue la lectura tolerante de la validación canónica de un registro que se va a persistir.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#validate-a-feature-record">Cómo validar un registro <span aria-hidden="true">→</span></a></article>
-      <article class="res-tool"><p class="res-small-label">03 · Consulta</p><h3>Estado y siguientes rutas.</h3><p>Las consultas <code>status</code> y <code>next</code> permiten inspeccionar un registro y los gates declarados por el protocolo. Son de solo lectura: no avanzan el ciclo ni ejecutan trabajo ni modifican el registro.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#inspect-status-and-next-routes">Ver las consultas <span aria-hidden="true">→</span></a></article>
-      <article class="res-tool"><p class="res-small-label">04 · Preparación</p><h3>Instalador y plantillas.</h3><p>El inventario de instalación fija los archivos que se incorporan. Incluye documentación operativa, configuración y plantillas para preparar los artefactos del proyecto.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#quick-start">Consultar el inicio rápido <span aria-hidden="true">→</span></a></article>
+      <article class="res-tool"><p class="res-small-label">01 · Contracts</p><h3>Schema and protocol.</h3><p>The schema defines the structure and invariants of the feature record. The protocol defines transitions, gates, blockers and regressions in the SDD lifecycle.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/contract/v1/feature-record.schema.json">View the schema <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/contract/v1/sdd-protocol.json">View the protocol <span aria-hidden="true">→</span></a></div></article>
+      <article class="res-tool"><p class="res-small-label">02 · Verification</p><h3>Validator.</h3><p>Checks records and protocol rules. It distinguishes between reading a record permissively and applying canonical validation before saving it.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#validate-a-feature-record">How to validate a record <span aria-hidden="true">→</span></a></article>
+      <article class="res-tool"><p class="res-small-label">03 · Queries</p><h3>Status and next steps.</h3><p>The <code>status</code> and <code>next</code> queries let you inspect a record and the gates declared by the protocol. They are read-only. They never advance the lifecycle, run tasks or modify the record.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#inspect-status-and-next-routes">View the queries <span aria-hidden="true">→</span></a></article>
+      <article class="res-tool"><p class="res-small-label">04 · Setup</p><h3>Installer and templates.</h3><p>The installation manifest specifies which files to add. It includes operational documentation, configuration and templates for preparing project artefacts.</p><a class="res-text-link" href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md#quick-start">Read the quick start guide <span aria-hidden="true">→</span></a></article>
     </div>
   </div></section>
 
   <section class="section" aria-labelledby="lifecycle-title"><div class="shell">
-    <div class="section-head"><p class="kicker">Ciclo de referencia</p><h2 id="lifecycle-title">Del diseño al archivo.</h2><p>Los documentos y resultados permiten seguir el trabajo, revisar sus requisitos y volver a una etapa anterior cuando las comprobaciones lo exigen.</p></div>
-    <ol class="res-phases" aria-label="Ciclo de SDD Framework"><li>DESIGN</li><li>SPEC</li><li>VALIDATION</li><li>TASKS</li><li>IMPLEMENT</li><li>VERIFY</li><li>AUDIT</li><li>ARCHIVE</li></ol>
+    <div class="section-head"><p class="kicker">Reference lifecycle</p><h2 id="lifecycle-title">From design to archive.</h2><p>Documents and results let you track the work, review its requirements and return to an earlier stage when checks require it.</p></div>
+    <ol class="res-phases" aria-label="SDD Framework lifecycle"><li>DESIGN</li><li>SPEC</li><li>VALIDATION</li><li>TASKS</li><li>IMPLEMENT</li><li>VERIFY</li><li>AUDIT</li><li>ARCHIVE</li></ol>
     <div class="res-two-col">
-      <article class="res-note"><h3>Alcance de instalación.</h3><p>El instalador actual requiere Python 3.11 o posterior y un repositorio existente sin instalación previa en <code>docs/sdd/</code>. Permite examinar los destinos con <code>--dry-run</code> y rechaza sobrescribir una instalación existente.</p><p>La documentación del repositorio detalla los requisitos y las comprobaciones de instalación.</p></article>
-      <article class="res-note"><h3>Alcance de las reglas.</h3><p>Validar un registro confirma las reglas que cubre el contrato. No demuestra por sí solo el efecto de una operación sobre otro sistema, ni concede permiso para hacer push, merge o desplegar.</p><p>Los permisos técnicos y la comprobación del efecto corresponden al dominio que realiza la operación.</p></article>
+      <article class="res-note"><h3>Installation scope.</h3><p>The current installer requires Python 3.11 or later and an existing repository with no previous installation under <code>docs/sdd/</code>. You can preview the target paths with <code>--dry-run</code> and the installer refuses to overwrite an existing installation.</p><p>The repository documentation details the installation requirements and checks.</p></article>
+      <article class="res-note"><h3>Scope of the rules.</h3><p>Validating a record confirms compliance with the rules covered by the contract. By itself, validation neither proves the effect of an operation on another system nor grants permission to push, merge or deploy.</p><p>The domain performing the operation is responsible for technical permissions and for verifying the effect.</p></article>
     </div>
   </div></section>
 
   <section class="section res-deep" aria-labelledby="relationship-title"><div class="shell">
-    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD y RepoOps</p><h2 id="relationship-title">El trabajo tiene criterios.<br>La operación tiene condiciones.</h2><p>SDD es la ruta funcional inicial de RepoOps. El cliente prepara material y revisiones; el motor comprueba las condiciones de la operación y gobierna el efecto Git admitido.</p><p>El registro de funcionalidad pertenece al contrato del framework. Su existencia no fija la autoridad ni la representación del estado del motor de RepoOps.</p><div class="cta-row"><a class="btn primary" href="/atlas/repoops/">Ver la relación en el Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="/repoops/">Explorar RepoOps</a></div></div>
-      <aside class="res-map-scope"><p class="res-small-label">Fuentes públicas</p><h3>Inspeccionable y reutilizable.</h3><p>SDD Framework se distribuye bajo Apache License 2.0. El repositorio contiene los contratos, las herramientas, sus pruebas y la documentación.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Licencia Apache-2.0 <span aria-hidden="true">→</span></a></div></aside>
+    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD and RepoOps</p><h2 id="relationship-title">Work has criteria.<br>Operations have conditions.</h2><p>SDD is the initial functional workflow for RepoOps. The client prepares material and reviews. The engine checks the conditions for the operation and governs the admitted Git effect.</p><p>The feature record belongs to the framework contract. Its existence determines neither the authority of the RepoOps engine nor how the engine represents its state.</p><div class="cta-row"><a class="btn primary" href="/atlas/repoops/">See the relationship in the Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="/repoops/">Explore RepoOps</a></div></div>
+      <aside class="res-map-scope"><p class="res-small-label">Public sources</p><h3>Open to inspection and reuse.</h3><p>SDD Framework is distributed under the Apache License 2.0. The repository contains the contracts, tools, tests and documentation.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Apache-2.0 licence <span aria-hidden="true">→</span></a></div></aside>
     </div>
   </div></section>
 </main>
@@ -93,17 +93,17 @@
 <footer class="site-footer">
   <div class="shell site-footer__inner">
     <div class="site-footer__identity">
-      <a class="site-brand" href="/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
-      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+      <a class="site-brand" href="/" aria-label="BARANES, home"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
     </div>
-    <nav class="site-footer__nav" aria-label="Pie">
+    <nav class="site-footer__nav" aria-label="Footer">
       <a href="/repoops/">RepoOps</a>
       <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
     </nav>
-    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+    <p class="site-footer__contact" id="contacto">Interested in trying RepoOps or discussing the project? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Message me on LinkedIn</a>.</p>
   </div>
 </footer>
 <!-- /partial:footer -->
