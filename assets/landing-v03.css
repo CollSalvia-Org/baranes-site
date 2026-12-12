@@ -559,3 +559,30 @@ body.home-v03 .v03-hero__actions .btn.secondary:is(:hover,:focus-visible) {
 @media (max-width:374px) {
   body.home-v03 .v03-hero__actions .btn { width:100%; }
 }
+
+/* Minimal Core: one row per responsibility. */
+body.home-v03 #modelo .v03-core {
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 2px solid var(--violet);
+  border-radius: 0 0 var(--r-md) var(--r-md);
+  background: var(--surface);
+}
+body.home-v03 #modelo .v03-fam {
+  display: grid;
+  grid-template-columns: minmax(15rem, 26%) 1fr;
+  gap: .35rem 1rem;
+  align-items: baseline;
+  padding: 1rem 1.25rem;
+  border: none;
+  border-radius: 0;
+  background: none;
+}
+body.home-v03 #modelo .v03-fam + .v03-fam { border-top: 1px solid var(--line); }
+body.home-v03 #modelo .v03-fam__name { margin: 0; font-size: .9rem; color: var(--violet); }
+body.home-v03 #modelo .v03-fam__q { margin: 0; font-size: 1rem; font-weight: 500; }
+body.home-v03 #modelo .v03-model-foot :is(p, .v03-link) { font-size: .9375rem; }
+body.home-v03 #modelo .v03-model-foot p { color: var(--soft); }
+@media (max-width: 760px) {
+  body.home-v03 #modelo .v03-fam { grid-template-columns: 1fr; padding: .875rem 1rem; }
+}

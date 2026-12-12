@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>“Done” doesn’t prove the effect · BARANES Blog</title>
+  <meta name="description" content="A process can report exactly what it ran. To know what changed in the system, you need to verify the effect that matters.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/core/done-vs-true/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="“Done” doesn’t prove the effect · BARANES Blog">
+  <meta property="og:description" content="A process can report exactly what it ran. To know what changed in the system, you need to verify the effect that matters.">
+  <meta property="og:url" content="https://baranes.ai/core/done-vs-true/">
+  <meta property="og:site_name" content="BARANES">
+  <meta property="og:image" content="https://baranes.ai/assets/og/done-vs-true-en.png">
+  <meta property="og:image:alt" content="BARANES. Authority and evidence. “Done” doesn’t prove the effect">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="“Done” doesn’t prove the effect · BARANES Blog">
+  <meta name="twitter:description" content="A process can report exactly what it ran. To know what changed in the system, you need to verify the effect that matters.">
+  <meta name="twitter:image" content="https://baranes.ai/assets/og/done-vs-true-en.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/done-vs-true/">
+<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/done-vs-true/">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/core/done-vs-true/">
+<link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/done-vs-true/">
+</head>
+<body class="atlas-articles-v2">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, home">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/core/" aria-current="location">Core</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <div class="site-languages" role="group" aria-label="Language"><a lang="en" hreflang="en" aria-label="English" href="/core/done-vs-true/" aria-current="page"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/core/done-vs-true/"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/core/done-vs-true/"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1">
+  <article class="fascicle-page" aria-labelledby="article-title">
+    <header class="shell fascicle-hero">
+      <nav class="fascicle-breadcrumb" aria-label="Article breadcrumb"><a href="/articulos/">Blog</a></nav>
+      <h1 id="article-title">“Done” doesn’t prove the effect</h1>
+      <p class="fascicle-deck"><em>A process can report exactly what it ran. To know what changed in the system, you need to verify the effect that matters.</em></p>
+      <ul class="fascicle-meta" aria-label="Article information"><li><time datetime="2026-12-01">1 Dec 2026</time></li><li>@Oriol</li><li>3 min read</li></ul>
+    </header>
+    <section class="section fascicle-read">
+      <div class="shell fascicle-copy blog-copy">
+    <p>In July 2025, a user asked Gemini CLI to move some files into a new folder. The agent ran the command to create the folder, missed the fact that it had failed and kept moving files there. Because the folder didn’t exist, each file overwrote the previous one. When the user went looking for them, only the last one remained (<a href="https://incidentdatabase.ai/cite/1178">documented incident</a>).</p>
+    <p>None of the commands was unusual. The problem lay in the gap between what the agent thought it had done and the actual state of the disk.</p>
+    <blockquote class="fascicle-principle"><p><strong>Execution result ≠ verified effect</strong></p></blockquote>
+    <figure class="blog-diagram"><img class="blog-diagram__image--light" src="/assets/blog/done-vs-true-en.svg" width="1344" height="400" alt="The executor reports what it ran and observed. The affected domain verifies what changed. In the Gemini CLI incident, the agent reported success but the folder did not exist on disk." decoding="async"><figcaption><a href="/assets/blog/done-vs-true-en.svg">View the full-size diagram</a></figcaption></figure>
+    <dialog class="blog-diagram-zoom" aria-label="Full-size diagram">
+      <form method="dialog"><button type="submit" class="btn secondary" autofocus>Close</button></form>
+      <p class="blog-diagram-hint" id="diagram-hint">Scroll to explore the diagram.</p>
+      <div class="blog-diagram-scroll" role="region" aria-label="Scrollable diagram" aria-describedby="diagram-hint" tabindex="0"></div>
+    </dialog>
+    <h2>What ran and what changed</h2>
+    <p>A process finishes and returns a result. That tells us how execution ended. To establish whether the intended change is present, we also need to consider the material used, the state of the system and the conditions of the operation.</p>
+    <p>The executor can provide precise facts about its own work, including what it started, which process it ran, what output it received and what it observed directly. Those facts are valuable within their scope. They describe execution. The state that may have changed is a separate question.</p>
+    <h2>Execution and effect can diverge</h2>
+    <p>A process can succeed yet leave the system in an unexpected state because of a concurrent change or an earlier step that failed silently. It can also fail after producing some or all of the effect. And a timeout can occur after the external system has already accepted the operation.</p>
+    <ul><li>Successful process ≠ correct effect</li><li>Failed process ≠ no effect</li><li>Timeout ≠ no effect</li><li>Lost result ≠ permission to retry</li></ul>
+    <h2>Check before retrying</h2>
+    <p>A lost response leaves a question open. If the interruption may have left a partial, unknown or duplicate effect, check and reconcile the state before retrying. Trying again without resolving that uncertainty can produce a second effect.</p>
+    <p>Even if the client received a response, some processes may still be running. Recovery must account for them and preserve the material needed to decide how to proceed.</p>
+    <h2>Proportionate verification</h2>
+    <p>An independent verifier is not necessary for every execution. Each domain applies the checks the operation requires. Sometimes the executor’s own observations are enough.</p>
+    <p>In Git, for example, finding a commit after a timeout is relevant. To attribute it to the requested change, check its repository, base and contents. That lets you determine whether the effect occurred and avoid an automatic retry based solely on the timeout.</p>
+    <h2>How this fits into the Core</h2>
+    <p>The result distinguishes what was admitted, what started, what the executor reported and what effect was verified. Recovery applies when the effect may be uncertain. A single process or record can hold all of this. Making these distinctions requires no extra services or steps.</p>
+    <p class="article-scope"><em>Scope.</em> These principles are part of the current BARANES Core. RepoOps already applies them to Git changes in our environment. The principles alone do not establish that other domains have been implemented.</p>
+    <p class="fascicle-related"><strong>Further reading:</strong> <a href="/core/effect-truth/">Who determines what changed</a> · <a href="/core/evidence-and-truth/">What evidence can prove</a></p>
+        <p class="fascicle-index-link"><a href="/articulos/">Back to the blog</a></p>
+      </div>
+    </section>
+  </article>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, home"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href="/core/">Core</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">Interested in trying RepoOps or discussing the project? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Message me on LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+<script src="/assets/blog-diagram.js?v=b23002b4a7ca" defer></script>
+</body>
+</html>

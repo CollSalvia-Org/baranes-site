@@ -15,10 +15,11 @@
   <meta name="twitter:description" content="Contractes, documentació i eines amb llicència Apache-2.0.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="/assets/resources-v2.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/assets/resources-v2.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/ca/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La intel·ligència no és autoritat.">
@@ -36,6 +37,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Salta al contingut</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/ca/" aria-label="BARANES, inici">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -45,8 +47,8 @@
       Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/">Blog</a>
       <a href="/ca/open-source/" aria-current="page">Codi obert</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -54,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="sdd-title">
@@ -84,7 +86,7 @@
   </div></section>
 
   <section class="section res-deep" aria-labelledby="relationship-title"><div class="shell">
-    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD i RepoOps</p><h2 id="relationship-title">La feina té criteris.<br>L’operació té condicions.</h2><p>SDD és la ruta funcional inicial de RepoOps. El client prepara el material i les revisions. El motor comprova les condicions de l’operació i governa l’efecte Git admès.</p><p>El registre de funcionalitat pertany al contracte del framework. La seva existència no fixa l’autoritat ni la representació de l’estat del motor de RepoOps.</p><div class="cta-row"><a class="btn primary" href="/ca/atlas/repoops/">Veure la relació a l’Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="/ca/repoops/">Explora RepoOps</a></div></div>
+    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD i RepoOps</p><h2 id="relationship-title">La feina té criteris.<br>L’operació té condicions.</h2><p>SDD és la ruta funcional inicial de RepoOps. El client prepara el material i les revisions. El motor comprova les condicions de l’operació i governa l’efecte Git admès.</p><p>El registre de funcionalitat pertany al contracte del framework. La seva existència no fixa l’autoritat ni la representació de l’estat del motor de RepoOps.</p><div class="cta-row"><a class="btn primary" href="/ca/core/repoops/">Veure la relació al Core <span aria-hidden="true">→</span></a><a class="btn secondary" href="/ca/repoops/">Explora RepoOps</a></div></div>
       <aside class="res-map-scope"><p class="res-small-label">Fonts públiques</p><h3>Inspeccionable i reutilitzable.</h3><p>SDD Framework es distribueix amb la llicència Apache License 2.0. El repositori conté els contractes, les eines, les proves corresponents i la documentació.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Llicència Apache-2.0 <span aria-hidden="true">→</span></a></div></aside>
     </div>
   </div></section>
@@ -97,8 +99,8 @@
       <p>BARANES · Intel·ligència, execució i autoritat amb límits explícits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Peu de pàgina">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/">Blog</a>
       <a href="/ca/open-source/">Codi obert</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>

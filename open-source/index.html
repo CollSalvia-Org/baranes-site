@@ -15,10 +15,11 @@
   <meta name="twitter:description" content="Contracts, documentation and tools under Apache-2.0.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="/assets/resources-v2.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/assets/resources-v2.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
 <meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
@@ -36,6 +37,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Skip to content</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/" aria-label="BARANES, home">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -45,8 +47,8 @@
       Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/core/">Core</a>
       <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/" aria-current="page">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -54,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell res-hero" aria-labelledby="sdd-title">
@@ -84,7 +86,7 @@
   </div></section>
 
   <section class="section res-deep" aria-labelledby="relationship-title"><div class="shell">
-    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD and RepoOps</p><h2 id="relationship-title">Work has criteria.<br>Operations have conditions.</h2><p>SDD is the initial functional workflow for RepoOps. The client prepares material and reviews. The engine checks the conditions for the operation and governs the admitted Git effect.</p><p>The feature record belongs to the framework contract. Its existence determines neither the authority of the RepoOps engine nor how the engine represents its state.</p><div class="cta-row"><a class="btn primary" href="/atlas/repoops/">See the relationship in the Atlas <span aria-hidden="true">→</span></a><a class="btn secondary" href="/repoops/">Explore RepoOps</a></div></div>
+    <div class="res-map-grid"><div class="res-map-main"><p class="kicker">SDD and RepoOps</p><h2 id="relationship-title">Work has criteria.<br>Operations have conditions.</h2><p>SDD is the initial functional workflow for RepoOps. The client prepares material and reviews. The engine checks the conditions for the operation and governs the admitted Git effect.</p><p>The feature record belongs to the framework contract. Its existence determines neither the authority of the RepoOps engine nor how the engine represents its state.</p><div class="cta-row"><a class="btn primary" href="/core/repoops/">See the relationship in the Core <span aria-hidden="true">→</span></a><a class="btn secondary" href="/repoops/">Explore RepoOps</a></div></div>
       <aside class="res-map-scope"><p class="res-small-label">Public sources</p><h3>Open to inspection and reuse.</h3><p>SDD Framework is distributed under the Apache License 2.0. The repository contains the contracts, tools, tests and documentation.</p><div class="res-link-list"><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/README.md">README <span aria-hidden="true">→</span></a><a href="https://github.com/CollSalvia-Org/sdd-framework/blob/main/LICENSE">Apache-2.0 licence <span aria-hidden="true">→</span></a></div></aside>
     </div>
   </div></section>
@@ -97,8 +99,8 @@
       <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
+      <a href="/core/">Core</a>
       <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>

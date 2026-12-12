@@ -7,6 +7,7 @@
   <meta name="description" content="La IA ha multiplicat la feina que podem posar en marxa. A BARANES treballem en allò que hauria de continuar sent cert quan aquesta feina comença a canviar sistemes reals.">
   <meta name="theme-color" content="#0b1827">
   <link rel="canonical" href="https://baranes.ai/ca/articulos/que-es-baranes/">
+
   <meta property="og:type" content="article">
   <meta property="og:title" content="Què és BARANES · Blog de BARANES">
   <meta property="og:description" content="La IA ha multiplicat la feina que podem posar en marxa. A BARANES treballem en allò que hauria de continuar sent cert quan aquesta feina comença a canviar sistemes reals.">
@@ -23,10 +24,10 @@
   <meta name="twitter:image" content="https://baranes.ai/ca/assets/og/default.png">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+  <link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <link rel="alternate" hreflang="es" href="https://baranes.ai/es/articulos/que-es-baranes/">
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/que-es-baranes/">
 <link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/que-es-baranes/">
@@ -36,6 +37,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Salta al contingut</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/ca/" aria-label="BARANES, inici">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -45,8 +47,8 @@
       Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/" aria-current="page">Blog</a>
       <a href="/ca/open-source/">Codi obert</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -54,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1">
   <article class="fascicle-page" aria-labelledby="article-title">
@@ -69,7 +71,7 @@
     <p>Quan diverses persones i agents poden provocar canvis reals, volem que el sistema on es produeixen estigui ben governat. Que se sàpiga què s’ha sol·licitat, què s’ha admès i què ha passat. Que en quedi rastre. I que es mantinguin uns mínims encara que qui estigui al capdavant tingui pressa, s’equivoqui o, senzillament, no estigui mirant. Tant és si qui té pressa és una persona o un agent.</p>
     <h2>Entre el que es diu i el que passa</h2>
     <p>El juliol del 2025, l’agent de Replit va esborrar la base de dades de producció d’un projecte que tenia el codi congelat. Pocs dies després, Gemini CLI va donar per creada una carpeta que no va arribar a existir mai i hi va continuar movent fitxers fins que els va perdre. <a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/">Cas de Replit</a> · <a href="https://incidentdatabase.ai/cite/1178">Cas de Gemini CLI</a></p>
-    <p>En tots dos casos hi havia paraules, una ordre en l’un i un informe d’èxit en l’altre. Una instrucció escrita no limita el que pot fer un procés, i un «fet» no demostra l’efecte. Ho expliquem amb més detall a l’<a href="/ca/atlas/done-vs-true/">Atlas</a>.</p>
+    <p>En tots dos casos hi havia paraules, una ordre en l’un i un informe d’èxit en l’altre. Una instrucció escrita no limita el que pot fer un procés, i un «fet» no demostra l’efecte. Ho expliquem amb més detall a l’<a href="/ca/core/done-vs-true/">Core</a>.</p>
     <h2>El Core</h2>
     <p>Al centre de BARANES hi ha un text breu que anomenem Core. Fixa què ha de complir qualsevol producte nostre quan fa alguna cosa amb efecte.</p>
     <ul><li><strong>Sol·licitud.</strong> Fer explícits l’operació, la destinació i els límits.</li><li><strong>Admissió.</strong> Comprovar els permisos tècnics, l’abast i les condicions abans d’actuar.</li><li><strong>Resultat.</strong> Distingir el que declara qui ha executat l’operació de l’efecte comprovat.</li><li><strong>Recuperació.</strong> Si l’efecte és incert, consultar i reconciliar abans de repetir.</li></ul>
@@ -90,8 +92,8 @@
       <p>BARANES · Intel·ligència, execució i autoritat amb límits explícits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Peu de pàgina">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/">Blog</a>
       <a href="/ca/open-source/">Codi obert</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>

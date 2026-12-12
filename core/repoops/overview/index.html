@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RepoOps · overview — BARANES Core</title>
+  <meta name="description" content="RepoOps is operational and tested, with external clients, admitted operations, a fixed candidate and a queryable result.">
+  <meta name="theme-color" content="#071018">
+  <link rel="canonical" href="https://baranes.ai/core/repoops/overview/">
+  <meta property="og:title" content="RepoOps · overview — BARANES Core">
+  <meta property="og:description" content="External clients, admitted operations and a queryable result. The first integrated workflow is operational and tested.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baranes.ai/core/repoops/overview/">
+  <meta name="twitter:title" content="RepoOps · overview — BARANES Core">
+  <meta name="twitter:description" content="Tested RepoOps workflow and scope of the first local MVP.">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/core/repoops/overview/overview.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
+<meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default-en.png">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/overview/">
+<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/overview/">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/overview/">
+<link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/overview/">
+</head>
+<body>
+<!-- partial:header -->
+<a class="site-skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/" aria-label="BARANES, home">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/core/" aria-current="location">Core</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <div class="site-languages" role="group" aria-label="Language"><a lang="en" hreflang="en" aria-label="English" href="/core/repoops/overview/" aria-current="page"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/core/repoops/overview/"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/core/repoops/overview/"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1" class="shell overview-page">
+  <section aria-labelledby="atlas-heading">
+    <header class="overview-heading">
+      <div>
+        <div class="section-label"><a href="/core/">BARANES / CORE</a></div>
+        <h1 id="atlas-heading">RepoOps · overview</h1>
+        <span class="overview-status">First workflow tested</span>
+        <p>The client prepares the work. RepoOps checks the conditions, governs effects on Git and stores a queryable result.</p>
+      </div>
+      <nav class="overview-actions" aria-label="RepoOps views">
+        <a class="btn secondary" href="/core/repoops/">Technical view</a>
+        <a class="btn primary" href="/core/repoops/overview/" aria-current="page">Overview</a>
+        <a class="btn secondary" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      </nav>
+    </header>
+
+    <figure class="overview-diagram" aria-label="RepoOps workflow from working copy to queryable result">
+      <img class="overview-diagram__image" src="/assets/repoops-map-overview-en.svg" width="960" height="425" alt="A person or an agent prepares the change in a working copy. RepoOps verifies the exact version. The person or agent reviews that candidate and RepoOps incorporates the commit into the canonical repository. The result shows what was requested, what was admitted and what changed. If interrupted, check the state before retrying.">
+      <div class="overview-diagram__flow">
+        <ol class="overview-steps" role="list">
+          <li class="overview-step overview-step--client">
+            <span class="overview-step-actor">Person or agent</span>
+            <strong><span aria-hidden="true">1 · </span>Prepare</strong>
+            <span>In a working copy</span>
+          </li>
+          <li class="overview-step overview-step--repoops">
+            <span class="overview-step-actor">RepoOps</span>
+            <strong><span aria-hidden="true">2 · </span>Verify</strong>
+            <span>Exact version</span>
+          </li>
+          <li class="overview-step overview-step--client">
+            <span class="overview-step-actor">Person or agent</span>
+            <strong><span aria-hidden="true">3 · </span>Review</strong>
+            <span>That candidate</span>
+          </li>
+          <li class="overview-step overview-step--repoops">
+            <span class="overview-step-actor">RepoOps</span>
+            <strong><span aria-hidden="true">4 · </span>Incorporate</strong>
+            <span>Canonical commit</span>
+          </li>
+        </ol>
+        <div class="overview-result">
+          <div><strong>Queryable result</strong><span>What was requested, what was admitted and what changed</span></div>
+          <p>If interrupted, check the state before retrying.</p>
+        </div>
+      </div>
+    </figure>
+
+    <details id="atlas-text-view" class="overview-text">
+      <summary>Text view</summary>
+      <div class="overview-text-grid">
+      <section>
+        <h3>SDD · framework reference</h3>
+        <ul class="overview-phases" role="list">
+          <li><strong>DESIGN</strong><span>Describes the change and design decisions.</span></li>
+          <li><strong>SPEC</strong><span>Specifies the behaviour and requirements to verify.</span></li>
+          <li><strong>VALIDATION</strong><span>Reviews the specification against the conditions of the SDD workflow.</span></li>
+          <li><strong>TASKS</strong><span>Breaks down the planned work and its limits.</span></li>
+          <li><strong>IMPLEMENT</strong><span>Produces candidate material using the client’s tools.</span></li>
+          <li><strong>VERIFY</strong><span>Checks the candidate against the applicable requirements.</span></li>
+          <li><strong>AUDIT</strong><span>Provides the review required by the specific workflow.</span></li>
+          <li><strong>ARCHIVE</strong><span>Preserves the closure record and references for the SDD workflow.</span></li>
+        </ul>
+        <details class="overview-topic">
+          <summary>Framework reference</summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> SDD Framework · open source</p>
+            <dl>
+              <div><dt>Scope</dt><dd>Work cycle</dd></div>
+              <div><dt>RepoOps</dt><dd>First integrated workflow tested</dd></div>
+            </dl>
+            <h3>Receives</h3>
+            <ul>
+              <li>Relevant feature material and requirements.</li>
+            </ul>
+            <h3>Provides</h3>
+            <ul>
+              <li>Stage documents or results, depending on the framework and applicable workflow.</li>
+            </ul>
+            <h3>Limits</h3>
+            <ul>
+              <li>This reference workflow determines neither when to commit nor which source is authoritative for the new engine’s state.</li>
+              <li>The applicable workflow determines the checks and results for each operation.</li>
+              <li>An SDD stage grants no technical permissions on Git.</li>
+            </ul>
+            <p><a href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework ↗</a></p>
+          </div>
+        </details>
+      </section>
+      <section>
+        <h3>External clients and material</h3>
+        <details class="overview-topic">
+          <summary><strong>Architect</strong><span>The Architect prepares the work and can use tools to run commands or tests. Its harness and cognition remain outside RepoOps.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Adopted direction · external client</p>
+            <dl>
+              <div><dt>Model and tools</dt><dd>Chosen by the user</dd></div>
+              <div><dt>Permissions</dt><dd>Limited by the environment</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>The user’s goal, relevant project and context.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Requests, documentation, material and reports for the workflow.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>It does not become a cognitive wrapper inside the engine.</li>
+              <li>Its editable configuration or role name cannot grant admission.</li>
+              <li>Pre-SDD is optional. It requires neither ACULL/ADOPTA nor an adopted seed.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Implementer</strong><span>A person or an agent prepares changes against an identified base. The editable copy can keep evolving. The material for each operation must be fixed for verification.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Adopted direction · external client</p>
+            <dl>
+              <div><dt>Work</dt><dd>Editable copy</dd></div>
+              <div><dt>Material under verification</dt><dd>Fixed candidate</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Identified base, requirements and limits of the work.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Candidate material and any applicable reports.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>Later edits cannot alter the candidate under verification.</li>
+              <li>Permission to prepare a change does not imply permission to incorporate it.</li>
+              <li>No internal harness, model catalogue or cognitive pin is required.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>External reviewers</strong><span>Reviewers provide reports on the candidate and the requirements of the applicable gate. The client can transfer those reports manually or with available tools.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Map scope:</strong> Review conditions depend on the operation.</p>
+            <dl>
+              <div><dt>Assignment</dt><dd>Candidate and requirements</dd></div>
+              <div><dt>Independence</dt><dd>Not established by the channel</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Identified material and a review assignment with a defined scope.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Report, findings and limits of the review.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>Receiving an external report neither authenticates the model nor establishes independence or quality.</li>
+              <li>A report alone cannot count as an executed test or grant admission.</li>
+              <li>The engine need not launch a cognitive harness or manage a fleet of reviewers.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Request, documents, changes and reports</strong><span>RepoOps receives an explicit operation and material to which checks can be attributed. A conversation can prepare them but cannot replace their scope or conditions.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Map scope:</strong> Input material and its references.</p>
+            <dl>
+              <div><dt>References</dt><dd>As required by the operation</dd></div>
+              <div><dt>Input format</dt><dd>Outside the scope of this diagram</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>SDD documentation, changes and reports prepared outside the engine.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Material submitted for admission and verification.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>It requires no capability_id, reservation_id, transaction_id or human identity service.</li>
+              <li>A patch applying cleanly does not by itself prove the base is correct.</li>
+              <li>It does not establish a new Feature Record as the central authority on state.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+      <section>
+        <h3>RepoOps · operation and result</h3>
+        <details class="overview-topic">
+          <summary><strong>What is requested</strong><span>The request specifies the operation, target repository or ref, material, preconditions and relevant limits.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Current minimal Core · adopted design</p>
+            <dl>
+              <div><dt>Requester</dt><dd>Person or agent</dd></div>
+              <div><dt>Representation</dt><dd>Product-specific</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Relevant operation, target, base and material.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>An explicit request the domain can admit or reject.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>Submitting a request does not guarantee admission.</li>
+              <li>No separate object or service is required.</li>
+              <li>A material change in scope requires a review of admission.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>What is permitted</strong><span>The domain checks technical permissions, scope and applicable conditions before the effect. Human approval is sought only when the specific policy requires it.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Current minimal Core · adopted design</p>
+            <dl>
+              <div><dt>Permissions</dt><dd>Technically enforced</dd></div>
+              <div><dt>Human assent</dt><dd>Conditional</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Request and conditions required by the operation.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Admission or rejection with its scope and limits.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>Written instructions, the client’s role or a report cannot replace the technical boundary.</li>
+              <li>ApprovalRecord v2 applies only when assent is required. It does not authenticate the individual.</li>
+              <li>No chain of capabilities, reservations or legacy contracts is required.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Candidate and Git effect</strong><span>The engine verifies fixed material and governs the admitted Git effect. Tests, builds and hooks run code and require appropriate access limits.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> RepoOps operational · first workflow tested</p>
+            <dl>
+              <div><dt>First result</dt><dd>Recoverable commit</dd></div>
+              <div><dt>Initial push</dt><dd>Manual via Git</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Admitted request, explicit base, fixed candidate and relevant inputs.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>Checks and the effect permitted by the operation, with references that can be queried.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>The engine has no internal Architect, implementers or cognitive reviewers.</li>
+              <li>This view leaves the timing of the commit relative to VERIFY/AUDIT and the specific authority over SDD state open.</li>
+              <li>The first MVP makes no promise to automate pushes, pull requests, merges or synchronisation.</li>
+              <li>The first integrated workflow has been tested. Validation continues as the scope expands.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>What happened</strong><span>The result distinguishes admission, start, the executor’s report and the verified effect. It retains the evidence consumers need to query the result and interpret its limits.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Current minimal Core · adopted design</p>
+            <dl>
+              <div><dt>Query</dt><dd>Stored result</dd></div>
+              <div><dt>Effect</dt><dd>Determined by the domain</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Facts about the operation, relevant observations and verification results.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>A queryable result with scope, references and known limits.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>A PASS, a hash or a report alone cannot establish the entire effect.</li>
+              <li>Distinguish content failure, an unavailable environment and a check that never ran.</li>
+              <li>No EvidenceEnvelope, universal job store or schema yet to be adopted is required.</li>
+            </ul>
+          </div>
+        </details>
+        <details class="overview-topic">
+          <summary><strong>Check and reconcile</strong><span>When an interruption may leave a partial, unknown or duplicate effect, check and reconcile the domain state before deciding whether to retry.</span></summary>
+          <div class="overview-topic-detail">
+            <p><strong>Status:</strong> Current minimal Core · recovery when applicable</p>
+            <dl>
+              <div><dt>Applicability</dt><dd>When the effect requires it</dd></div>
+              <div><dt>Retry</dt><dd>No automatic permission</dd></div>
+            </dl>
+            <h4>Receives</h4>
+            <ul>
+              <li>Uncertain result and sufficient references to the material and effect.</li>
+            </ul>
+            <h4>Provides</h4>
+            <ul>
+              <li>An updated determination or explicit uncertainty to guide the next step.</li>
+            </ul>
+            <h4>Limits</h4>
+            <ul>
+              <li>A timeout, cancellation or lost response does not prove that there was no effect.</li>
+              <li>The client returning does not establish that all processes have finished.</li>
+              <li>While the effect is uncertain, keep the candidate and evidence and avoid blind retries.</li>
+              <li>No distributed platform is required and there is no universal guarantee of exactly-once execution.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+      </div>
+    </details>
+
+    <dl class="overview-legend" aria-label="Scope of this view">
+      <div><dt>RepoOps</dt><dd>operational, first integrated workflow tested</dd></div>
+      <div><dt>Legacy</dt><dd>previous mechanisms with evidence specific to their scope</dd></div>
+      <div><dt>SDD Framework</dt><dd>open source, reference for the initial workflow</dd></div>
+    </dl>
+  </section>
+  <section class="overview-notes" aria-label="Scope and open decisions">
+    <div>
+      <h2>First local MVP</h2>
+      <p>The engine and canonical repository share a host. A recoverable commit is enough for the first result. The operator can push it with Git. SDD is the product’s initial functional workflow.</p>
+    </div>
+    <div>
+      <h2>Client–engine boundary</h2>
+      <p>The Architect, implementers and reviewers work outside the engine. They provide material and reports. RepoOps checks whether these apply and verifies the conditions for the operation. Human approval is sought when policy requires it.</p>
+    </div>
+    <div>
+      <h2>Open decisions</h2>
+      <p>Connections show responsibilities and how material moves. The applicable workflow determines the checks and when the change enters the canonical repository. Validation and expansion continue.</p>
+    </div>
+  </section>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/" aria-label="BARANES, home"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href="/core/">Core</a>
+      <a href="/repoops/">RepoOps</a>
+      <a href="/articulos/">Blog</a>
+      <a href="/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">Interested in trying RepoOps or discussing the project? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Message me on LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

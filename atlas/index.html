@@ -2,111 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Atlas — The model and its limits · BARANES</title>
-  <meta name="description" content="The minimal BARANES Core, the RepoOps map and three essays on execution, effects and evidence. The direction adopted and the limits of what has been demonstrated.">
-  <meta name="theme-color" content="#0b1827">
-  <link rel="canonical" href="https://baranes.ai/atlas/">
-  <meta property="og:title" content="Atlas — The model and its limits · BARANES">
-  <meta property="og:description" content="Requests, admission, results and recovery where applicable. Explore the RepoOps map and the principles behind effects and evidence.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://baranes.ai/atlas/">
-  <meta name="twitter:title" content="Atlas — BARANES">
-  <meta name="twitter:description" content="The technical model, its effects and its limits.">
-  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
-  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="/assets/resources-v2.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
-<meta property="og:site_name" content="BARANES">
-<meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
-<meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:type" content="image/png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://baranes.ai/assets/og/default-en.png">
-<link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/">
-<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/">
-<link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/">
-<link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core · BARANES</title>
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <link rel="canonical" href="https://baranes.ai/core/">
+  <meta http-equiv="refresh" content="0;url=/core/">
 </head>
-<body class="resources-v2">
-<!-- partial:header -->
-<a class="site-skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="shell site-header__inner">
-    <a class="site-brand" href="/" aria-label="BARANES, home">
-      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
-      <span>BARANES</span>
-    </a>
-    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-      Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
-    </button>
-    <nav class="site-nav" id="site-nav" aria-label="Main">
-      <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/" aria-current="page">Atlas</a>
-      <a href="/articulos/">Blog</a>
-      <a href="/open-source/">Open source</a>
-      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
-      <div class="site-languages" role="group" aria-label="Language"><a lang="en" hreflang="en" aria-label="English" href="/atlas/" aria-current="page"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/atlas/"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/atlas/"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
-    </nav>
-  </div>
-</header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
-<!-- /partial:header -->
-<main id="main" tabindex="-1">
-  <section class="shell res-hero" aria-labelledby="atlas-title">
-    <p class="eyebrow">Technical detail</p>
-    <h1 id="atlas-title">The model,<br><span>its effects and its limits.</span></h1>
-    <p class="res-lead">BARANES distinguishes what is requested, what is admitted and what happened. This Atlas explains those responsibilities and how they apply to the first domain, RepoOps.</p>
-    <div class="res-labels"><span>Current minimal Core</span><span>RepoOps is operational and tested</span></div>
-  </section>
-
-  <section class="section res-deep" id="core" aria-labelledby="core-title"><div class="shell">
-    <div class="section-head"><p class="kicker">Shared rules</p><h2 id="core-title">Four responsibilities.<br>Effects with clear ownership.</h2><p>Each domain defines and verifies the effects on its system. These responsibilities can share a single protocol or record.</p></div>
-    <dl class="res-core">
-      <div><dt>Request</dt><dd>Which operation is requested, on what target, with what material and within what limits.</dd></div>
-      <div><dt>Admission</dt><dd>Which permissions and conditions must be in place before the effect.</dd></div>
-      <div><dt>Result</dt><dd>What was admitted, what happened and what has been verified.</dd></div>
-      <div><dt>Recovery, when applicable</dt><dd>If the effect remains uncertain, check and reconcile before retrying.</dd></div>
-    </dl>
-    <p class="res-caption">They require no fixed set of four services or four objects, and no universal job store. Each operation incorporates the conditions its effect requires.</p>
-  </div></section>
-
-  <section class="section" aria-labelledby="map-title"><div class="shell">
-    <div class="res-map-grid">
-      <div class="res-map-main"><p class="kicker">RepoOps map</p><h2 id="map-title">From external client<br>to queryable result.</h2><p>The Architect, implementers and reviewers prepare the work outside the engine. RepoOps checks the conditions for the operation, governs its effects on Git and stores the result.</p>
-        <ul class="res-map-points"><li>SDD as the reference for the initial functional workflow.</li><li>Material and candidate identified for verification.</li><li>State checks and reconciliation when the effect is uncertain.</li></ul>
-        <div class="cta-row"><a class="btn primary" href="/atlas/repoops/">Technical view <span aria-hidden="true">→</span></a><a class="btn secondary" href="/atlas/repoops/overview/">Overview</a></div>
-        <p class="res-caption">Select a node to see its scope. You can pan and zoom the map or switch to a text view.</p>
-      </div>
-      <aside class="res-map-scope" aria-labelledby="scope-title"><p class="res-small-label">Scope of this view</p><h3 id="scope-title">RepoOps is operational.<br>First workflow tested.</h3><p>The first MVP runs locally, with a recoverable commit and a manual push by the operator.</p><p>RepoOps is operational and its first integrated workflow has been tested. The map explains the model’s responsibilities and limits.</p><p class="res-scope-open">Validation and expansion continue.</p></aside>
-    </div>
-  </div></section>
-
-  <section class="section res-deep" id="authority-boundaries"><div class="shell">
-    <p>Execution, effect and evidence. <a class="res-text-link" href="/articulos/">View the blog</a>.</p>
-  </div></section>
-</main>
-<!-- partial:footer -->
-<footer class="site-footer">
-  <div class="shell site-footer__inner">
-    <div class="site-footer__identity">
-      <a class="site-brand" href="/" aria-label="BARANES, home"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
-      <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
-    </div>
-    <nav class="site-footer__nav" aria-label="Footer">
-      <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
-      <a href="/articulos/">Blog</a>
-      <a href="/open-source/">Open source</a>
-      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
-    </nav>
-    <p class="site-footer__contact" id="contacto">Interested in trying RepoOps or discussing the project? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Message me on LinkedIn</a>.</p>
-  </div>
-</footer>
-<!-- /partial:footer -->
-</body>
+<body><p><a href="/core/">Open Core →</a></p></body>
 </html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cómo funciona el Core · BARANES</title>
+  <meta name="description" content="Las cuatro responsabilidades y los mecanismos que las hacen posibles. Consulta qué garantías se han implementado y probado en RepoOps 0.1.0a8 y cuáles se han diseñado.">
+  <meta name="theme-color" content="#0b1827">
+  <link rel="canonical" href="https://baranes.ai/es/core/how-it-works/">
+  <meta property="og:title" content="Cómo funciona el Core · BARANES">
+  <meta property="og:description" content="Las cuatro responsabilidades y los mecanismos que las hacen posibles. Consulta qué garantías se han implementado y probado en RepoOps 0.1.0a8 y cuáles se han diseñado.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baranes.ai/es/core/how-it-works/">
+  <meta name="twitter:title" content="Cómo funciona el Core · BARANES">
+  <meta name="twitter:description" content="Las cuatro responsabilidades y los mecanismos que las hacen posibles. Consulta qué garantías se han implementado y probado en RepoOps 0.1.0a8 y cuáles se han diseñado.">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/assets/resources-v2.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/assets/og/default.png">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/how-it-works/">
+<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/how-it-works/">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/core/how-it-works/">
+<link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/how-it-works/">
+<link rel="stylesheet" href="/assets/mechanisms.css?v=b23002b4a7ca">
+</head>
+<body class="resources-v2 mechanisms">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/es/" aria-label="BARANES, inicio">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/es/core/" aria-current="location">Core</a>
+      <a href="/es/repoops/">RepoOps</a>
+      <a href="/es/articulos/">Blog</a>
+      <a href="/es/open-source/">Open source</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <div class="site-languages" role="group" aria-label="Idioma"><a lang="en" hreflang="en" aria-label="English" href="/core/how-it-works/"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/core/how-it-works/"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/core/how-it-works/" aria-current="page"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<!-- /partial:header -->
+<main id="main" class="shell" tabindex="-1">
+  <header class="res-hero">
+    <a class="eyebrow" href="/es/core/">BARANES / CORE</a>
+    <h1>Cómo funciona el <span>Core</span></h1>
+    <p class="res-lead">BARANES gobierna operaciones que tienen efectos. Para cada una debe poder saberse qué se ha solicitado, qué se ha admitido y qué ha ocurrido realmente. El Core tiene cuatro responsabilidades.</p>
+    <p class="history-note">Antes de definir el Core mínimo el 2 de noviembre de 2026, había 22 contratos separados. Se ha conservado todo su valor. Once se han integrado en las cuatro responsabilidades como mecanismos. Ya no hace falta documentarlos por separado, pero siguen siendo obligatorios cuando el efecto lo exige.</p>
+  </header>
+  <section class="mechanism-group" aria-labelledby="group-0">
+    <div class="mechanism-head"><h2 id="group-0"><span aria-hidden="true">01</span> Petición</h2><p>Estado en RepoOps</p></div>
+    <ul>
+      <li data-status="I"><div>La operación y su objetivo son explícitos. Se especifican el material, las condiciones previas y los límites relevantes para el efecto.</div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="I"><div>Una conversación puede servir para preparar la petición. El motor actúa sobre una operación explícita, nunca sobre un resumen del chat.<small lang="en">Canonical intent</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="D"><div>Se ejecuta exactamente el material admitido, identificado por su digest.<small lang="en">Execution request</small></div><span class="v03-status v03-status--def">Diseñado</span></li>
+    </ul>
+  </section>
+  <section class="mechanism-group" aria-labelledby="group-1">
+    <div class="mechanism-head"><h2 id="group-1"><span aria-hidden="true">02</span> Admisión</h2><p>Estado en RepoOps</p></div>
+    <ul>
+      <li data-status="I"><div>Presentar una petición no implica que se acepte. Antes de cualquier efecto se comprueban los permisos, el alcance y las condiciones.</div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="D"><div>Los permisos se hacen cumplir técnicamente donde se ejecuta la operación. Un texto, una etiqueta de rol o un registro de aprobación no bastan.<small lang="en">Execution capability</small></div><span class="v03-status v03-status--def">Diseñado</span></li>
+      <li data-status="I"><div>Antes de que comience el efecto, se reserva un permiso para una sola operación y un alcance concreto.<small lang="en">Capability reservation</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="I"><div>El permiso se utiliza una sola vez y exclusivamente para ese cambio concreto. Si se vuelve a utilizar, se rechaza.<small lang="en">Capability consumption</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="I"><div>Dos agentes no pueden aplicar efectos incompatibles o duplicados sobre el mismo objetivo.<small lang="en">Coordination</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+    </ul>
+  </section>
+  <section class="mechanism-group" aria-labelledby="group-2">
+    <div class="mechanism-head"><h2 id="group-2"><span aria-hidden="true">03</span> Resultado</h2><p>Estado en RepoOps</p></div>
+    <ul>
+      <li data-status="I"><div>Se distinguen la aceptación, el inicio, el informe del ejecutor y el efecto verificado.</div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="I"><div>Cada resultado indica qué se ha comprobado, cómo se ha hecho y qué ha quedado sin comprobar.<small lang="en">Evidence envelope</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="D"><div>Lo que el dominio ha observado directamente se registra por separado de lo que afirma el ejecutor.<small lang="en">Operational observation</small></div><span class="v03-status v03-status--def">Diseñado</span></li>
+      <li data-status="D"><div>Se puede rastrear quién ha solicitado, admitido y aprobado cada efecto.<small lang="en">Decision trace</small></div><span class="v03-status v03-status--def">Diseñado</span></li>
+    </ul>
+  </section>
+  <section class="mechanism-group" aria-labelledby="group-3">
+    <div class="mechanism-head"><h2 id="group-3"><span aria-hidden="true">04</span> Recuperación</h2><p>Estado en RepoOps</p></div>
+    <ul>
+      <li data-status="I"><div>Si una interrupción puede dejar un efecto parcial, desconocido o duplicado, el dominio comprueba qué ha ocurrido antes de repetir la operación.</div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="I"><div>Un timeout, una cancelación o una respuesta perdida nunca equivalen a «no ha pasado nada».<small lang="en">Replay state</small></div><span class="v03-status v03-status--now">Implementado y probado</span></li>
+      <li data-status="D"><div>Antes de volver a intentarlo, el dominio reconcilia lo que ha ocurrido realmente con lo que se había admitido.<small lang="en">Reconciliation</small></div><span class="v03-status v03-status--def">Diseñado</span></li>
+    </ul>
+  </section>
+  <p class="scope-note">Estado verificado el 12 de diciembre de 2026 a partir del código fuente de RepoOps 0.1.0a8. Describe esa versión, no una instalación en funcionamiento.</p>
+  <section class="mechanism-limits"><h2>Condicionales y retirados</h2><ul class="res-map-points">
+    <li>La aprobación humana solo se registra cuando la operación lo exige. El registro recoge el visto bueno recibido y el objeto aprobado, pero no autentica a la persona.</li>
+    <li>Las vistas de conformidad y delegación solo existen si alguien las necesita realmente.</li>
+    <li>La resolución de identidades queda fuera del Core.</li>
+  </ul></section>
+  <section class="mechanism-limits"><h2>Límites</h2><ul class="res-map-points">
+    <li>Un cliente puede proponer material y presentar informes. Por el mero hecho de declararlo, no puede convertir una propuesta en una admisión, un informe en una prueba ejecutada ni una ejecución en un efecto verificado.</li>
+    <li>Cada dominio define y verifica sus efectos y su recuperación. Las operaciones de Git (RepoOps), las operaciones sobre máquinas y la publicación no comparten ni ejecutor ni flujo de trabajo.</li>
+    <li>Un panel muestra el estado derivado. Un registro conserva lo que se ha recibido y su procedencia. Ninguno de los dos convierte una afirmación en un hecho comprobado por el dominio.</li>
+    <li>Una responsabilidad no exige un servicio o un objeto separados ni un almacén universal de trabajos. Cada operación incorpora solo las condiciones que exige su efecto.</li>
+    <li>Se evitan duplicados e interferencias cuando la operación lo requiere. No hay una garantía universal de que cada entrega se haga exactamente una vez.</li>
+  </ul></section>
+  <div class="cta-row"><a class="btn secondary" href="/es/core/"><span aria-hidden="true">←</span> Volver al Core</a></div>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/es/" aria-label="BARANES, inicio"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/es/core/">Core</a>
+      <a href="/es/repoops/">RepoOps</a>
+      <a href="/es/articulos/">Blog</a>
+      <a href="/es/open-source/">Open source</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">¿Te interesa probar RepoOps o comentar el proyecto? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escríbeme en LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+</body>
+</html>

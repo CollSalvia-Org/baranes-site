@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RepoOps · vista tècnica — BARANES Core</title>
+  <meta name="description" content="Mapa de disseny de RepoOps amb el cicle SDD, els artefactes, el client extern i el motor. Primer recorregut integrat en funcionament i provat.">
+  <meta name="theme-color" content="#071018">
+  <link rel="canonical" href="https://baranes.ai/ca/core/repoops/">
+  <meta property="og:title" content="RepoOps · vista tècnica — BARANES Core">
+  <meta property="og:description" content="Mapa de disseny de RepoOps. El primer recorregut integrat funciona i ja s’ha provat.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baranes.ai/ca/core/repoops/">
+  <meta name="twitter:title" content="RepoOps · vista tècnica — BARANES Core">
+  <meta name="twitter:description" content="Mapa de disseny de RepoOps amb el client extern, el cicle SDD, els artefactes i el motor d’operacions.">
+  <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
+  <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/core/repoops/repoops-public.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<meta property="og:site_name" content="BARANES">
+<meta property="og:image" content="https://baranes.ai/ca/assets/og/default.png">
+<meta property="og:image:alt" content="BARANES. La intel·ligència no és autoritat.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://baranes.ai/ca/assets/og/default.png">
+<link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/">
+<link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/">
+<link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/">
+<link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/">
+</head>
+<body class="atlas-detailed" data-atlas-mode="view">
+<!-- partial:header -->
+<a class="site-skip" href="#main">Salta al contingut</a>
+<header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
+  <div class="shell site-header__inner">
+    <a class="site-brand" href="/ca/" aria-label="BARANES, inici">
+      <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
+      <span>BARANES</span>
+    </a>
+    <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/ca/core/" aria-current="location">Core</a>
+      <a href="/ca/repoops/">RepoOps</a>
+      <a href="/ca/articulos/">Blog</a>
+      <a href="/ca/open-source/">Codi obert</a>
+      <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
+      <div class="site-languages" role="group" aria-label="Idioma"><a lang="en" hreflang="en" aria-label="English" href="/core/repoops/"><img src="/assets/flags/en.svg" width="15" height="10" alt="" aria-hidden="true">EN</a><a lang="ca" hreflang="ca" aria-label="Català" href="/ca/core/repoops/" aria-current="page"><img src="/assets/flags/ca.svg" width="15" height="10" alt="" aria-hidden="true">CA</a><a lang="es" hreflang="es" aria-label="Español" href="/es/core/repoops/"><img src="/assets/flags/es.svg" width="15" height="10" alt="" aria-hidden="true">ES</a></div>
+    </nav>
+  </div>
+</header>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<!-- /partial:header -->
+<main id="main" tabindex="-1" class="atlas-page">
+  <section class="atlas-workspace" aria-labelledby="atlas-heading">
+    <header class="atlas-toolbar">
+      <div class="atlas-toolbar-heading">
+        <div class="atlas-kicker"><a href="/ca/core/">BARANES / CORE</a></div>
+        <div class="atlas-toolbar-title-row">
+          <h1 id="atlas-heading">RepoOps · vista tècnica</h1>
+          <span class="public-status target">PRIMER RECORREGUT PROVAT</span>
+          <span class="atlas-map-date">Mapa de disseny · <time datetime="2026-11-05">5 de novembre de 2026</time></span>
+        </div>
+        <p class="atlas-toolbar-summary">RepoOps funciona i se n’ha provat el primer recorregut integrat. El mapa presenta el cicle, els artefactes i les operacions, amb la cognició al client extern.</p>
+      </div>
+      <div class="atlas-toolbar-right">
+        <nav class="atlas-view-switch atlas-public-actions" aria-label="Vistes de RepoOps">
+          <a class="btn primary compact" href="/ca/core/repoops/" aria-current="page">Vista tècnica</a>
+          <a class="btn secondary compact" href="/ca/core/repoops/overview/">Vista general</a>
+        </nav>
+        <div class="atlas-public-actions">
+          <a class="btn secondary compact" href="https://github.com/CollSalvia-Org/sdd-framework">SDD Framework →</a>
+        </div>
+        <div class="atlas-controls" aria-label="Controls de lectura">
+          <button id="zoom-out" type="button" title="Allunya" aria-label="Allunya">−</button>
+          <button id="zoom-in" type="button" title="Apropa" aria-label="Apropa">+</button>
+          <button id="fit" type="button">Ajusta a la vista</button>
+          <button id="toggle-text-view" type="button" aria-expanded="false" aria-controls="atlas-text-view">Vista textual</button>
+        </div>
+      </div>
+      <div class="atlas-toolbar-legend" aria-label="Com llegir el mapa tècnic">
+        <div><span class="status-dot client"></span><b>Client extern</b><span>prepara el context, els canvis i les revisions</span></div>
+        <div><span class="status-dot now"></span><b>Motor RepoOps</b><span>admet, comprova i governa l’efecte</span></div>
+        <div><span class="status-dot optional"></span><b>Opcional / per concretar</b><span>sense convertir-ho en un requisit nou</span></div>
+      </div>
+    </header>
+    <div class="atlas-canvas-wrap">
+      <svg id="repoops-atlas" viewBox="0 40 1810 1230" role="group" aria-label="Mapa tècnic detallat de RepoOps amb el cicle SDD, els artefactes, el client extern i el motor. Selecciona un node per consultar-ne l’abast.">
+        <defs>
+          <marker id="a-default" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+          <marker id="a-flow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker>
+          <marker id="a-artifact" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker>
+          <marker id="a-engine" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker>
+          <marker id="a-git" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f59e0b"/></marker>
+          <marker id="a-return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f472b6"/></marker>
+          <filter id="atlas-shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#000" flood-opacity=".28"/></filter>
+        </defs>
+        <g id="zones"></g>
+        <g id="edges"></g>
+        <g id="nodes"></g>
+        <g id="primitives"></g>
+        <g id="labels"></g>
+        <g id="handles"></g>
+        <g id="identity"></g>
+      </svg>
+      <div id="atlas-status" class="atlas-status">Selecciona un node · arrossega el fons per desplaçar el mapa · +/− per ampliar</div>
+      <aside id="atlas-card" class="atlas-card" aria-live="polite" aria-label="Detall del node"></aside>
+    </div>
+  </section>
+  <section id="atlas-text-view" class="atlas-text-view" hidden aria-label="Lectura del mapa tècnic en text"></section>
+  <section class="atlas-disclosure-note" aria-label="Abast i decisions obertes">
+    <div>
+      <h2>Funcions conservades</h2>
+      <p>El cicle SDD, els documents, les evidències, el candidat i les operacions continuen formant part del mapa. Helper, job, cua i runner són una possible descomposició del producte. El Core no obliga a separar-los.</p>
+    </div>
+    <div>
+      <h2>Frontera client–motor</h2>
+      <p>El context, la planificació, la implementació i la revisió cognitiva queden fora del motor. El client aporta sol·licituds, material i informes. RepoOps aplica les condicions i les comprovacions tècniques. SEED i INTAKE són preparació opcional.</p>
+    </div>
+    <div>
+      <h2>Decisions obertes</h2>
+      <p>El mapa distingeix les responsabilitats del client i del motor. Les decisions assenyalades corresponen a l’abast del disseny. La validació i les ampliacions de RepoOps continuen en curs.</p>
+    </div>
+  </section>
+  <noscript><p class="atlas-disclosure-note">Activa el JavaScript per consultar el mapa i les fitxes. Més amunt hi trobaràs els límits i l’estat del primer MVP.</p></noscript>
+</main>
+<!-- partial:footer -->
+<footer class="site-footer">
+  <div class="shell site-footer__inner">
+    <div class="site-footer__identity">
+      <a class="site-brand" href="/ca/" aria-label="BARANES, inici"><img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt=""></a>
+      <p>BARANES · Intel·ligència, execució i autoritat amb límits explícits.</p>
+    </div>
+    <nav class="site-footer__nav" aria-label="Peu de pàgina">
+      <a href="/ca/core/">Core</a>
+      <a href="/ca/repoops/">RepoOps</a>
+      <a href="/ca/articulos/">Blog</a>
+      <a href="/ca/open-source/">Codi obert</a>
+      <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
+    </nav>
+    <p class="site-footer__contact" id="contacto">T’interessa provar RepoOps o comentar el projecte? <a href="https://www.linkedin.com/in/oriol-coll-salvia/">Escriu-me a LinkedIn</a>.</p>
+  </div>
+</footer>
+<!-- /partial:footer -->
+<script src="/ca/core/repoops/repoops-public.js?v=9da5115a122c"></script>
+</body>
+</html>

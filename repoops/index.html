@@ -15,11 +15,12 @@
   <meta name="twitter:description" content="The boundary between preparing a change and governing its effect on Git.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="/assets/repoops-v2.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/change-record.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/assets/repoops-v2.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/change-record.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
 <meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
@@ -37,6 +38,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Skip to content</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/" aria-label="BARANES, home">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -46,8 +48,8 @@
       Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/core/">Core</a>
       <a href="/repoops/" aria-current="page">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -55,7 +57,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1">
   <section class="shell ro-hero" aria-labelledby="ro-title">
@@ -63,7 +65,7 @@
       <p class="eyebrow">RepoOps · governed Git operations</p>
       <h1 id="ro-title">Your agent prepares<br class="ro-title-break"> the change.<br><span>RepoOps governs<br class="ro-title-break"> its effect.</span></h1>
       <p class="ro-lead">A person or an agent defines the work, prepares material and submits reports. RepoOps checks which operation is allowed, on which candidate and within what limits.</p>
-      <div class="cta-row"><a class="btn primary" href="/atlas/repoops/">View the RepoOps map <span aria-hidden="true">→</span></a><a class="btn secondary" href="#recorrido">How it works</a></div>
+      <div class="cta-row"><a class="btn primary" href="/core/repoops/">View the RepoOps map <span aria-hidden="true">→</span></a><a class="btn secondary" href="#recorrido">How it works</a></div>
       <p class="ro-maturity"><span class="ro-dot" aria-hidden="true"></span>Operational · first integrated workflow tested</p>
       <p class="ro-test-link"><a class="ro-text-link" href="https://www.linkedin.com/in/oriol-coll-salvia/">Sign up to test via LinkedIn</a></p>
     </div>
@@ -152,7 +154,7 @@
         <p class="ro-small-label">Framework lifecycle reference</p>
         <ol class="ro-phases" aria-label="SDD Framework stages"><li>DESIGN</li><li>SPEC</li><li>VALIDATION</li><li>TASKS</li><li>IMPLEMENT</li><li>VERIFY</li><li>AUDIT</li><li>ARCHIVE</li></ol>
         <p>The client prepares and reviews the documents. RepoOps checks the conditions that apply to the operation. Neither an SDD stage nor a report grants Git permissions.</p>
-        <a class="ro-text-link" href="/atlas/repoops/">See how it relates to the engine in the Atlas <span aria-hidden="true">→</span></a>
+        <a class="ro-text-link" href="/core/repoops/">See how it relates to the engine in the Core <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
@@ -184,11 +186,11 @@
           <p>Explore components and their relationships in the technical view, or system responsibilities in the overview. Open questions retain their original scope.</p>
         </div>
         <div class="ro-atlas-link__views">
-          <a class="ro-map-preview" href="/atlas/repoops/">
+          <a class="ro-map-preview" href="/core/repoops/">
             <img src="/assets/repoops-map-technical-en.svg" width="640" height="320" loading="lazy" alt="">
             <span>Technical view <span aria-hidden="true">→</span></span>
           </a>
-          <a class="ro-map-preview" href="/atlas/repoops/overview/">
+          <a class="ro-map-preview" href="/core/repoops/overview/">
             <img src="/assets/repoops-map-overview-en.svg" width="960" height="425" loading="lazy" alt="">
             <span>Overview <span aria-hidden="true">→</span></span>
           </a>
@@ -205,8 +207,8 @@
       <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
+      <a href="/core/">Core</a>
       <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
@@ -215,6 +217,6 @@
   </div>
 </footer>
 <!-- /partial:footer -->
-<script src="/assets/landing-v03.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/landing-v03.js?v=b23002b4a7ca" defer></script>
 </body>
 </html>

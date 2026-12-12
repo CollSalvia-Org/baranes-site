@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/</loc>
@@ -30,7 +30,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/repoops/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/repoops/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/repoops/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/repoops/</loc>
@@ -54,7 +54,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/open-source/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/open-source/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/open-source/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/open-source/</loc>
@@ -73,147 +73,147 @@
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/ca/atlas/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/atlas/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/" />
+    <loc>https://baranes.ai/es/core/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/repoops/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/" />
+    <loc>https://baranes.ai/ca/core/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/ca/atlas/repoops/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/atlas/repoops/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/" />
+    <loc>https://baranes.ai/core/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/repoops/overview/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/overview/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/ca/atlas/repoops/overview/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/overview/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/atlas/repoops/overview/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/repoops/overview/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/repoops/overview/" />
+    <loc>https://baranes.ai/es/core/repoops/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/done-vs-true/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/done-vs-true/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/ca/atlas/done-vs-true/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/done-vs-true/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/atlas/done-vs-true/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/done-vs-true/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/done-vs-true/" />
+    <loc>https://baranes.ai/ca/core/repoops/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/effect-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/effect-truth/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/ca/atlas/effect-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/effect-truth/" />
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
-    <loc>https://baranes.ai/atlas/effect-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/effect-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/effect-truth/" />
+    <loc>https://baranes.ai/core/repoops/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/es/atlas/evidence-and-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/evidence-and-truth/" />
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://baranes.ai/es/core/repoops/overview/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/overview/" />
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/ca/atlas/evidence-and-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/evidence-and-truth/" />
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://baranes.ai/ca/core/repoops/overview/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/overview/" />
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://baranes.ai/atlas/evidence-and-truth/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/atlas/evidence-and-truth/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/atlas/evidence-and-truth/" />
+    <loc>https://baranes.ai/core/repoops/overview/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/repoops/overview/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/repoops/overview/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/es/core/done-vs-true/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/done-vs-true/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/ca/core/done-vs-true/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/done-vs-true/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/core/done-vs-true/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/done-vs-true/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/done-vs-true/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/es/core/effect-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/effect-truth/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/ca/core/effect-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/effect-truth/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/core/effect-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/effect-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/effect-truth/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/es/core/evidence-and-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/evidence-and-truth/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/ca/core/evidence-and-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/evidence-and-truth/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/core/evidence-and-truth/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/evidence-and-truth/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/evidence-and-truth/" />
     <lastmod>2026-12-12</lastmod>
   </url>
   <url>
@@ -222,7 +222,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/articulos/</loc>
@@ -246,7 +246,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/que-es-baranes/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/que-es-baranes/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/que-es-baranes/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/articulos/que-es-baranes/</loc>
@@ -270,7 +270,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/la-sensacion-de-avanzar/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/la-sensacion-de-avanzar/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/la-sensacion-de-avanzar/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/articulos/la-sensacion-de-avanzar/</loc>
@@ -294,7 +294,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/una-constitucion-pequena/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/una-constitucion-pequena/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/una-constitucion-pequena/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/articulos/una-constitucion-pequena/</loc>
@@ -318,7 +318,7 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/repoops-por-dentro/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/repoops-por-dentro/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/repoops-por-dentro/" />
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
     <loc>https://baranes.ai/ca/articulos/repoops-por-dentro/</loc>
@@ -334,6 +334,30 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/repoops-por-dentro/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/repoops-por-dentro/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/articulos/repoops-por-dentro/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/es/core/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/how-it-works/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/ca/core/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/how-it-works/" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://baranes.ai/core/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://baranes.ai/es/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://baranes.ai/core/how-it-works/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baranes.ai/core/how-it-works/" />
     <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

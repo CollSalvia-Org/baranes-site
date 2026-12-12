@@ -15,10 +15,11 @@
   <meta name="twitter:description" content="Lectures sobre BARANES, RepoOps i els efectes de la IA en sistemes reals.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-    <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+    <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=b23002b4a7ca">
+
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/ca/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La intel·ligència no és autoritat.">
@@ -36,6 +37,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Salta al contingut</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/ca/" aria-label="BARANES, inici">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -45,8 +47,8 @@
       Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/" aria-current="page">Blog</a>
       <a href="/ca/open-source/">Codi obert</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -54,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" class="shell articles-index" tabindex="-1">
   <h1>Blog</h1>
@@ -90,21 +92,21 @@
     </li>
     <li>
       <article class="articles-index-entry">
-        <h2><a href="/ca/atlas/done-vs-true/">«Fet» no demostra l’efecte</a></h2>
+        <h2><a href="/ca/core/done-vs-true/">«Fet» no demostra l’efecte</a></h2>
         <p>Un procés pot informar amb exactitud del que ha executat. Per saber què ha canviat al sistema cal comprovar l’efecte que importa.</p>
         <p class="articles-index-meta"><time datetime="2026-12-01">1 des. 2026</time> <span>3 min de lectura</span></p>
       </article>
     </li>
     <li>
       <article class="articles-index-entry">
-        <h2><a href="/ca/atlas/effect-truth/">Qui determina què ha canviat</a></h2>
+        <h2><a href="/ca/core/effect-truth/">Qui determina què ha canviat</a></h2>
         <p>Comprovar un efecte correspon al domini l’estat del qual ha canviat. Aquesta responsabilitat no recau en qui el comunica ni en qui el desa.</p>
         <p class="articles-index-meta"><time datetime="2026-12-01">1 des. 2026</time> <span>3 min de lectura</span></p>
       </article>
     </li>
     <li>
       <article class="articles-index-entry">
-        <h2><a href="/ca/atlas/evidence-and-truth/">Què pot demostrar l’evidència</a></h2>
+        <h2><a href="/ca/core/evidence-and-truth/">Què pot demostrar l’evidència</a></h2>
         <p>Una evidència pot ser sòlida i demostrar una cosa concreta. Per saber què demostra cal conèixer-ne la font, l’objecte i els límits.</p>
         <p class="articles-index-meta"><time datetime="2026-12-01">1 des. 2026</time> <span>3 min de lectura</span></p>
       </article>
@@ -119,8 +121,8 @@
       <p>BARANES · Intel·ligència, execució i autoritat amb límits explícits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Peu de pàgina">
+      <a href="/ca/core/">Core</a>
       <a href="/ca/repoops/">RepoOps</a>
-      <a href="/ca/atlas/">Atlas</a>
       <a href="/ca/articulos/">Blog</a>
       <a href="/ca/open-source/">Codi obert</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>

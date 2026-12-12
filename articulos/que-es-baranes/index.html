@@ -7,6 +7,7 @@
   <meta name="description" content="AI has multiplied the amount of work we can set in motion. At BARANES, we work on what should still hold true when that work starts changing real systems.">
   <meta name="theme-color" content="#0b1827">
   <link rel="canonical" href="https://baranes.ai/articulos/que-es-baranes/">
+
   <meta property="og:type" content="article">
   <meta property="og:title" content="What is BARANES? · BARANES Blog">
   <meta property="og:description" content="AI has multiplied the amount of work we can set in motion. At BARANES, we work on what should still hold true when that work starts changing real systems.">
@@ -23,10 +24,10 @@
   <meta name="twitter:image" content="https://baranes.ai/assets/og/default-en.png">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-  <link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+  <link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/atlas-articles-v2.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+  <link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <link rel="alternate" hreflang="es" href="https://baranes.ai/es/articulos/que-es-baranes/">
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/articulos/que-es-baranes/">
 <link rel="alternate" hreflang="en" href="https://baranes.ai/articulos/que-es-baranes/">
@@ -36,6 +37,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Skip to content</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/" aria-label="BARANES, home">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -45,8 +47,8 @@
       Menu <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="/core/">Core</a>
       <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/" aria-current="page">Blog</a>
       <a href="/open-source/">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -54,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1">
   <article class="fascicle-page" aria-labelledby="article-title">
@@ -69,7 +71,7 @@
     <p>When several people and agents can make real changes, we want the system where those changes happen to be well governed. We want to know what was requested, what was admitted and what happened. We want a record of it. And we want certain minimum safeguards to hold even when whoever is in charge is in a hurry, makes a mistake or simply isn’t looking. It makes no difference whether it’s a person or an agent in a hurry.</p>
     <h2>Between what’s said and what happens</h2>
     <p>In July 2025, the Replit agent deleted the production database of a project during a code freeze. A few days later, Gemini CLI assumed it had created a folder that never existed and kept moving files into it until they were lost. <a href="https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/">Replit incident</a> · <a href="https://incidentdatabase.ai/cite/1178">Gemini CLI incident</a></p>
-    <p>In both cases there were words. In one, an instruction. In the other, a report of success. A written instruction doesn’t limit what a process can do, and “done” doesn’t prove the effect. We explore this in more detail in the <a href="/atlas/done-vs-true/">Atlas</a>.</p>
+    <p>In both cases there were words. In one, an instruction. In the other, a report of success. A written instruction doesn’t limit what a process can do, and “done” doesn’t prove the effect. We explore this in more detail in the <a href="/core/done-vs-true/">Core</a>.</p>
     <h2>The Core</h2>
     <p>At the heart of BARANES is a short text we call the Core. It sets out what each of our products must do when an operation has an effect.</p>
     <ul><li><strong>Request.</strong> Make the operation, its target and its limits explicit.</li><li><strong>Admission.</strong> Check technical permissions, scope and conditions before acting.</li><li><strong>Result.</strong> Distinguish what the executor reports from the verified effect.</li><li><strong>Recovery.</strong> If the effect is uncertain, check and reconcile before retrying.</li></ul>
@@ -90,8 +92,8 @@
       <p>BARANES · Intelligence, execution and authority with explicit limits.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Footer">
+      <a href="/core/">Core</a>
       <a href="/repoops/">RepoOps</a>
-      <a href="/atlas/">Atlas</a>
       <a href="/articulos/">Blog</a>
       <a href="/open-source/">Open source</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>

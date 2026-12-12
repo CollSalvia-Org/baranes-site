@@ -1,0 +1,39 @@
+.mechanisms main.shell { max-width: 1040px; padding-bottom: 4rem; }
+.mechanisms .res-hero { padding-block: clamp(2rem, 5vw, 4rem) 2.25rem; }
+.mechanisms .eyebrow { width: fit-content; text-decoration: none; }
+.mechanisms .eyebrow:hover { text-decoration: underline; }
+.history-note { color: var(--muted); line-height: 1.75; max-width: 86ch; margin: 1.1rem 0 0; }
+.mechanism-group { border-block-start: 1px solid var(--line); padding-block: 1.8rem 2.25rem; }
+.mechanism-head, .mechanism-group li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 13rem;
+  align-items: center;
+  gap: 1.5rem;
+}
+.mechanisms h2 { font-size: clamp(1.48rem, 3vw, 2rem); line-height: 1.25; letter-spacing: -.035em; margin: 0; }
+.mechanism-head h2 span { color: var(--teal); margin-right: .55rem; font-size: .62em; font-weight: 560; vertical-align: .18em; }
+.mechanism-head p { color: var(--muted); font-size: .875rem; margin: 0; }
+.mechanism-group ul { list-style: none; padding: 0; margin: 1.2rem 0 0; }
+.mechanism-group li { background: var(--surface); padding: 1.05rem 1.25rem; }
+.mechanism-group li:first-child { border-radius: var(--r-md) var(--r-md) 0 0; }
+.mechanism-group li:last-child { border-radius: 0 0 var(--r-md) var(--r-md); }
+.mechanism-group li + li { border-top: 1px solid var(--line); }
+.mechanism-group small { display: block; color: var(--muted); margin-top: .3rem; font-size: .8125rem; }
+.mechanism-head p, .mechanism-group .v03-status { justify-self: end; }
+.mechanism-head p { margin-right: 1.25rem; }
+.mechanism-group .v03-status { display: inline-flex; align-items: center; gap: .55rem; font-size: .875rem; font-weight: 550; color: var(--soft); }
+.mechanism-group .v03-status::before { content: ""; width: .5rem; height: .5rem; flex: none; background: var(--green); border-radius: 50%; }
+.mechanism-group .v03-status--def::before { background: var(--violet); border-radius: 1px; transform: rotate(45deg); }
+.scope-note { margin: 0 0 3rem; color: var(--soft); padding: .2rem 1.15rem; border-left: 3px solid var(--teal); }
+.mechanism-limits { margin-block: 2rem; }
+.mechanisms .mechanism-limits .res-map-points { max-width: 89ch; font-size: 1rem; color: var(--soft); }
+.mechanism-limits li::marker { color: var(--teal); }
+@media (max-width: 720px) {
+  .mechanism-group li, .mechanism-head { grid-template-columns: 1fr; gap: .65rem; }
+  .mechanism-group li { padding: 1rem; }
+  .mechanism-group .v03-status, .mechanism-head p { justify-self: start; }
+  .mechanism-head p { margin: 0; }
+  .mechanism-group { padding-block: 1.45rem; }
+  .mechanisms .res-hero .res-lead { font-size: 1rem; }
+}
+.mechanisms .res-hero h1 { text-wrap: balance; }

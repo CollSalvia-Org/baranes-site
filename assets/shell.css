@@ -40,7 +40,7 @@
 .site-menu-toggle { display: none; }
 .site-nav,
 .site-footer__nav { display: flex; align-items: center; gap: 4px; }
-.site-nav { justify-content: flex-end; white-space: nowrap; }
+.site-nav { justify-content: flex-start; white-space: nowrap; }
 .site-nav a,
 .site-footer__nav a {
   display: inline-flex;
@@ -55,7 +55,7 @@
 .site-header .site-nav a:hover,
 .site-header .site-nav a:is([aria-current="page"], [aria-current="location"]),
 .site-footer .site-footer__nav a:hover { color: var(--text); background: var(--surface-2); }
-.site-header .site-nav .site-github { margin-left: 8px; border: 1px solid var(--line-strong); color: var(--text); }
+
 .site-github svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
 .site-skip {
@@ -103,7 +103,6 @@
     padding-block: 0 12px;
   }
   .site-nav a { min-height: 44px; padding-inline: 8px; font-size: .8125rem; white-space: normal; }
-  .site-header .site-nav .site-github { margin-left: 0; }
   .site-header--disclosure .site-menu-toggle {
     display: inline-flex;
     align-items: center;
@@ -160,18 +159,18 @@
 }
 @media (min-width: 961px) {
   .site-nav { padding-inline-start: clamp(20px, 5vw, 88px); }
-  .site-header .site-nav .site-github { margin-inline-start: auto; }
+  .site-nav .site-languages { margin-inline-start: auto; }
 }
 @media (max-width: 960px) {
   .site-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .site-header .site-nav .site-github { grid-column: 1 / -1; justify-self: center; }
+  .site-header .site-nav .site-github { grid-column: 1 / -1; grid-row: 3; justify-self: start; }
   .site-languages {
     grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: end;
     margin: 0;
-    gap: 8px;
-    border-top: 1px solid var(--line);
-    padding-top: 4px;
+    gap: 2px;
   }
   .site-languages::before { display: none; }
-  .site-languages a { font-size: .8125rem; padding-inline: 12px; }
+  .site-languages a { font-size: .8125rem; padding-inline: clamp(5px, 2vw, 12px); }
 }

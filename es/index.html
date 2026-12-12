@@ -9,10 +9,10 @@
 <meta property="og:description" content="Peticiones explícitas, efectos comprobables y resultados consultables. RepoOps funciona con la cognición fuera del motor. Su primer recorrido integrado ya se ha probado.">
 <meta property="og:url" content="https://baranes.ai/es/"><link rel="icon" href="/assets/baranes-symbol-teal.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/landing-v03.css?v=b43e601fece9">
-<link rel="stylesheet" href="/assets/components.css?v=dcf19f8fe995">
-<link rel="stylesheet" href="/assets/shell.css?v=337b9b90c3ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/landing-v03.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La inteligencia no es autoridad.">
@@ -30,6 +30,7 @@
 <!-- partial:header -->
 <a class="site-skip" href="#main">Saltar al contenido</a>
 <header class="site-header">
+  <script>document.currentScript.parentElement.classList.add('site-header--disclosure')</script>
   <div class="shell site-header__inner">
     <a class="site-brand" href="/es/" aria-label="BARANES, inicio">
       <img src="/assets/baranes-symbol-teal.svg" width="36" height="36" alt="">
@@ -39,8 +40,8 @@
       Menú <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Principal">
+      <a href="/es/core/">Core</a>
       <a href="/es/repoops/">RepoOps</a>
-      <a href="/es/atlas/">Atlas</a>
       <a href="/es/articulos/">Blog</a>
       <a href="/es/open-source/">Open source</a>
       <a class="site-github" href="https://github.com/CollSalvia-Org/sdd-framework">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg></a>
@@ -48,7 +49,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=dcf19f8fe995" defer></script>
+<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 
 <main id="main" tabindex="-1">
@@ -66,7 +67,7 @@
       </div>
       <ul class="v03-hero__status" aria-label="Estado del proyecto">
         <li class="v03-status v03-status--now">SDD Framework · Open source</li>
-        <li class="v03-status v03-status--now">Atlas público</li>
+        <li class="v03-status v03-status--now">Core público</li>
         <li class="v03-status v03-status--now">RepoOps operativo y probado</li>
       </ul>
       <p class="v03-hero__fine">BARANES sigue en desarrollo y todavía no es un producto comercial.</p>
@@ -106,7 +107,7 @@
           <h3 id="map-fx">Cada dominio responde del suyo</h3>
           <ul class="v03-map__list">
             <li><b>RepoOps</b><span>Cambios en Git</span><span class="v03-status v03-status--now">Operativo</span></li>
-            <li><b>HostOps</b><span>Máquinas y servicios</span><span class="v03-status v03-status--dir">Dirección</span></li>
+            <li><b>Operaciones de sistema</b><span>Máquinas y servicios</span><span class="v03-status v03-status--dir">Dirección</span></li>
             <li><b>Publicación</b><span>Push y pull requests</span><span class="v03-status v03-status--dir">Dirección</span></li>
           </ul>
         </section>
@@ -165,7 +166,7 @@
         <p class="v03-label"><span class="v03-rails" aria-hidden="true"></span>El problema</p>
         <h2 class="v03-h2" id="problema-title">Que el proceso termine no demuestra qué cambió.</h2>
         <p class="v03-lead">Un ejecutor puede informar con exactitud de lo que hizo sin establecer qué cambió de verdad. En ese hueco está el riesgo: reintentar a ciegas, dar por bueno lo que nadie comprobó o perder lo que sí ocurrió.</p>
-        <a class="v03-link" href="/es/atlas/done-vs-true/">Profundizar en el Atlas
+        <a class="v03-link" href="/es/core/done-vs-true/">Profundizar en el Core
           <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg>
         </a>
       </div>
@@ -229,23 +230,23 @@
       <div class="v03-route__recovery"><svg viewBox="0 0 34 28" aria-hidden="true"><path d="M30 3v9a6 6 0 0 1-6 6H4m6-6-6 6 6 6"></path></svg><p><strong>Si el efecto queda incierto: consultar y reconciliar antes de repetir.</strong><span>Un timeout, una cancelación o una respuesta perdida no prueban ausencia de efecto.</span></p></div>
       <p class="v03-route__policy">La aprobación humana depende de la política de la operación. El esquema muestra responsabilidades. La ruta aplicable determina sus comprobaciones.</p>
     </figure>
-    <div class="v03-repo-next"><p><strong>Primer MVP local.</strong> Motor y canónico en el mismo host, con un commit recuperable como primer resultado. El push puede hacerlo el operador con Git.</p><div><a class="v03-link" href="/es/repoops/">Explorar RepoOps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a><a class="v03-link" href="/es/atlas/repoops/">Ver la arquitectura <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></div></div>
+    <div class="v03-repo-next"><p><strong>Primer MVP local.</strong> Motor y canónico en el mismo host, con un commit recuperable como primer resultado. El push puede hacerlo el operador con Git.</p><div><a class="v03-link" href="/es/repoops/">Explorar RepoOps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a><a class="v03-link" href="/es/core/repoops/">Ver la arquitectura <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></div></div>
     <p class="v03-repo-note">RepoOps ya funciona y su primer recorrido integrado se ha probado. La validación y las ampliaciones siguen en curso. SDD Framework define el ciclo de trabajo; no concede permisos sobre sistemas externos.</p>
   </div>
 </section>
 
 <section class="v03-sec" id="modelo" aria-labelledby="modelo-title">
   <div class="v03-wrap">
-    <div class="v03-sec-head"><p class="v03-label"><span class="v03-rails" aria-hidden="true"></span>El core mínimo</p>
-      <h2 class="v03-h2" id="modelo-title">Reglas compartidas.<br>Efectos con dueño.</h2>
-      <p class="v03-lead">Cuatro responsabilidades que cada producto integra según sus operaciones. Cada dominio comprueba sus propios efectos y aplica la recuperación que corresponda.</p></div>
+    <div class="v03-sec-head"><p class="v03-label"><span class="v03-rails" aria-hidden="true"></span>El Core mínimo</p>
+      <h2 class="v03-h2" id="modelo-title">Cuatro responsabilidades<br>y los mecanismos que las hacen posibles</h2>
+      <p class="v03-lead">Cada dominio comprueba sus propios efectos y aplica la recuperación que corresponda.</p></div>
     <div class="v03-core">
-      <article class="v03-fam"><h3 class="v03-fam__name">Petición</h3><p class="v03-fam__q">¿Qué operación,<br> sobre qué y con qué límites?</p></article>
-      <article class="v03-fam"><h3 class="v03-fam__name">Admisión</h3><p class="v03-fam__q">¿Qué permisos y condiciones<br> exige ese efecto?</p></article>
-      <article class="v03-fam"><h3 class="v03-fam__name">Resultado</h3><p class="v03-fam__q">¿Qué ocurrió<br> y qué se ha comprobado?</p></article>
-      <article class="v03-fam"><h3 class="v03-fam__name">Recuperación · cuando corresponda</h3><p class="v03-fam__q">Si el efecto es incierto,<br> ¿cómo continuar sin duplicarlo?</p></article>
+      <article class="v03-fam"><h3 class="v03-fam__name">Petición</h3><p class="v03-fam__q">¿Qué operación, sobre qué y con qué límites?</p></article>
+      <article class="v03-fam"><h3 class="v03-fam__name">Admisión</h3><p class="v03-fam__q">¿Qué permisos y condiciones exige el efecto?</p></article>
+      <article class="v03-fam"><h3 class="v03-fam__name">Resultado</h3><p class="v03-fam__q">¿Qué ha ocurrido y qué se ha comprobado?</p></article>
+      <article class="v03-fam"><h3 class="v03-fam__name">Recuperación · cuando corresponda</h3><p class="v03-fam__q">Si el efecto es incierto, ¿cómo podemos continuar sin duplicarlo?</p></article>
     </div>
-    <div class="v03-model-foot"><p>Cada operación incorpora solo las condiciones que exige su efecto. Estas responsabilidades pueden vivir juntas en un mismo protocolo o registro; no obligan a crear cuatro servicios.</p><a class="v03-link" href="/es/atlas/repoops/">Entender el modelo <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></div>
+    <div class="v03-model-foot"><p>Los mecanismos nos permiten cumplir estas responsabilidades. Te mostramos cuáles hemos probado ya.</p><a class="v03-link" href="/es/core/how-it-works/">Cómo funciona el Core <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></div>
   </div>
 </section>
 
@@ -256,7 +257,7 @@
     <div class="v03-board">
       <section class="v03-board__col" aria-labelledby="public-title"><h3 class="v03-board__head" id="public-title"><span class="v03-status v03-status--now">Recursos públicos</span></h3><ul>
         <li><h4>SDD Framework</h4><p>Contratos, esquemas, documentación y herramientas. Open source, Apache-2.0.</p><a href="/es/open-source/">Explorar el framework <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></li>
-        <li><h4>Mapa de RepoOps</h4><p>La arquitectura de RepoOps actualizada, con sus límites y la versión anterior como historia.</p><a href="/es/atlas/repoops/">Abrir el mapa de RepoOps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></li>
+        <li><h4>Mapa de RepoOps</h4><p>La arquitectura de RepoOps actualizada, con sus límites y la versión anterior como historia.</p><a href="/es/core/repoops/">Abrir el mapa de RepoOps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M9 4.5 12.5 8 9 11.5"></path></svg></a></li>
       </ul></section>
       <section class="v03-board__col" aria-labelledby="validation-title"><h3 class="v03-board__head" id="validation-title"><span class="v03-status v03-status--now">RepoOps operativo</span></h3><ul>
         <li><h4>Motor RepoOps</h4><p>El motor gobierna la operación y la cognición queda en clientes externos.</p></li>
@@ -281,8 +282,8 @@
       <p>BARANES · Inteligencia, ejecución y autoridad con límites explícitos.</p>
     </div>
     <nav class="site-footer__nav" aria-label="Pie">
+      <a href="/es/core/">Core</a>
       <a href="/es/repoops/">RepoOps</a>
-      <a href="/es/atlas/">Atlas</a>
       <a href="/es/articulos/">Blog</a>
       <a href="/es/open-source/">Open source</a>
       <a href="https://github.com/CollSalvia-Org/sdd-framework">GitHub</a>
