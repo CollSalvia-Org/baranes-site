@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1344" height="410" viewBox="0 0 1344 410" font-family="Inter, Arial, sans-serif" fill="#171717"><title>Three “successes”, one source</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#c5c3b9"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="42" y="60" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Three “successes”, one source</text>
+<rect x="42" y="106" width="362" height="113" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="70" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Executor</text>
+<text x="70" y="191" text-anchor="start" font-weight="400" font-size="23" fill="#171717">reports “success”</text>
+<path d="M405 163L489 163" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M223 219L223 276" stroke="#c5c3b9" opacity="1" stroke-width="2.2" />
+<rect x="491" y="106" width="362" height="113" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="519" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">View</text>
+<text x="519" y="191" text-anchor="start" font-weight="400" font-size="23" fill="#171717">copies “success”</text>
+<path d="M854 163L938 163" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M672 219L672 276" stroke="#c5c3b9" opacity="1" stroke-width="2.2" />
+<rect x="939" y="106" width="362" height="113" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="967" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Another component</text>
+<text x="967" y="191" text-anchor="start" font-weight="400" font-size="23" fill="#171717">reads the copy</text>
+<path d="M1120 219L1120 276" stroke="#c5c3b9" opacity="1" stroke-width="2.2" />
+<rect x="42" y="276" width="1260" height="78" rx="14" fill="#ededec" stroke="#c5c3b9" stroke-width="2"/>
+<text x="672" y="324" text-anchor="middle" font-weight="400" font-size="23" fill="#171717">All three rely on the same report. There is no new observation.</text>
+</svg>

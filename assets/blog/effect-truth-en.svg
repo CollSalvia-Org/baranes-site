@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1344" height="600" viewBox="0 0 1344 600" font-family="Inter, Arial, sans-serif" fill="#171717"><title>The affected domain determines what changed and how to recover</title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#c5c3b9"/></marker></defs><rect width="100%" height="100%" fill="white"/>
+<text x="42" y="60" text-anchor="start" font-weight="600" font-size="27" fill="#171717">The affected domain determines what changed and how to recover</text>
+<rect x="42" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="70" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Execution</text>
+<text x="70" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">report</text>
+<path d="M70 212L405 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="70" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">Agent: “there’s no way back”</text>
+<path d="M237 276L237 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="476" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="504" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Evidence</text>
+<text x="504" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">context and support</text>
+<path d="M504 212L839 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="504" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">records, reports, digests</text>
+<path d="M671 276L671 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="909" y="106" width="391" height="170" rx="14" fill="#fff" stroke="#c5c3b9" stroke-width="2"/>
+<text x="937" y="152" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Observations</text>
+<text x="937" y="187" text-anchor="start" font-weight="400" font-size="23" fill="#171717">observed state</text>
+<path d="M937 212L1272 212" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="937" y="251" text-anchor="start" font-weight="400" font-size="21" fill="#666">what the system shows</text>
+<path d="M1104 276L1104 373" stroke="#c5c3b9" opacity="1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="692" y="336" text-anchor="start" font-weight="400" font-size="21" fill="#666">relevant information</text>
+<rect x="42" y="375" width="1260" height="170" rx="14" fill="#e4effa" stroke="#2778e9" stroke-width="3.5"/>
+<text x="71" y="424" text-anchor="start" font-weight="600" font-size="27" fill="#171717">Affected domain</text>
+<text x="71" y="463" text-anchor="start" font-weight="400" font-size="23" fill="#171717">Verifies which effect exists and how to recover</text>
+<path d="M71 485L1273 485" stroke="#000" opacity="0.14" stroke-width="1.5" />
+<text x="71" y="523" text-anchor="start" font-weight="400" font-size="21" fill="#606369">Replit: the platform could restore the database</text>
+</svg>
