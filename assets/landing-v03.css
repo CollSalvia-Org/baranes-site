@@ -8,21 +8,21 @@ body.home-v03{
   font-family:var(--font);font-size:15px;line-height:1.6;letter-spacing:-.006em;
   -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
 }
-body.home-v03 h1,
-body.home-v03 h2,
-body.home-v03 h3,
-body.home-v03 p,
-body.home-v03 ul,
-body.home-v03 ol,
-body.home-v03 dl,
-body.home-v03 dd,
-body.home-v03 figure{margin:0}
-body.home-v03 ul,
-body.home-v03 ol{padding:0;list-style:none}
-body.home-v03 a{color:inherit;text-decoration:none}
-body.home-v03 button{font:inherit;color:inherit;letter-spacing:inherit}
-body.home-v03 code{font-family:var(--mono);font-size:.86em;letter-spacing:0}
-body.home-v03 svg{display:block}
+body.home-v03 h1:not(:where(.bh-page *)),
+body.home-v03 h2:not(:where(.bh-page *)),
+body.home-v03 h3:not(:where(.bh-page *)),
+body.home-v03 p:not(:where(.bh-page *)),
+body.home-v03 ul:not(:where(.bh-page *)),
+body.home-v03 ol:not(:where(.bh-page *)),
+body.home-v03 dl:not(:where(.bh-page *)),
+body.home-v03 dd:not(:where(.bh-page *)),
+body.home-v03 figure:not(:where(.bh-page *)){margin:0}
+body.home-v03 ul:not(:where(.bh-page *)),
+body.home-v03 ol:not(:where(.bh-page *)){padding:0;list-style:none}
+body.home-v03 a:not(:where(.bh-page *)){color:inherit;text-decoration:none}
+body.home-v03 button:not(:where(.bh-page *)){font:inherit;color:inherit;letter-spacing:inherit}
+body.home-v03 code:not(:where(.bh-page *)){font-family:var(--mono);font-size:.86em;letter-spacing:0}
+body.home-v03 svg:not(:where(.bh-page *)){display:block}
 body.home-v03 :focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
 
 

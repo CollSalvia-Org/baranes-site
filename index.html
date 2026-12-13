@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://baranes.ai/"><link rel="icon" href="/assets/baranes-symbol-teal.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tokens.css?v=033b04696cfb">
-<link rel="stylesheet" href="/assets/landing-v03.css?v=033b04696cfb">
+<link rel="stylesheet" href="/assets/landing-v03.css?v=dc780117">
 <link rel="stylesheet" href="/assets/components.css?v=033b04696cfb">
 <link rel="stylesheet" href="/assets/shell.css?v=033b04696cfb">
 <meta property="og:site_name" content="BARANES">
@@ -25,6 +25,8 @@
 <link rel="alternate" hreflang="ca" href="https://baranes.ai/ca/">
 <link rel="alternate" hreflang="en" href="https://baranes.ai/">
 <link rel="alternate" hreflang="x-default" href="https://baranes.ai/">
+<link rel="stylesheet" href="/assets/home-hero.css?v=dc780117">
+<script defer src="/assets/home-hero.js?v=dc780117"></script>
 </head><body class="home-v03">
 
 <!-- partial:header -->
@@ -54,80 +56,206 @@
 
 <main id="main" tabindex="-1">
 
-<section class="v03-hero" aria-labelledby="hero-title">
-  <div class="v03-wrap v03-hero__grid">
+<div class="bh-page">
+<section class="bh" id="bh" data-outcome="present" data-state="unknown" aria-labelledby="bh-title">
 
-    <div class="v03-hero__copy">
-      <p class="v03-label"><span class="v03-rails" aria-hidden="true"></span>Governed infrastructure for AI agents</p>
-      <h1 class="v03-hero__title" id="hero-title">Intelligence is not authority. <span class="v03-hero__sub">BARANES governs the path from intent to real-world effect.</span></h1>
-      <p class="v03-hero__lede">Agents already propose changes and run tasks. When they act on real systems, we need to know what permissions they have, what changed and how it was verified.</p>
-      <div class="cta-row v03-hero__actions">
-        <a class="btn primary" href="/repoops/">Explore RepoOps <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12m-5-5 5 5-5 5"/></svg></a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/oriol-coll-salvia/">Testers wanted <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></a>
-      </div>
-      <ul class="v03-hero__status" aria-label="Project status">
-        <li class="v03-status v03-status--now">SDD Framework · Open source</li>
-        <li class="v03-status v03-status--now">Public Core</li>
-        <li class="v03-status v03-status--now">RepoOps is operational and tested</li>
-      </ul>
-      <p class="v03-hero__fine">BARANES is still in development and is not yet a commercial product.</p>
+  <div class="bh-intro">
+    <p class="bh-eyebrow">
+      <svg width="22" height="12" viewBox="0 0 22 12" fill="none" aria-hidden="true"><path d="M1 3.5h20M1 8.5h20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Control plane for AI agent actions
+    </p>
+    <h1 class="bh-h1" id="bh-title"><span>Intelligence is</span><br> not authority.</h1>
+    <p class="bh-motto">BARANES governs the path from intent to real-world effect.</p>
+    <p class="bh-lede">RepoOps checks permissions and scope before incorporating a change into the canonical repository.</p>
+
+    <ol class="bh-rail" aria-label="The two questions RepoOps answers">
+      <li class="bh-gate bh-gate--before">
+        <span class="bh-gate-node" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.6l3 3 6.6-7.2"/></svg></span>
+        <span class="bh-gate-when">Before</span>
+        <h2 class="bh-gate-q">What is your agent allowed to change?</h2>
+        <p class="bh-gate-a">Permissions and scope, checked at admission.</p>
+      </li>
+      <li class="bh-gate bh-gate--after">
+        <span class="bh-gate-node" aria-hidden="true"><span data-in="unknown checking risk">?</span><svg data-in="checked" width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.6l3 3 6.6-7.2"/></svg></span>
+        <span class="bh-gate-when">After</span>
+        <h2 class="bh-gate-q">What actually changed?</h2>
+        <p class="bh-gate-a">RepoOps checks the state before trying again.</p>
+      </li>
+    </ol>
+
+    <div class="bh-cta">
+      <a class="bh-btn bh-btn--primary" href="/repoops/">Explore RepoOps</a>
+      <a class="bh-btn bh-btn--ghost" href="#beta">Become a tester</a>
+    </div>
+  </div>
+
+
+
+  <div class="bh-scene" role="group" aria-label="Conceptual example: a lost reply after an admitted commit">
+    <div class="bh-scene-head">
+      <p class="bh-repo">
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="3.4" r="1.7"/><circle cx="4" cy="12.6" r="1.7"/><circle cx="12" cy="5.4" r="1.7"/><path d="M4 5.1v5.8M12 7.1c0 3.2-8 1.2-8 3.8"/></svg>
+        RepoOps <i>/</i> shop-api
+      </p>
+      <span class="bh-tag">Conceptual example</span>
+      <p class="bh-ask">An agent requests a commit on <code>fix/orders</code> to validate order totals.</p>
     </div>
 
-    <figure class="v03-map" aria-labelledby="map-title">
-      <figcaption class="v03-map__head">
-        <h2 class="v03-map__title" id="map-title">BARANES map</h2>
-        <span class="v03-tag v03-tag--map">Overview</span>
-      </figcaption>
-      <p class="v03-map__q">Who can change what, and how will we know what happened?</p>
-      <div class="v03-map__flow">
-        <section class="v03-map__node" aria-labelledby="map-who">
-          <p class="v03-map__kicker">Intent</p>
-          <h3 id="map-who">People and agents</h3>
-          <p>Using their own tools.</p>
-          <ul class="v03-map__list">
-            <li><b>Design</b><span>Requirements and specification</span></li>
-            <li><b>Implement</b><span>In their working copy or environment</span></li>
-            <li><b>Review</b><span>The candidate</span></li>
-          </ul>
-          <p class="v03-map__out">Submit a request</p>
-        </section>
-        <svg class="v03-map__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"></path></svg>
-        <section class="v03-map__core" aria-labelledby="map-core">
-          <p class="v03-map__kicker" id="map-core">Core · shared rules</p>
-          <ol>
-            <li><b>Request</b><span>Operation, target and limits</span></li>
-            <li><b>Admission</b><span>Permissions before the effect</span></li>
-            <li><b>Result</b><span>What happened and what was verified</span></li>
-            <li><b>Recovery</b><span>Check before retrying</span></li>
-          </ol>
-        </section>
-        <svg class="v03-map__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-6-6 6 6-6 6"></path></svg>
-        <section class="v03-map__node" aria-labelledby="map-fx">
-          <p class="v03-map__kicker">Real-world effect</p>
-          <h3 id="map-fx">Each domain owns its effects</h3>
-          <ul class="v03-map__list">
-            <li><b>RepoOps</b><span>Git changes</span><span class="v03-status v03-status--now">Operational</span></li>
-            <li><b>Host operations</b><span>Machines and services</span><span class="v03-status v03-status--dir">Direction</span></li>
-            <li><b>Publishing</b><span>Pushes and pull requests</span><span class="v03-status v03-status--dir">Direction</span></li>
-          </ul>
-        </section>
+    <div class="bh-inst">
+      <ol class="bh-steps" aria-label="The four Core steps for this request">
+        <li class="bh-step bh-step--req">
+          <span class="bh-step-top"><svg class="bh-step-ico" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 8.6l3 3 6.6-7.2"/></svg>Request</span>
+          <span class="bh-step-cap">1 commit</span>
+        </li>
+        <li class="bh-step bh-step--adm">
+          <span class="bh-step-top"><svg class="bh-step-ico" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 8.6l3 3 6.6-7.2"/></svg>Admission</span>
+          <span class="bh-step-cap">in scope</span>
+        </li>
+        <li class="bh-step bh-step--res">
+          <span class="bh-step-top"><svg class="bh-step-ico" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6.1"/><path d="M8 4.7V8l2.3 1.5"/></svg>Result</span>
+          <span class="bh-step-cap">no reply</span>
+        </li>
+        <li class="bh-step bh-step--rec">
+          <span class="bh-step-top">
+            <svg class="bh-step-ico" data-in="unknown" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><circle cx="8" cy="8" r="6.1" stroke-dasharray="2.6 2.75"/></svg>
+            <svg class="bh-step-ico bh-spin" data-in="checking" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="6.1" stroke-dasharray="13 25.4"/></svg>
+            <svg class="bh-step-ico" data-in="checked" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.2 8.6l3 3 6.6-7.2"/></svg>
+            <svg class="bh-step-ico" data-in="risk" width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.4l6 10.6H2z"/><path d="M8 6.7v3M8 11.3v.01"/></svg>
+            Recovery
+          </span>
+          <span class="bh-step-cap"><span data-in="unknown">checks first</span><span data-in="checking">reading state</span><span data-in="checked">state read</span><span data-in="risk">risk</span></span>
+        </li>
+      </ol>
+
+
+      <svg class="bh-graph" id="bh-graph" viewBox="0 0 600 162" role="img" aria-label="Branch fix/orders starts from main. The last known commit is 9c4e1d2. The next commit is uncertain.">
+
+        <path class="bh-g-wire bh-g-wire--send" id="bh-g-w-send" d="M225 0V56.5"/>
+        <path class="bh-g-wire bh-g-wire--dead" id="bh-g-w-dead" d="M375 18V0"/>
+        <path class="bh-g-wire bh-g-wire--reply" id="bh-g-w-reply" d="M375 55V30"/>
+        <path class="bh-g-wire bh-g-wire--idle" id="bh-g-w-idle" d="M525 0V30"/>
+        <path class="bh-g-wire bh-g-wire--check" id="bh-g-w-check" d="M525 0V65H385"/>
+        <path class="bh-g-wire bh-g-wire--retry" id="bh-g-w-retry" d="M525 0V50"/>
+        <g class="bh-g-break" id="bh-g-break" transform="translate(375 24)"><path d="M-3.5 -3.5L3.5 3.5M3.5 -3.5L-3.5 3.5"/></g>
+        <text class="bh-g-note bh-g-sent" id="bh-g-lbl-sent" x="217" y="28" text-anchor="end">sent</text>
+        <text class="bh-g-note bh-g-amber" id="bh-g-lbl-lost" x="385" y="28">reply lost</text>
+
+
+        <path class="bh-g-main" id="bh-g-main" d="M52 130H600"/>
+        <path class="bh-g-fix" id="bh-g-branch" d="M121 130C173 130 173 65 225 65"/>
+        <path class="bh-g-seg" id="bh-g-seg" d="M233.5 65H354"/>
+        <path class="bh-g-known" id="bh-g-known" pathLength="1" d="M233.5 65H367"/>
+        <path class="bh-g-segdup" id="bh-g-seg-dup" d="M396 65H510"/>
+        <circle class="bh-g-dot" id="bh-g-m1" cx="121" cy="130" r="5.5"/>
+        <circle class="bh-g-dot" id="bh-g-m2" cx="300" cy="130" r="5.5"/>
+        <circle class="bh-g-dot" id="bh-g-m3" cx="450" cy="130" r="5.5"/>
+        <circle class="bh-g-dot bh-g-dot--fix" id="bh-g-last" cx="225" cy="65" r="5.5"/>
+        <text class="bh-g-fixname" id="bh-g-lbl-fix" x="159" y="102" text-anchor="end">fix/orders</text>
+        <text id="bh-g-lbl-main" x="12" y="134">main</text>
+        <text id="bh-g-lbl-last" x="235" y="54">9c4e1d2</text>
+
+        <g class="bh-g-q" id="bh-g-q" transform="translate(375 65)">
+          <circle class="bh-g-q-halo" r="17"/>
+          <circle class="bh-g-q-ripple" r="17"/>
+          <circle class="bh-g-q-ring" r="17"/>
+          <text class="bh-g-q-mark" y="6.4" text-anchor="middle"><tspan class="when-found">?</tspan><tspan class="when-missing">−</tspan></text>
+        </g>
+        <text class="bh-g-note bh-g-amber bh-g-lbl-q" id="bh-g-lbl-q" x="375" y="98" text-anchor="middle">did it land?</text>
+        <text class="bh-g-lbl-sha" id="bh-g-lbl-sha" x="375" y="89" text-anchor="middle"><tspan class="when-found">a41c9e7</tspan><tspan class="when-missing">not found</tspan></text>
+        <g class="bh-g-dup" id="bh-g-dup" transform="translate(525 65)"><circle r="11"/><text y="4.6" text-anchor="middle">?</text></g>
+        <text class="bh-g-note bh-g-lbl-dup" id="bh-g-lbl-dup" x="525" y="98" text-anchor="middle">duplicate?</text>
+
+
+        <path class="bh-g-guide" id="bh-g-p-send" d="M225 0V65"/>
+        <path class="bh-g-guide" id="bh-g-p-gap" d="M225 65H358"/>
+        <path class="bh-g-guide" id="bh-g-p-reply" d="M375 48V24"/>
+        <path class="bh-g-guide" id="bh-g-p-rec" d="M525 0V65H392"/>
+        <g class="bh-g-pulse" id="bh-g-pulse"><circle r="9"/><circle r="3.6"/></g>
+      </svg>
+
+      <div class="bh-status">
+        <span class="bh-code bh-code--amber" id="bh-code" data-in="unknown">TIMEOUT</span>
+        <span class="bh-code bh-code--teal" data-in="checking">CHECKING</span>
+        <span class="bh-code bh-code--teal" data-in="checked">STATE READ</span>
+        <span class="bh-code bh-code--coral" data-in="risk">RISK</span>
+        <span class="bh-status-text">
+          <span data-in="unknown">Commit status unknown</span>
+          <span data-in="checking">Reading <code>fix/orders</code></span>
+          <span data-in="checked"><span class="when-found"><code>a41c9e7</code> on </span><span class="when-missing">No new commit on </span><code>fix/orders</code></span>
+          <span data-in="risk">Risk of a duplicate commit</span>
+        </span>
+        <span class="bh-status-meta">
+          <span data-in="unknown checking">no reply after 30 s</span>
+          <span data-in="checked">0 retries sent</span>
+          <span data-in="risk">state still unknown</span>
+        </span>
+        <button class="bh-replay" type="button" data-act="reset" aria-label="Replay the scene from the start">
+          <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8a6 6 0 1 0 6-6c-1.68 0-3.29.67-4.49 1.83L2 5.33"/><path d="M2 2v3.33h3.33"/></svg>
+        </button>
       </div>
-      <div class="v03-map__links">
-        <p class="v03-map__link v03-map__link--up"><span aria-hidden="true">↑</span> Context for resuming work</p>
-        <p class="v03-map__link v03-map__link--down"><span aria-hidden="true">↓</span> Result and evidence</p>
+    </div>
+
+    <div class="bh-stage">
+      <div class="bh-panel bh-panel--ask">
+        <h2 class="bh-panel-title" tabindex="-1"><span>The reply never came back.</span> Would you retry?</h2>
+        <p class="bh-panel-text">The fix to order validation may already be in Git.</p>
+        <div class="bh-opts">
+          <button class="bh-opt" type="button" data-act="retry">
+            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8a6 6 0 1 1-6-6c1.68 0 3.29.67 4.49 1.83L14 5.33"/><path d="M14 2v3.33h-3.33"/></svg>
+            Retry now
+          </button>
+          <button class="bh-opt" type="button" data-act="check">
+            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="4.4"/><path d="M10.3 10.3l3.3 3.3"/></svg>
+            Check the state
+          </button>
+        </div>
       </div>
-      <section class="v03-map__memory" aria-labelledby="map-mem">
-        <p class="v03-map__kicker" id="map-mem">Memory and read access</p>
-        <ul>
-          <li><b>Ledger</b><span>What exists and where it came from</span><span class="v03-status v03-status--dev">In development</span></li>
-          <li><b>Control Plane</b><span>Decisions and open work</span><span class="v03-status v03-status--dev">In development</span></li>
-          <li><b>Views</b><span>Specialised ontological projections</span><span class="v03-status v03-status--dir">Direction</span></li>
-        </ul>
-      </section>
-      <p class="v03-map__foot">Each product applies the Core where its operation runs.</p>
-    </figure>
+
+      <div class="bh-panel bh-panel--checked">
+        <h2 class="bh-panel-title" tabindex="-1"><span class="when-found">Commit present.</span><span class="when-missing">Commit not found.</span> No automatic retry.</h2>
+        <p class="bh-panel-text"><span class="when-found">RepoOps checked the repository before trying again. Git shows <code>a41c9e7</code> on <code>fix/orders</code>.</span><span class="when-missing">RepoOps found no new commit on <code>fix/orders</code>. The operation could still be in progress.</span></p>
+        <div class="bh-acts"><button class="bh-opt" type="button" data-act="other">Other outcome</button>
+          <button class="bh-link" type="button" data-act="reset">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8a6 6 0 1 0 6-6c-1.68 0-3.29.67-4.49 1.83L2 5.33"/><path d="M2 2v3.33h3.33"/></svg>
+            Start over
+          </button>
+        </div>
+      </div>
+
+      <div class="bh-panel bh-panel--risk">
+        <h2 class="bh-panel-title" tabindex="-1">That could be a second commit.</h2>
+        <p class="bh-panel-text">If the first commit landed, trying again could duplicate the change. RepoOps checks the repository first.</p>
+        <div class="bh-acts">
+          <button class="bh-opt bh-opt--lead" type="button" data-act="check">
+            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="4.4"/><path d="M10.3 10.3l3.3 3.3"/></svg>
+            Check the state
+          </button>
+          <button class="bh-link" type="button" data-act="reset">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8a6 6 0 1 0 6-6c-1.68 0-3.29.67-4.49 1.83L2 5.33"/><path d="M2 2v3.33h3.33"/></svg>
+            Start over
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bh-rule">
+      <p>A lost reply never authorises a retry.</p>
+      <a class="bh-tag bh-tag--ok" href="/core/how-it-works/">Implemented and tested</a>
+    </div>
+    <p class="bh-sr" id="bh-live" role="status" aria-live="polite"></p>
   </div>
+
+
+
+  <ul class="bh-trust">
+    <li>Works with the agent you already use.</li>
+    <li>Keep your model and harness.</li>
+    <li class="is-dev">Technical block on self-approval <span class="bh-tag bh-tag--dev">In development</span></li>
+  </ul>
+
+<script type="application/json" id="bh-strings">{"say": {"unknown": "Commit status unknown.", "checking": "Checking fix/orders.", "checked": "a41c9e7. Commit present. No automatic retry.", "missing": "Commit not found. No automatic retry.", "risk": "A blind retry could create a second commit."}, "see": {"unknown": "Branch fix/orders starts from main. The last known commit is 9c4e1d2. The next commit is uncertain.", "checked": "fix/orders · 9c4e1d2 → a41c9e7. Commit present.", "missing": "fix/orders · 9c4e1d2. Commit not found.", "risk": "A blind retry could create a second commit."}}</script>
 </section>
+</div>
 
 <section class="v03-band" id="organizacion" aria-label="How BARANES is organised">
   <div class="v03-wrap">
@@ -272,6 +400,12 @@
   </div>
 </section>
 
+<div class="home-beta shell" id="beta" tabindex="-1">
+        <p class="eyebrow">RepoOps beta</p>
+        <h2>Become a tester</h2>
+        <p>We’re preparing a managed instance for pilot repositories. There’s no opening date yet. Interested in testing RepoOps? Tell Oriol about the repository you’d like to try it with.</p>
+        <a class="btn primary" href="https://www.linkedin.com/in/oriol-coll-salvia/">Message Oriol on LinkedIn</a>
+      </div>
 </main>
 
 <!-- partial:footer -->
