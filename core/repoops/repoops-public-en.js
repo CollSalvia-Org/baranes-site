@@ -203,7 +203,13 @@
     if (node && ['Enter', ' '].includes(event.key)) { event.preventDefault(); openCard(node.dataset.id, node); }
   });
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && selected) { event.preventDefault(); closeCard(); } });
+  window.enableMapTouch?.(svg, DATA.view, (next, fit) => {
+    viewMode = fit ? 'fit' : 'custom';
+    if (fit) layoutView();
+    else { view = next; applyView(); }
+  });
   svg.addEventListener('pointerdown', event => {
+    if (event.pointerType === 'touch') return;
     if (event.target.closest('.node') || event.button !== 0) return;
     const m = svg.getScreenCTM(); if (!m) return;
     pan = {pid: event.pointerId, x: event.clientX, y: event.clientY, vx: view.x, vy: view.y, sx: m.a, sy: m.d};
@@ -228,6 +234,6 @@
   sizeObserver.observe(svg);
   renderZones(); renderEdges(); renderNodes(); renderTextView();
   document.body.dataset.atlasMode = 'view';
-  status.textContent = 'Select a node for details · drag the background to pan · use +/− to zoom';
+
   setTextView(textual);
 })();

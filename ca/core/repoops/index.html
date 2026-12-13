@@ -15,11 +15,11 @@
   <meta name="twitter:description" content="Mapa de disseny de RepoOps amb el client extern, el cicle SDD, els artefactes i el motor d’operacions.">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
-    <link rel="stylesheet" href="/core/repoops/repoops-public.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=033b04696cfb">
+    <link rel="stylesheet" href="/core/repoops/repoops-public.css?v=033b04696cfb">
 
-<link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
-<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/components.css?v=033b04696cfb">
+<link rel="stylesheet" href="/assets/shell.css?v=033b04696cfb">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/ca/assets/og/default.png">
 <meta property="og:image:alt" content="BARANES. La intel·ligència no és autoritat.">
@@ -56,7 +56,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<script src="/assets/site-menu.js?v=033b04696cfb" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1" class="atlas-page">
   <section class="atlas-workspace" aria-labelledby="atlas-heading">
@@ -110,7 +110,8 @@
         <g id="handles"></g>
         <g id="identity"></g>
       </svg>
-      <div id="atlas-status" class="atlas-status">Selecciona un node · arrossega el fons per desplaçar el mapa · +/− per ampliar</div>
+      <div class="map-touch-hint" hidden>Utilitza dos dits per moure i ampliar el mapa</div>
+      <div id="atlas-status" class="atlas-status"><span class="mouse-help">Selecciona un node per veure’n el detall · arrossega el fons per desplaçar el mapa · +/− per ampliar</span><span class="touch-help">Toca un node per veure’n el detall</span></div>
       <aside id="atlas-card" class="atlas-card" aria-live="polite" aria-label="Detall del node"></aside>
     </div>
   </section>
@@ -149,6 +150,7 @@
   </div>
 </footer>
 <!-- /partial:footer -->
-<script src="/ca/core/repoops/repoops-public.js?v=9da5115a122c"></script>
+<script src="/assets/map-touch.js?v=033b04696cfb"></script>
+<script src="/ca/core/repoops/repoops-public.js?v=98eba8402811"></script>
 </body>
 </html>

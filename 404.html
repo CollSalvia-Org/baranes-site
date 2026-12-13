@@ -3,7 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Page not found — BARANES</title>
+  <script>
+  if (/^\/(ca|es)(?:\/|$)/.test(location.pathname)) {
+    document.documentElement.classList.add('loading-locale');
+  }
+</script>
+<style>
+  .loading-locale body { display: none; }
+  .loading-locale::before { content: "404"; position: fixed; top: 25%; width: 100%; text-align: center; color: var(--teal); font: 600 1.5rem var(--font); }
+</style>
+<title>Page not found — BARANES</title>
   <meta name="description" content="We couldn’t find the page you’re looking for. Return to the BARANES home page or explore the Core.">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#0b1827">
@@ -14,9 +23,9 @@
   <meta property="og:url" content="https://baranes.ai/404.html">
   <link rel="icon" type="image/svg+xml" href="/assets/baranes-symbol-teal.svg">
   <link rel="preload" href="/assets/fonts/sora-variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css?v=b23002b4a7ca">
-    <link rel="stylesheet" href="/assets/components.css?v=b23002b4a7ca">
-<link rel="stylesheet" href="/assets/shell.css?v=b23002b4a7ca">
+<link rel="stylesheet" href="/assets/tokens.css?v=033b04696cfb">
+    <link rel="stylesheet" href="/assets/components.css?v=033b04696cfb">
+<link rel="stylesheet" href="/assets/shell.css?v=033b04696cfb">
 <meta property="og:site_name" content="BARANES">
 <meta property="og:image" content="https://baranes.ai/assets/og/default-en.png">
 <meta property="og:image:alt" content="BARANES. Intelligence is not authority.">
@@ -53,7 +62,7 @@
     </nav>
   </div>
 </header>
-<script src="/assets/site-menu.js?v=b23002b4a7ca" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
+<script src="/assets/site-menu.js?v=033b04696cfb" defer onerror="document.querySelector('.site-header').classList.remove('site-header--disclosure')"></script>
 <!-- /partial:header -->
 <main id="main" tabindex="-1"><section class="shell page-hero"><div class="eyebrow">404</div><h1>Page not found.</h1><p>There’s no BARANES page at this address. You can return home or explore the Core.</p><div class="cta-row"><a class="btn primary" href="/">Back to home</a><a class="btn secondary" href="/core/">Explore the Core</a></div></section></main>
 <!-- partial:footer -->
@@ -79,8 +88,10 @@
 (async () => {
   const match = location.pathname.match(/^\/(ca|es)(?:\/|$)/);
   if (!match || document.documentElement.lang === match[1]) return;
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 3500);
   try {
-    const response = await fetch('/' + match[1] + '/404.html');
+    const response = await fetch('/' + match[1] + '/404.html', {signal: controller.signal});
     const page = new DOMParser().parseFromString(await response.text(), 'text/html');
     if (page.documentElement.lang !== match[1] || !page.querySelector('main .eyebrow') ||
         page.querySelector('main .eyebrow').textContent.trim() !== '404') return;
@@ -96,7 +107,11 @@
     }
     const button = header.querySelector('button');
     button.replaceChildren(...page.querySelector('.site-menu-toggle').childNodes);
-  } catch { /* The original error page remains usable offline. */ }
+  } catch { /* Keep the English fallback available if the translation cannot load. */ }
+  finally {
+    clearTimeout(timeout);
+    document.documentElement.classList.remove('loading-locale');
+  }
 })();
 </script>
 </body>
