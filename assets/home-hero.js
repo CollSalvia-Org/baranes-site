@@ -158,9 +158,13 @@
   }
 
   /* Retry now: nothing is sent either. The scene shows what a blind retry would risk. */
+  var riskGuard = false;
   async function showRisk(refocus) {
     var e = ++epoch;
     hidePulse();
+    // During the crossfade the new Check button can sit under the first tap.
+    riskGuard = true;
+    setTimeout(function () { if (epoch === e) riskGuard = false; }, 700);
     setState('risk');
     if (!await wait(320, e)) return;
     focusTitle('risk', refocus);
@@ -176,7 +180,10 @@
     var b = ev.target.closest('[data-act]');
     if (!b || !root.contains(b)) return;
     var s = root.getAttribute('data-state');
-    if (s === 'checking' && b.dataset.act !== 'reset') return;
+    if (b.dataset.act !== 'reset') {
+      if (s === 'checking') return;
+      if (s === 'risk' && (b.dataset.act !== 'check' || (riskGuard && ev.detail !== 0))) return;
+    }
     var fromPanel = !!b.closest('.bh-panel');
     ({ other: () => check(true,true), check: check, retry: showRisk, reset: reset })[b.getAttribute('data-act')](fromPanel);
   });
